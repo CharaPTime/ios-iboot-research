@@ -1,7 +1,6 @@
 # iOS iBoot 研究仓库
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Sponsor](https://img.shields.io/badge/Sponsor-%E8%B5%9E%E5%8A%A9-ea4aaa?style=flat-square)](SPONSOR.md)
 [![English](https://img.shields.io/badge/README-English-blue.svg)](README.en.md)
 
 > 从 [`gitee.com/sunshuyu/iboot`](https://gitee.com/sunshuyu/iboot)（iOS 9 iBoot 源码）出发：
@@ -61,7 +60,6 @@ ios-iboot-research/
 ├── README.md / README.en.md     中英文索引
 ├── LICENSE                      MIT（含第三方声明）
 ├── THIRD_PARTY.md               第三方许可证说明
-├── PUSH.md / SPONSOR.md         推送与赞助指南
 ├── GITHUB-STUDIO-登录步骤.md     插件登录说明
 ├── docs/                        3 篇主题文档
 ├── artifacts/                   打补丁的 iBoot 镜像（约 4 MB）

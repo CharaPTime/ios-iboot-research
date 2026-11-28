@@ -1,7 +1,6 @@
 # iOS iBoot Research Repository
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Sponsor](https://img.shields.io/badge/Sponsor-Support%20this%20work-ea4aaa?style=flat-square)](SPONSOR.md)
 [![Chinese](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-blue.svg)](README.md)
 
 > Starting from [`gitee.com/sunshuyu/iboot`](https://gitee.com/sunshuyu/iboot) (leaked iOS 9 iBoot source):
@@ -62,7 +61,6 @@ ios-iboot-research/
 ├── README.md / README.en.md     indexes
 ├── LICENSE                      MIT (with third-party notice)
 ├── THIRD_PARTY.md               licenses of referenced projects
-├── PUSH.md / SPONSOR.md         push & sponsorship guides
 ├── docs/                        3 thematic documents
 ├── artifacts/                   patched iBoot images (~4 MB)
 ├── ghidra_scripts/              Ghidra headless scripts
