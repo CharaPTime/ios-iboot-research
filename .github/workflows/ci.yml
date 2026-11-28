@@ -72,7 +72,11 @@ jobs:
       - name: No device identifiers leaked
         run: |
           set -e
-          if git grep -nE 'IOPlatformSerialNumber"\s*=\s*"[A-Z0-9]{8,}' -- '*.txt' '*.md' ; then
+          # 匹配真实序列号，但排除脱敏占位符 REDACTED
+          hits=$(git grep -nE 'IOPlatformSerialNumber"[[:space:]]*=[[:space:]]*"[A-Z0-9]{8,}"' \
+                 -- '*.txt' '*.md' | grep -v 'REDACTED' || true)
+          if [ -n "$hits" ]; then
+            echo "$hits"
             echo "::error::a device serial number is still present"
             exit 1
           fi
