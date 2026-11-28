@@ -1,0 +1,88 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  python-syntax:
+    name: Python syntax check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Compile all Python files
+        run: |
+          fail=0
+          count=0
+          while IFS= read -r f; do
+            count=$((count + 1))
+            if ! python -m py_compile "$f"; then
+              echo "::error file=$f::syntax error"
+              fail=$((fail + 1))
+            fi
+          done < <(git ls-files '*.py')
+          echo "checked $count python files, $fail failed"
+          exit $fail
+
+  shell-syntax:
+    name: Shell syntax check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: bash -n on every .sh
+        run: |
+          fail=0
+          count=0
+          while IFS= read -r f; do
+            count=$((count + 1))
+            if ! bash -n "$f" 2>/tmp/err; then
+              echo "::error file=$f::$(head -1 /tmp/err)"
+              fail=$((fail + 1))
+            fi
+          done < <(git ls-files '*.sh')
+          echo "checked $count shell scripts, $fail failed"
+          exit $fail
+
+  docs:
+    name: Documentation sanity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Required files exist
+        run: |
+          set -e
+          for f in README.md README.en.md LICENSE THIRD_PARTY.md \
+                   docs/01-iboot-and-qemu.md \
+                   docs/02-ipad4-and-device.md \
+                   docs/03-references-summary.md \
+                   scripts/INDEX.md; do
+            test -f "$f" || { echo "::error::missing $f"; exit 1; }
+          done
+          echo "all required files present"
+
+      - name: No device identifiers leaked
+        run: |
+          set -e
+          if git grep -nE 'IOPlatformSerialNumber"\s*=\s*"[A-Z0-9]{8,}' -- '*.txt' '*.md' ; then
+            echo "::error::a device serial number is still present"
+            exit 1
+          fi
+          echo "no serial number found"
+
+      - name: Summary
+        run: |
+          echo "### Repository summary" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "- tracked files: $(git ls-files | wc -l)" >> $GITHUB_STEP_SUMMARY
+          echo "- markdown: $(git ls-files '*.md' | wc -l)" >> $GITHUB_STEP_SUMMARY
+          echo "- python: $(git ls-files '*.py' | wc -l)" >> $GITHUB_STEP_SUMMARY
+          echo "- shell: $(git ls-files '*.sh' | wc -l)" >> $GITHUB_STEP_SUMMARY

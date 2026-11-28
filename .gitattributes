@@ -1,0 +1,13 @@
+# 统一换行与文本属性
+* text=auto eol=lf
+
+*.sh   text eol=lf
+*.py   text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.json text eol=lf
+*.csv  text eol=lf
+
+# 二进制（如果有）
+*.bin binary
+*.img binary
