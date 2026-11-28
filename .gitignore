@@ -1,8 +1,8 @@
 # 大文件与临时产物
-artifacts/*.log
-artifacts/*.txt
-ipad34-dump/first64m.img
-ipad34-dump/mbr.bin
+analysis/*.log
+analysis/*.txt
+data/device/first64m.img
+data/device/mbr.bin
 __pycache__/
 *.pyc
 
@@ -12,7 +12,7 @@ un1box/
 iboot32patcher/
 
 # 保留：小体积补丁镜像（每个 ~300KB）
-!artifacts/iBoot*.bin
+!analysis/iBoot*.bin
 
 # 合并前的原始文档（本地保留，不进仓库）
 _archive/
@@ -22,8 +22,8 @@ _archive/
 .gh_login
 
 # Apple 固件的衍生产物（可脚本再生，法律上不宜公开）
-artifacts/*.bin
+analysis/*.bin
 # 第三方网页快照（版权）
-artifacts/*.html
+analysis/*.html
 # 脱敏前的原始导出
-ipad34-dump/*.orig
+data/device/*.orig

@@ -61,9 +61,8 @@ jobs:
         run: |
           set -e
           for f in README.md README.en.md LICENSE THIRD_PARTY.md \
-                   docs/01-iboot-and-qemu.md \
-                   docs/02-ipad4-and-device.md \
-                   docs/03-references-summary.md \
+                   docs/01-source-build-symbols.md \
+                   docs/09-summary-and-limits.md \
                    scripts/INDEX.md; do
             test -f "$f" || { echo "::error::missing $f"; exit 1; }
           done

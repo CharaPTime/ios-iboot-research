@@ -2,22 +2,28 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Chinese](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-blue.svg)](README.md)
+[![CI](https://github.com/CharaPTime/ios-iboot-research/actions/workflows/ci.yml/badge.svg)](https://github.com/CharaPTime/ios-iboot-research/actions)
 
 > Starting from [`gitee.com/sunshuyu/iboot`](https://gitee.com/sunshuyu/iboot) (leaked iOS 9 iBoot source):
 > **organize & build the source → recover symbols → run real device firmware in QEMU → pull real parameters from a jailbroken iPad 4**.
 
 ---
 
-## 1. Three documents
+## 1. Nine documents
 
 | Document | Content | Lines |
 | --- | --- | --- |
-| **[docs/01-iboot-and-qemu.md](docs/01-iboot-and-qemu.md)** | source tour, WSL build, symbol recovery, three QEMU machines & device models, fake NAND / fake blockdev, h2fmi sequencer, recovered data structures | 5857 |
-| **[docs/02-ipad4-and-device.md](docs/02-ipad4-and-device.md)** | iPad 4 firmware analysis, CP15, signature bypass, FTL divide-by-zero, clock gating; NAND geometry read from the real device | 2439 |
-| **[docs/03-references-summary.md](docs/03-references-summary.md)** | FreeiBoot / Un1box analyses, stage summaries, failure logs, capability limits | 2059 |
+| [01-source-build-symbols.md](docs/01-source-build-symbols.md) | source tour, WSL build, symbol recovery, IPSW analysis, RE toolchain | 1454 |
+| [02-qemu-machines.md](docs/02-qemu-machines.md) | three QEMU machines, AIC/I2C/UART, DSIM/CLCD, shutdown paths | 2658 |
+| [03-nand-fake-blockdev.md](docs/03-nand-fake-blockdev.md) | minimal NAND, fake NAND, fake blockdev, code caves | 1304 |
+| [04-h2fmi.md](docs/04-h2fmi.md) | sequencer ISA, three implementation attempts, control experiment | 508 |
+| [05-ipad4.md](docs/05-ipad4.md) | iPad 4 firmware, CP15, signature bypass, FTL, clock gating | 1995 |
+| [06-real-device.md](docs/06-real-device.md) | device identification, NAND geometry, verified parameters | 433 |
+| [07-data-structures.md](docs/07-data-structures.md) | syscfg header & entries, NAND special page | 268 |
+| [08-reference-projects.md](docs/08-reference-projects.md) | FreeiBoot build/debug, Un1box, iPad 1 experiments | 1368 |
+| [09-summary-and-limits.md](docs/09-summary-and-limits.md) | stage summaries, failure logs, capability limits | 680 |
 
-> All 118 original notes are merged into these three files; each section keeps its original filename.
-> Documents are in Chinese.
+> 117 original notes are merged into these nine files. Documents are in Chinese.
 
 ---
 
@@ -49,9 +55,6 @@
 | NAND driver initialization | ❌ needs a complete peripheral model |
 | **Boot to kernel** | ❌ needs signatures + full peripherals; A6X has no public bootrom exploit |
 
-**Under current conditions (no public A6X bootrom exploit, stripped iBoot, no serial output),
-booting an iPad 4 to the kernel is not feasible.**
-
 ---
 
 ## 4. Layout
@@ -61,23 +64,37 @@ ios-iboot-research/
 ├── README.md / README.en.md     indexes
 ├── LICENSE                      MIT (with third-party notice)
 ├── THIRD_PARTY.md               licenses of referenced projects
-├── docs/                        3 thematic documents
-├── artifacts/                   patched iBoot images (~4 MB)
-├── ghidra_scripts/              Ghidra headless scripts
-└── ipad34-dump/                 real-device device tree export
+├── docs/                        9 thematic documents
+├── tools/                       Python tools (110 files)
+│   └── asm/                     ARM assembly stubs (11 .s files)
+├── scripts/                     561 historical scripts in 13 groups + INDEX.md
+├── analysis/                    Ghidra decompilation & CSV analysis output
+├── ghidra/scripts/              Ghidra headless scripts
+└── data/device/                 real-device device tree export (sanitized)
 ```
 
-## 5. Key scripts
-
-| Purpose | Script |
+| Directory | What is inside |
 | --- | --- |
-| Patch an iBoot image | `iboot32patcher/iboot32patcher` + `patch-cp15.py` |
-| Generate fake NAND | `make-real-nand.py`, `make-ipad4-nand.py`, `make-nand-sig-page.py` |
-| Parse Apple device trees | `dtparse.py`, `dt-nand-raw.py` |
-| Pull real-device parameters | `ipad-ioreg-dump.sh`, `ipad-ssh-*.sh` |
-| Run QEMU | `qemu-ipad4-realnand.sh`, `qemu-run-rsa.sh` |
-| Ghidra analysis | `ghidra-ipad4.sh` |
-| Fetch third-party sources | `fetch-references.py` |
+| `docs/` | nine research documents merged from 117 notes |
+| `tools/` | reusable Python tools: DT parser, fake-NAND generators, patchers, sanitizer |
+| `tools/asm/` | ARM assembly stubs (caves, hooks, trampolines) |
+| `scripts/` | one-off historical scripts, 13 groups, see [INDEX](scripts/INDEX.md) |
+| `analysis/` | Ghidra function dumps, decompiled C, CSV analysis |
+| `ghidra/scripts/` | Ghidra headless analysis scripts |
+| `data/device/` | device tree read from the real device (identifiers redacted) |
+
+---
+
+## 5. Key tools
+
+| Purpose | Tool |
+| --- | --- |
+| Parse Apple device trees | `tools/dtparse.py` |
+| Generate fake NAND (iPad 2) | `tools/make-real-nand.py`, `tools/make-nand-sig-page.py` |
+| Generate fake NAND (iPad 4) | `tools/make-ipad4-nand.py` |
+| Patch an iBoot image | `tools/patch-cp15.py` + `iboot32patcher` (fetch it with `fetch-references.py`) |
+| Sanitize a device tree | `tools/sanitize-dt.py` |
+| Fetch third-party sources | `tools/fetch-references.py` |
 
 ---
 

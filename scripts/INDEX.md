@@ -1,23 +1,36 @@
 # 脚本索引（scripts/）
 
-> 共 561 个 `.sh`，按用途分 9 组。
-> 这些是研究过程中的**一次性历史脚本**，命名即用途；想复现某个结论时，看 `docs/` 里对应章节引用的脚本名。
+> 共 561 个 `.sh`，按用途分 13 组。
+> 这些是研究过程中的一次性历史脚本，命名即用途。
 
 | 分组 | 用途 | 数量 |
 | --- | --- | --- |
-| [qemu-run/](qemu-run/) | 启动 QEMU 跑固件 | 110 |
-| [gdb/](gdb/) | gdb 调试脚本 | 48 |
-| [patch/](patch/) | 打补丁 / 修复镜像 | 29 |
-| [analyze/](analyze/) | 静态分析 / 反汇编 / 定位 | 138 |
-| [fetch/](fetch/) | 下载 / 抓密钥 / 装工具 | 20 |
-| [build/](build/) | 构建 / 生成 / 打包 | 14 |
-| [device/](device/) | 真机（iPad 4 / SSH / ioreg） | 13 |
-| [github/](github/) | GitHub 上传相关 | 17 |
-| [misc/](misc/) | 其它一次性脚本 | 172 |
+| [qemu-run/](qemu-run/) | 启动 QEMU 跑固件 | 210 |
+| [gdb/](gdb/) | gdb 调试 | 6 |
+| [ghidra/](ghidra/) | Ghidra 逆向分析 | 27 |
+| [freeiboot/](freeiboot/) | FreeiBoot 编译与调试 | 23 |
+| [ipad4/](ipad4/) | iPad 4 专项实验 | 12 |
+| [patch/](patch/) | 打补丁 / 修镜像 | 13 |
+| [analyze/](analyze/) | 静态分析 / 反汇编 / 定位 | 154 |
+| [fetch/](fetch/) | 下载 / 抓密钥 / 查 wiki | 48 |
+| [build/](build/) | 构建 / 生成 / 打包 | 16 |
+| [device/](device/) | 真机（SSH / ioreg） | 15 |
+| [github/](github/) | GitHub 上传 | 17 |
+| [run/](run/) | 其它试跑脚本 | 7 |
+| [misc/](misc/) | 其它 | 13 |
 
-## qemu-run — 启动 QEMU 跑固件（110 个）
+## qemu-run — 启动 QEMU 跑固件（210 个）
 
 ```
+qemu-a4-cpu.sh
+qemu-a4-devices.sh
+qemu-a4-pc.sh
+qemu-a4-pc2.sh
+qemu-a4-preram.sh
+qemu-a4-preram2.sh
+qemu-a6x-blk3a.sh
+qemu-a6x-sram.sh
+qemu-a6x-sram2.sh
 qemu-add-a4.sh
 qemu-add-chipid.sh
 qemu-add-clcd.sh
@@ -38,30 +51,31 @@ qemu-aic-logging.sh
 qemu-aic-reset-state.sh
 qemu-aic-revert.sh
 qemu-aic-tick.sh
+qemu-all-uarts.sh
 qemu-arm-int.sh
+qemu-bss-skip-test.sh
+qemu-build2.sh
+qemu-build3.sh
+qemu-catch-reset.sh
 qemu-cave-move.sh
+qemu-cfg-mirror.sh
 qemu-clcd-bits.sh
 qemu-combo.sh
 qemu-combo2.sh
+qemu-cp15-imdef.sh
 qemu-dsim-bits.sh
 qemu-dsim-ff.sh
 qemu-dsim-ff2.sh
 qemu-dsim-fsm.sh
 qemu-dsim-inasm.sh
 qemu-dsim-zero.sh
+qemu-dt-find.sh
+qemu-dtre-stub.sh
 qemu-entry-try.sh
-qemu-fake-bdev-wait.sh
-qemu-fake-bdev-wait2.sh
-qemu-fake-bdev2.sh
-qemu-fake-bdev3.sh
-qemu-fake-bdev4.sh
-qemu-fault-log-run.sh
-qemu-fault-log.sh
-qemu-fault-log2.sh
-... 还有 70 个
+... 还有 160 个
 ```
 
-## gdb — gdb 调试脚本（48 个）
+## gdb — gdb 调试（6 个）
 
 ```
 gdb-5f0.sh
@@ -70,44 +84,86 @@ gdb-ipad4-halt-chain.sh
 gdb-ipad4-panic.sh
 gdb-sched.sh
 gdb-yield-state.sh
-qemu-gdb-abort.sh
-qemu-gdb-abort2.sh
-qemu-gdb-bssclear.sh
-qemu-gdb-clcd-halt.sh
-qemu-gdb-ctx.sh
-qemu-gdb-div.sh
-qemu-gdb-div0-ipad4.sh
-qemu-gdb-div0.sh
-qemu-gdb-epoch.sh
-qemu-gdb-faultpc.sh
-qemu-gdb-four-sites.sh
-qemu-gdb-halt-caller.sh
-qemu-gdb-halt-entry.sh
-qemu-gdb-halt-fk.sh
-qemu-gdb-halt.sh
-qemu-gdb-halt3.sh
-qemu-gdb-halt4.sh
-qemu-gdb-helper.sh
-qemu-gdb-helper2.sh
-qemu-gdb-ipad4-halt2.sh
-qemu-gdb-ipad4-panic.sh
-qemu-gdb-ipad4-vec4.sh
-qemu-gdb-ipad4-zero.sh
-qemu-gdb-key.sh
-qemu-gdb-lock.sh
-qemu-gdb-lookup.sh
-qemu-gdb-null.sh
-qemu-gdb-panic-stack.sh
-qemu-gdb-patched-vec.sh
-qemu-gdb-poweroff.sh
-qemu-gdb-prepanic.sh
-qemu-gdb-quiesce.sh
-qemu-gdb-regs.sh
-qemu-gdb-reloc.sh
-... 还有 8 个
 ```
 
-## patch — 打补丁 / 修复镜像（29 个）
+## ghidra — Ghidra 逆向分析（27 个）
+
+```
+ghidra-analyze.sh
+ghidra-analyze2.sh
+ghidra-analyze3.sh
+ghidra-callers.sh
+ghidra-callers2.sh
+ghidra-consumer.sh
+ghidra-decomp-bdev.sh
+ghidra-decomp-check.sh
+ghidra-decomp-ctrl.sh
+ghidra-decomp-fields.sh
+ghidra-decomp-image.sh
+ghidra-decomp-nand.sh
+ghidra-decomp-panel.sh
+ghidra-decomp-sig.sh
+ghidra-decomp-syscfg.sh
+ghidra-download.sh
+ghidra-find-assets.sh
+ghidra-find-release.sh
+ghidra-full.sh
+ghidra-ipad4.sh
+ghidra-poweroff-caller.sh
+ghidra-probe2.sh
+ghidra-progress.sh
+ghidra-resume.sh
+ghidra-strrefs.sh
+ghidra-syscfg-entry.sh
+ghidra-unzip.sh
+```
+
+## freeiboot — FreeiBoot 编译与调试（23 个）
+
+```
+freeiboot-arm-only.sh
+freeiboot-armv7.sh
+freeiboot-build-files.sh
+freeiboot-build-info.sh
+freeiboot-build-try.sh
+freeiboot-check-artifacts.sh
+freeiboot-finish.sh
+freeiboot-fix-aeskey.sh
+freeiboot-fix-aeskey2.sh
+freeiboot-fix-autostore.sh
+freeiboot-fix-autostore2.sh
+freeiboot-fix-autostore3.sh
+freeiboot-fix-git.sh
+freeiboot-fix-haskey.sh
+freeiboot-fix-link.sh
+freeiboot-install-scons.sh
+freeiboot-nodocs.sh
+freeiboot-nopie.sh
+freeiboot-nowerror.sh
+freeiboot-nowerror2.sh
+freeiboot-py3-haskey2.sh
+freeiboot-py3-print.sh
+freeiboot-toolchain.sh
+```
+
+## ipad4 — iPad 4 专项实验（12 个）
+
+```
+ipad4-decrypt.sh
+ipad4-dl.sh
+ipad4-find-ipsw.sh
+ipad4-inspect-devpage.sh
+ipad4-inspect2.sh
+ipad4-keys-fetch.sh
+ipad4-keys-fetch2.sh
+ipad4-list.sh
+ipad4-wayback-cdx.sh
+ipad4-wayback-proxy.sh
+ipad4-wayback2.sh
+ipad4-wayback3.sh
+```
+
+## patch — 打补丁 / 修镜像（13 个）
 
 ```
 patch-01-assembler.sh
@@ -123,27 +179,16 @@ patch-imdef2.sh
 patch-imdef3.sh
 patch-imdef4.sh
 patch-ipad4-iboot.sh
-qemu-bss-skip-test.sh
-qemu-epoch-0x10.sh
-qemu-epoch-code.sh
-qemu-fix-aic-fwd.sh
-qemu-fix-cpuh.sh
-qemu-fix-crlf.sh
-qemu-fix-fmi-props.sh
-qemu-fix-includes.sh
-qemu-fix-ipad4-single.sh
-qemu-fix-mirror.sh
-qemu-fix-mirror2.sh
-qemu-fix-order.sh
-qemu-fix-pc-log.sh
-qemu-fix-ram.sh
-qemu-fix-timerh.sh
-qemu-fix-uarts-build.sh
 ```
 
-## analyze — 静态分析 / 反汇编 / 定位（138 个）
+## analyze — 静态分析 / 反汇编 / 定位（154 个）
 
 ```
+analyze-dtskip.sh
+analyze-epoch-log.sh
+analyze-ipad4.sh
+analyze-ipad4i.sh
+analyze-ipad4j.sh
 check-4f4.sh
 check-a4-seq.sh
 check-aic-state.sh
@@ -176,6 +221,7 @@ check-udiv-cave.sh
 check-udiv-ipad4.sh
 check-udiv-ipad4b.sh
 compare-aic.sh
+dbg-vars.sh
 decode-irq-panic.sh
 decode-panic2.sh
 disasm-1829c.sh
@@ -184,12 +230,22 @@ disasm-5sites.sh
 disasm-amc.sh
 disasm-blockdev-list.sh
 disasm-clock-poll.sh
-... 还有 98 个
+disasm-consumer.sh
+disasm-div.sh
+disasm-divcaller.sh
+disasm-divzero.sh
+... 还有 104 个
 ```
 
-## fetch — 下载 / 抓密钥 / 装工具（20 个）
+## fetch — 下载 / 抓密钥 / 查 wiki（48 个）
 
 ```
+applewiki-direct.sh
+applewiki-inspect.sh
+applewiki-links.sh
+applewiki-probe.sh
+applewiki-wayback.sh
+cdx-keys.sh
 dl-ipsw.sh
 install-capstone.sh
 install-jdk21.sh
@@ -207,14 +263,37 @@ keys-mirror-probe.sh
 keys-page-pattern.sh
 keys-probe.sh
 keys-rest-fetch.sh
+net-check.sh
+net-probe.sh
+phase-a-tests.sh
+phase-a2.sh
+phase-a3.sh
+phase-a4.sh
+phase-b.sh
+phase-b2.sh
+phase-b3.sh
+phase-b4.sh
+phase-c-link.sh
+phase-d-macho.sh
+phase-e-link-macho.sh
 probe-ghidra-sources.sh
 probe-ghproxy.sh
 probe-jdk21.sh
+proxy-probe.sh
+proxy-probe2.sh
+wayback-9x.sh
+wayback-9x2.sh
+wayback-broad.sh
+wayback-cdx.sh
+wayback-monarch.sh
+wayback-prefix.sh
+wiki-retry.sh
 ```
 
-## build — 构建 / 生成 / 打包（14 个）
+## build — 构建 / 生成 / 打包（16 个）
 
 ```
+audit-repo.sh
 build-fake-bdev.sh
 build-fake-blockdev.sh
 build-iboot-objects.sh
@@ -223,6 +302,7 @@ build-iboot32patcher.sh
 build-iboot32patcher2.sh
 build-iboot32patcher3.sh
 build-release-size.sh
+collect-artifacts.sh
 gen-mib.sh
 save-freeiboot-bin.sh
 verify-artifacts.sh
@@ -231,7 +311,7 @@ verify-md-clean.sh
 verify-repo.sh
 ```
 
-## device — 真机（iPad 4 / SSH / ioreg）（13 个）
+## device — 真机（SSH / ioreg）（15 个）
 
 ```
 ipad-apt-check.sh
@@ -246,10 +326,12 @@ ipad-ssh-more.sh
 ipad-ssh-probe.sh
 ipad-ssh-probe2.sh
 ipad-ssh-sysctl.sh
-iphone-ssh-check.sh
+pmd3-list.sh
+pmd3-tcp.sh
+pmd3-tcp2.sh
 ```
 
-## github — GitHub 上传相关（17 个）
+## github — GitHub 上传（17 个）
 
 ```
 gh-commit-3docs.sh
@@ -271,48 +353,32 @@ git-license-commit.sh
 github-device-flow.sh
 ```
 
-## misc — 其它一次性脚本（172 个）
+## run — 其它试跑脚本（7 个）
 
 ```
-analyze-dtskip.sh
-analyze-epoch-log.sh
-analyze-ipad4.sh
-analyze-ipad4i.sh
-analyze-ipad4j.sh
+run-align.sh
+run-align2.sh
+run-iboot32patcher.sh
+run-sanitize.sh
+run-shape3.sh
+run-shape4.sh
+try-rsa-patch.sh
+```
+
+## misc — 其它（13 个）
+
+```
 anchors-9.0.sh
-applewiki-direct.sh
-applewiki-inspect.sh
-applewiki-links.sh
-applewiki-probe.sh
-applewiki-wayback.sh
-audit-repo.sh
-cdx-keys.sh
-collect-artifacts.sh
-dbg-vars.sh
 decrypt-9.0.sh
 dt-dump-run.sh
-dump-linkorder.sh
-dump-monarch.sh
-freeiboot-arm-only.sh
-freeiboot-armv7.sh
-freeiboot-build-files.sh
-freeiboot-build-info.sh
-freeiboot-build-try.sh
-freeiboot-check-artifacts.sh
-freeiboot-finish.sh
-freeiboot-fix-aeskey.sh
-freeiboot-fix-aeskey2.sh
-freeiboot-fix-autostore.sh
-freeiboot-fix-autostore2.sh
-freeiboot-fix-autostore3.sh
-freeiboot-fix-git.sh
-freeiboot-fix-haskey.sh
-freeiboot-fix-link.sh
-freeiboot-install-scons.sh
-freeiboot-nodocs.sh
-freeiboot-nopie.sh
-freeiboot-nowerror.sh
-freeiboot-nowerror2.sh
-freeiboot-py3-haskey2.sh
-... 还有 132 个
+iphone-ssh-check.sh
+mirror-probe.sh
+mode-detect.sh
+prep-fix-alignment.sh
+probe.sh
+score-dist.sh
+shape-diagnose.sh
+str-anchor-feasibility.sh
+summary.sh
+wsl-proxy-test.sh
 ```
