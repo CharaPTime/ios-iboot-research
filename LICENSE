@@ -1,0 +1,41 @@
+MIT License
+
+Copyright (c) 2026 iBoot Research contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+NOTE ON THIRD-PARTY MATERIAL
+
+This license applies only to the original analysis documents, scripts and
+generated artifacts in this repository.
+
+It does NOT apply to:
+  * Apple firmware or leaked Apple source code (not included here; all rights
+    remain with Apple Inc.). Any patched iBoot images in artifacts/ are
+    derivative works of Apple firmware and are provided for research only.
+  * Third-party reference projects fetched by fetch-references.py:
+      - FreeiBoot  (GPL-3.0)  https://github.com/FreeiBoot/FreeiBoot
+      - Un1box     (GPL-2.0)  https://github.com/KlugKlugTG/Un1box
+      - iBoot32Patcher (from Un1box vendor tree, GPL-2.0)
+    Those are downloaded on demand and are governed by their own licenses;
+    they are intentionally NOT vendored in this repository.
+
+See THIRD_PARTY.md for details.

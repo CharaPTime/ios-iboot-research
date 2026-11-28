@@ -1,0 +1,1991 @@
++-o Root  <class IORegistryEntry, retain 6>
+  | {
+  |   "OSPrelinkKextCount" = 167
+  |   "IOConsoleLocked" = Yes
+  |   "IOKitBuildVersion" = "Darwin Kernel Version 13.0.0: Wed Feb 13 21:40:39 PST 2013; root:xnu-2107.7.55.2.2~1/RELEASE_ARM_S5L8955X"
+  |   "OSKernelCPUSubtype" = 11
+  |   "OS Build Version" = "10B329"
+  |   "OSKernelCPUType" = 12
+  |   "IOMaximumMappedIOByteCount" = 536870912
+  |   "IORegistryPlanes" = {"IOUSB"="IOUSB","IOService"="IOService","IOPower"="IOPower","IODeviceTree"="IODeviceTree"}
+  |   "IOKitDiagnostics" = {"Instance allocation"=1585612,"IOMalloc allocation"=20052024,"Container allocation"=811636,"Pageable allocation"=8527872,"Classes"={"IOApplePartitionScheme"=0,"AppleBCMWLANTxCommandBuffer"=32,"AppleARMIODevice"=49,"AppleEmbeddedAudioPTTFunctionButton"=0,"AppleProfileManualTriggerClient"=0,"AppleCSHTDCodecMikey"=1,"AppleBCMWLANTxBuffer"=1,"M2ScalerDARTVMAllocator"=0,"IOPlatformExpertDevice"=1,"AppleS5L8930XUSBPhy"=1,"IORangeAllocator"=15,"IOMobileFramebuffer"=2,"IOAccelChannel"=1,"AppleARMPWMCaptureTimestampFunction"=1,"IOAccessoryManager"=1,"IO80211PeerManager"=2,"AppleBCMWLANHSICCommandMbufWrappingAdapter"=1,"IOMobileFramebufferUserClient"=2,"IORegistryIterator"=0,"AppleSamsungI2SController"=2,"IOAVVideoColorElement"=0,"AppleProfileKEventAction"=1,"IOSurfaceSendRight"=0,"OSArray"=3405,"AppleS5L8940XI2CController"=3,"IMGSGXSharedUserClient"=2,"AppleDiagnosticDataAccessReadOnly"=1,"MTSPIBootloader"=1,"IOSurfaceRootUserClient"=2,"AppleEHCISplitIsochTransferDescriptor"=0,"AppleAKM8963"=0,"_IOConfigThread"=0,"IOKDP"=0,"IOHIDLibUserClient"=0,"IO80211DriverCommandDescriptor"=0,"AppleNANDTemperatureSensor"=1,"AppleARMPerformanceController"=1,"AppleSamsungSerial"=5,"AppleSamsungDPTXControllerS5L8940X"=1,"AppleBCMWLANJoinManager"=1,"IOModemSerialStreamSync"=0,"AppleS5L8930XIO"=0,"IOUSBControllerIsochListElement"=0,"AppleS5L8930XGPIOIC"=1,"EffacingMediaFilter"=0,"AppleUSBiPod"=0,"IMGSGXRenderTarget"=3,"IOAccelSharedNamespace"=2,"PMAssertionsTracker"=1,"AppleARMIICDevice"=9,"IOBufferMemoryDescriptor"=681,"ApplePerformanceCounterContext"=0,"IOServiceUserNotification"=23,"AppleARMIISSwitch"=1,"OSNumber"=10007,"AppleARMWatchDogTimer"=1,"com_apple_driver_FairPlayIOKitUserClient"=1,"AppleSongbirdDriver"=1,"com_apple_driver_FairPlayIOKit"=1,"PMSettingHandle"=1,"IOAVDeviceUserClient"=0,"AppleEHCItdMemoryBlock"=1,"LwVMPartialIO"=4,"AppleUSBEHCITTInfo"=0,"IOCPU"=1,"com_apple_driver_KeyDeliveryIOKit"=1,"AppleM68Buttons"=1,"AppleWirelessDisplay"=1,"IOPMPowerStateQueue"=1,"AppleEHCIQueueHead"=42,"AppleProfileAction"=6,"AppleARMPerformanceControllerFunctionPerfAdvise"=0,"AppleEHCIedMemoryBlock"=1,"AppleD2018PMUADCFunction"=0,"IOAVAudioDriver"=0,"AppleIOPFMI"=1,"AppleSecondaryAudioFunction"=1,"IOAudio2Transformer"=3,"AppleARMFunctionSlowAdaptiveClocking"=0,"IOPMTimeline"=0,"IOUserEthernetController"=0,"IOMikeyBusDevice"=0,"IOInterleavedMemoryDescriptor"=4,"AppleS5L8940XDWI"=1,"AppleDPDisplay"=1,"ApplePerformanceCounterConfiguration"=0,"AppleUSBDeviceMux"=1,"PacketTrace"=0,"AppleNANDFTLUserClient"=0,"AppleHDQGasGaugeControlUserClient"=3,"AppleARMIISDevice"=4,"AppleBCMWLANLogger"=1,"AppleBCMWLANProvisioningManager"=1,"IODARTReservationMapper"=0,"AppleIOPFMIDMACommand"=4,"AppleARMPerformanceControllerFunctionAssertReset"=4,"com_apple_driver_KeyDeliveryIOKitUserClient"=0,"AppleEmbeddedI2CGyro_Stats"=1,"IOAVRegisterSet"=1,"IOPMprot"=61,"IORegistryEntry"=2,"IOPMCompletionQueue"=1,"IOUSBControllerListElement"=1,"IODPDeviceUserClient"=0,"AppleProfileRegisterStateAction"=1,"com_apple_AppleFSCompression_AppleFSCompressionTypeZlib"=1,"IODataQueue"=3,"IOAccessoryPort"=2,"AppleUSBEthernetDevice"=1,"AppleARMFunctionSlowAdaptiveClockingAggressor"=0,"AppleARMFunctionAssertReset"=1,"IOCharacterDevice"=2,"AppleRawAddressSpace"=0,"IOGatedOutputQueue"=8,"AppleS5L8940XIO"=0,"IOBreaker"=0,"AppleS5L8920XPWM"=1,"IMGSGX3DChannel"=3,"AppleD2018PMUBacklightUpdateFunction"=0,"AppleUSBMike"=1,"_IOServiceJob"=0,"AAPDriver"=1,"AppleARMPerformanceControllerFunctionCPUIdle"=2,"IOPKEAcceleratorCommand"=0,"IOMapper"=1,"IO80211WorkLoop"=1,"IOUSBPipe"=4,"IOHIDAsyncReportQueue"=0,"IOCryptoAccelerator"=2,"IODART"=1,"IOUSBIsocCommandPool"=1,"IOPKEAcceleratorUserClient"=0,"IOMedia"=4,"IOHIDEventDriver"=0,"AppleARMSPIFlashController"=0,"LightweightVolumeManager"=1,"IOHDIXCommandQueue"=0,"IOAVController"=1,"AppleSynopsysUSBEHCI"=1,"IOAESAccelerator"=1,"IOSurfaceSystemMemoryRegion"=0,"IOUSBDeviceIdler"=1,"AppleCS42L81MikeyBus"=1,"AppleEmbeddedI2CCompass"=1,"MTSPIBootloader_Z2"=1,"AppleTriStarUSBDataMonitor"=1,"AppleD2018PMUGPIOFunction"=5,"AppleUSBEHCISplitPeriodicEndpoint"=0,"AppleMultitouchSPI"=1,"AppleEncryptedAACDecoder"=1,"AppleProfileOSHooks"=1,"IOAVAudioInterfaceUserClient"=0,"IOAVVideoTimingElement"=0,"IOFDiskPartitionScheme"=0,"IOPEndpoint"=18,"AppleOnboardSerialSync"=1,"IOAccessoryPortSerialSync"=1,"AppleCDMA"=1,"IOAccessoryIDBusUserClient"=0,"AppleEffaceableStorage"=1,"IOPacketQueue"=7,"AppleBCMWLANStopwatch"=2,"OSString"=5378,"IOService"=131,"AppleEmbeddedI2CLightSensor"=1,"IOSlaveEndpoint"=1,"IOFlashController"=1,"IOUSBPipeRequestPool"=4,"AppleUSBEHCIDiagnostics"=1,"IOMikeyBusDeviceUserClient"=0,"AppleARMIOSerial"=1,"AppleBCMWLANCommander"=1,"IOAccelEventMachine"=1,"IOBigMemoryCursor"=0,"IOAccessoryPortUSB"=1,"EncryptingBlockStorageDevice"=1,"AppleBCMWLANTaskmaster"=2,"IOMikeyBusBulkPipeUserClient"=0,"IOAVCommandGate"=5,"IOHDIXCommand"=0,"IOSubMemoryDescriptor"=69,"AppleD2018PMUSensor"=3,"IOSlaveProcessor"=1,"AppleProfileReadCounterAction"=1,"IOMachPort"=452,"IONetworkUserClient"=0,"IOAVAudioInterface"=0,"IOFlashMedia"=2,"IOAccelCommandBufferPool"=0,"AppleEmbeddedAudioHeadsetSwitch"=0,"AppleS5L8950XIO"=1,"AppleBCMWLANChipManagerHSIC"=1,"IOUSBInterfaceIterator"=0,"IO80211QueueDescriptor"=3,"IOHIDInterface"=0,"AppleARMSPICommand"=32,"AppleVXD390UserClient"=0,"CDMAChannelPrimitive"=2,"IOUSBRequestPool"=1,"AppleUSBCableChangeEventSource"=1,"AppleBCMWLANIO80211APSTAInterface"=0,"EffacingMediaFilterUserClient"=0,"AppleProfilePMITriggerClient"=0,"IOUSBInterfaceUserClientV2"=0,"AppleBCMWLANHSICMdWrapper"=0,"IOAccessoryPortDataQueue"=2,"AppleS5L8930XWatchDogTimer"=1,"AppleH4CamIn"=1,"AppleOnboardSerialBusInterface"=1,"IOPMRequest"=0,"IOAccelRestartUserClient"=0,"AppleHDQGasGaugeControl"=1,"IOUSBNub"=2,"AppleBCMWLANChipManagerHSIC4330"=0,"com_belkin_f2cd0007_adapter"=0,"AppleBCMWLANChipManagerHSIC4334"=1,"IOPanicPlatform"=0,"IOPUserClient"=0,"AppleProfileTimestampAction"=1,"IOGraphicsAccelerator"=1,"AppleCSCodecMikey"=1,"MTIODataQueue"=1,"AppleEHCIitdMemoryBlock"=0,"IOInterruptEventSource"=56,"AppleCS42L81Mikey"=1,"IOSlaveMemoryBuffer"=1,"AppleM2ScalerCSCHal"=2,"IOAccelEventMachineBasic"=1,"IOServicePM"=61,"RSNSupplicant"=0,"AppleARMIO"=1,"IOHDIXControllerUserClient"=0,"IOFlashStorageDevice"=1,"OSDictionary"=4693,"M2ScalerDMACommand"=30,"IORS232SerialStreamSync"=1,"IOMbufMemoryCursor"=0,"AppleEmbeddedAudio"=2,"RootDomainUserClient"=37,"AppleProfileCallstackAction"=1,"AppleD2018PMUSensorFunction"=2,"AppleS5L8930XUSBArbitrator"=1,"IOAccelDevice"=1,"IOPMWorkQueue"=1,"IOPlatformDevice"=13,"AppleTriStarDock"=1,"IOMikeyBusDockPort"=1,"IOEthernetController"=2,"AppleFairplayTextCrypter"=1,"IODeblocker"=0,"ApplePerformanceCounterManagerUserClient"=0,"AppleBCMWLANCore"=1,"AppleD2018PMUPowerSource"=1,"IOFlashStoragePartition"=8,"IOAVAsyncEventSource"=9,"IOAccelShared"=1,"AppleARMNMI"=0,"AppleBCMWLANBusInterface"=1,"AppleCSI2CAudio"=0,"PMTraceWorker"=1,"IOMemoryMap"=609,"LogManagerDevice"=2,"TextCrypterSession"=0,"IOSocketEventSource"=0,"AppleEmbeddedAudioDevice"=2,"AppleLIS302DL"=0,"IOAVElement"=0,"AppleUSBIntrSrc"=0,"IOHIDElement"=0,"AppleProfileTimeTriggerClient"=0,"AppleCSDS911CodecMikey"=1,"IOSurfaceDeviceMemoryRegion"=1,"IOPolledInterface"=0,"IOStreamBuffer"=0,"OSCollectionIterator"=375,"AppleMultitouchN1SPI"=0,"AppleS5L8940XPerformanceControllerFunctionEnableCore"=0,"AppleARMCFIFlashController"=0,"AppleARMCHRPNVRAM"=0,"PixelBacklightModulator"=1,"IOAVServiceUserClient"=0,"AppleARMFunctionPerfAdvise"=0,"MTSPIBootloader_N1"=0,"IODPVirtualDevice"=0,"AppleS5L8940XPL310"=0,"IOPFMI_QUEUE"=1,"AppleNANDFTL"=1,"IODTPlatformExpert"=1,"AppleS5L8940XDWIVoltageFunction"=0,"PMKSACache"=1,"AppleS5L8920XGPIOFunction"=0,"AppleEmbeddedHIDEventService"=8,"SGXDriver554"=1,"AppleH4CamInUserClient"=0,"AppleSamsungDPTXControllerS5L8930X"=0,"AppleS5L8940XPerformanceController"=0,"AppleS5L8920XGPIOIC"=0,"IODARTMapperClient"=0,"AppleProfileTriggerClient"=0,"IOHDIXHDDriveNub"=0,"IOAccelContext"=1,"LwVMPartition"=2,"AppleARMTraceController"=0,"AppleSamsungPKE"=1,"AppleKeyStore"=1,"AppleCSSPIAudio"=1,"AppleAE2MCA"=2,"IOAVAudioChannelLayoutElement"=0,"IOAVElementArray"=0,"AppleTriStarBuiltIn"=1,"IOAVEventLog"=1,"IOAVControllerAddDeviceCompletion"=0,"AppleARMFunctionUSBDataMonitor"=2,"AppleAC3Passthrough"=1,"OSData"=2531,"IOUSBController"=1,"AppleProfileTrigger"=4,"IODARTVMSpace"=4,"IOUserEthernetInterface"=0,"IOStorage"=4,"AppleARMIICController"=1,"IOHIDEventService"=3,"IOAESAcceleratorUserClient"=0,"AppleS5L8920XPerformanceController"=0,"AppleARMIISCommand"=64,"AppleEffaceableStorageUserClient"=0,"AppleARMSlowAdaptiveClockingManager"=1,"IODMACommand"=233,"AppleEHCIIsochTransferDescriptor"=0,"AppleProfileManualTrigger"=1,"AppleARMSoftIICController"=0,"PMSettingObject"=1,"IONVRAMController"=1,"IOServiceMessageUserNotification"=152,"IOConditionLock"=0,"EncryptedMediaFilter"=0,"IORootParent"=1,"IOFilterScheme"=1,"CDMAChannel"=11,"IOOutputQueue"=1,"AppleISL29023"=0,"AppleBCMWLANTestManager"=1,"IO80211ScanManager"=1,"AppleNANDFactoryBBT"=1,"IMGSGXResource"=291,"IOSerialDriverSync"=0,"IOSurface"=131,"AppleMultitouchSPIUserClient"=1,"AppleUSBEHCIRemovablePort"=1,"AppleEHCIIsochEndpoint"=0,"IOAVAudioElement"=0,"AppleUSBHSICDevice"=1,"AppleARMFunctionIISRoute"=4,"AppleEmbeddedI2CAccelerometer"=1,"EmbeddedIOP"=2,"IOPMrootDomain"=1,"IOUserClient"=16,"IOUSBCommandPool"=2,"AppleM2ScalerCSCDriver"=1,"com_apple_platform_AppleKernelStorage"=1,"AppleJPEGDriverUserClient"=0,"IOAccelAllocation"=1,"ApplePerformanceMonitor"=0,"IOUserNotification"=2,"AppleTMP106"=0,"BTReset"=1,"AppleS5L8920XI2CController"=0,"IONetworkStackUserClient"=1,"CDMAChannelM2M"=2,"AppleImage3NORAccessUserClient"=1,"_IOOpenServiceIterator"=0,"AppleARMPMUPowerSource"=0,"IOKitDiagnostics"=1,"IOHIDUserClientIniter"=88,"MTSPIBootloader_TwoStage"=0,"AppleMobileFileIntegrityUserClient"=0,"AppleEmbeddedUSBDevice"=0,"IMGSGXGLContext"=1,"NAND_QUEUE"=3,"IOSurfaceRoot"=1,"IOUSBLog"=1,"IOAccelCommandBuffer"=0,"IOBlockStorageDriver"=1,"AppleARMNORFlashDevice"=0,"AppleOSXPerformanceCounter"=0,"IOPowerConnection"=58,"IOHIDEventQueue"=0,"PMEventDetails"=0,"IOAVService"=0,"IOGUIDPartitionScheme"=1,"AppleA5IOP"=1,"AppleUSBMergeNub"=0,"IOAccelGLContext"=1,"AppleA5AE2"=1,"USBStringIndex"=1,"IOUSBDeviceUserClientIniter"=6,"AppleAKM8973S"=0,"AppleCLCD"=1,"AppleD2018PMUCurrentSensor"=20,"AppleMPU3100"=0,"IOSHA1AcceleratorCommand"=0,"AppleEffaceableNAND"=1,"AppleARMMIPIDSIDevice"=0,"IOSurfaceClient"=127,"AppleNANDConfigAccess"=1,"AppleTSL2561"=0,"EncryptedMediaFilterUserClient"=0,"LogManager"=1,"IOCommandQueue"=0,"AppleVXE380Driver"=1,"AppleHPA00330ATempSensor"=0,"IOAVAUPPacket"=0,"AppleUSBEHCIHubInfo"=0,"IOP_s5l8950xae2_firmware"=1,"IOAccessoryTransport"=2,"IOSortableConfigurationDescriptor"=0,"AppleD2018PMUVoltageSensor"=33,"IOAccelEventMachineSingle"=0,"IOAccelFIFOChannel"=1,"IO80211AWDLPeer"=0,"AppleSecondaryAudio"=2,"AppleD2018PMUTempSensor"=20,"AppleOnboardSerialBSDClient"=5,"IODARTMapper"=3,"AppleUSBEHCIPort"=2,"AppleRawAddressSpaceUserClient"=0,"IOBasicOutputQueue"=1,"IOAudio2DeviceUserClient"=5,"IOAudio2Device"=2,"IOAVInterface"=0,"IOAccessoryDock9Pin"=1,"M2ScalerZoomControl"=2,"IMGSGXTAChannel"=3,"AppleARMIICUserClient"=0,"AppleS5L8950XPerformanceControllerFunctionEnableCore"=2,"AppleImage3NORAccess"=1,"MIEDriver"=0,"AppleARMBacklight"=1,"AppleSamsungDPTXLinkCalibration"=0,"IOSharedDataQueue"=1,"AppleProfileKEventTriggerClient"=0,"AppleProfileKEventTrigger"=1,"AppleARMSPIDevice"=2,"AppleARMPE"=1,"IOPRNGAcceleratorUserClient"=0,"ScalerMMU"=1,"AppleUSBEHCI"=1,"IOMikeyBusTrafficChannel"=0,"AppleMobsiTmpSADC"=6,"IOAccelCLContext"=0,"AppleS5L8950XPerformanceControllerFunctionNCOFrequency"=4,"IONetworkInterface"=1,"IOUSBUserClientInit"=1,"IOHIDEventServiceQueue"=15,"ApplePMGRTempSensor"=2,"IOHIDEventRepairDriver"=0,"AppleVXE380UserClient"=0,"M2ScalerCSCColorConversionControl"=2,"IOWatchDogTimer"=1,"IOAudio2TransformerUserClient"=0,"IOFlashBlockDevice"=1,"IOHDIXController"=1,"IOCPUInterruptController"=1,"AppleSamsungSPIController"=2,"IOUserEthernetResource"=1,"IOHIDEvent"=0,"AppleCS42L81Audio"=1,"AppleBCMWLANBufParser"=0,"IONetworkController"=1,"IO80211VirtualInterface"=1,"AppleARMNORFlashController"=0,"IOAVControllerUserClient"=0,"AppleBCMWLANPacketCompleter"=1,"AppleFairplayTextCrypterSession"=0,"AppleEmbeddedUSBArbitrator"=1,"AppleS5L8920XI2SController"=0,"AppleBCMWLANNetManager"=1,"IOUSBDeviceInterface"=6,"IO80211CommandQueue"=23,"AppleAE2I2SSwitch1"=0,"IODTNVRAM"=1,"IMGSGXTQChannel"=3,"IOAccelStatistics"=1,"IOUSBRequestCompleter"=1,"AppleKeyStoreUserClient"=9,"OSIterator"=2,"AppleProfileTimeTrigger"=1,"AppleAP3GDL"=1,"IOUSBCommand"=50,"IOSharedInterruptController"=0,"IOAccelDisplayMachine"=1,"AppleBCMWLANUserClient"=0,"IOUSBPipeRequest"=60,"IOBlockStorageDevice"=1,"IOPlatformExpert"=1,"IOAccessoryDock30Pin"=0,"IO80211Peer"=3,"IOAccelMemoryAllocator"=0,"IOMikeyBusFunctionGroup"=0,"IOSlaveCPU"=2,"IO80211Interface"=1,"IONetworkStack"=1,"IOCommandGate"=298,"AppleARMPWMDevice"=0,"ApplePerformanceCounterReservation"=0,"IOHIDClientData"=88,"AppleBCMWLANPacketReceiver"=1,"AppleRawPhysicalMemoryAddressSpace"=0,"AppleEmbeddedKeyboard"=0,"IOUSBWorkLoop"=1,"IOP_s5l8950xiop_firmware"=1,"AppleSCCTempSensor"=2,"IOAudio2TransformerStream"=6,"AppleARMIISController"=2,"NANDFTLCommandGate"=1,"IONetworkMedium"=3,"IOUSBDevicePipe"=9,"IOGeneralMemoryDescriptor"=257,"AppleUSBHSICPort"=1,"AppleD2018PMUSTATFunction"=2,"_IOServiceInterestNotifier"=174,"AppleProfilePMITrigger"=1,"IOLittleMemoryCursor"=0,"AppleUSBComposite"=0,"IOEventSource"=14,"IOTimerEventSource"=326,"IO80211PeerExtendedStats"=0,"IODPEventLog"=2,"IOUserEthernetResourceUserClient"=0,"IO80211ServiceRequestDescriptor"=0,"IOAccelEventMachineEqual"=0,"AppleARMPassthroughPowerSource"=0,"AppleARMSlowAdaptiveClockingDomain"=0,"AppleBCMWLANConfigManager"=1,"AppleMultitouchZ2SPI"=1,"IOSlaveFirmware"=2,"IOCommandPool"=17,"NANDIO"=32,"IO80211P2PInterface"=1,"OSLiveNumber"=30,"AppleVXD390"=1,"AppleBCMWLANCommand"=32,"IODMAEventSource"=11,"AppleUSBPhy"=1,"AppleBCMWLANHSICDevice"=1,"IOConditionGate"=10,"IOUSBControllerV2"=1,"AppleM2ScalerCSCDriverUserClient"=0,"IOUSBInterface"=1,"IODPController"=1,"IOUSBDeviceUserClientV2"=0,"IOMediaBSDClient"=4,"AppleBCMWLANIO80211VirtualInterface"=1,"IOPMinformee"=19,"ApplePerformanceMonitorContext"=0,"IOSurfaceDeviceCache"=127,"AppleMikeyReceiver"=1,"IOAppleLabelScheme"=0,"IONaturalMemoryCursor"=0,"IOHIDDevice"=0,"AppleBCMWLANChipUART"=1,"AppleS5L8940XDWIBacklightFunction"=1,"IOMemoryCursor"=4,"IOAccelEventMachineList"=0,"AppleS5L8940XPerformanceControllerFunctionNCOFrequency"=0,"IODPService"=0,"AppleEmbeddedAudioExternalAmp"=0,"IOAccelGPURestartReport"=0,"OSObject"=104,"AppleTSL2581"=1,"AppleBCMWLANProximityInterface"=1,"AppleInterruptController"=1,"IMGSGXChannel"=3,"AppleSamsungDPTXControllerS5L8950X"=0,"AppleD2018PMUBacklightEnableFunction"=1,"IOFlashControllerUserClient"=0,"IOCommand"=128,"AppleDisplayPipe"=1,"IOAcceleratorES"=1,"IOMemoryDescriptor"=5,"IMGSGXShared"=2,"AppleCSCodecMikeyBus"=1,"AppleNANDFirmware"=1,"IOMultiMemoryDescriptor"=21,"M2ScalerSrcDestCfgControl"=2,"AppleBCMWLANScanManager"=1,"IORegistryPlane"=4,"IOHIDResource"=1,"OSBoolean"=2,"AppleAE2I2SSwitch2"=1,"AppleARMRTC"=1,"AppleUSBHSICPortInterruptEventSource"=1,"IONetworkData"=12,"IOSimpleMbufMemoryDescriptor"=8,"OSSymbol"=3423,"AppleS5L8950XPerformanceController"=1,"AppleARMSPIController"=1,"IOAccessoryPortSerial"=1,"AppleBCMWLANWorkOrder"=32,"AppleA5AE2DeviceClockPutA5InWFIFunction"=4,"AppleNullTextCrypter"=1,"IOUSBControllerV3"=1,"IOPPNCommand"=2,"AppleProfileUtilitiesUserClient"=0,"AppleARMPerformanceControllerFunctionClockGate"=1,"IOPRNGAccelerator"=0,"AesIvBuffer"=4,"IOWorkLoop"=68,"IODARTMapperNub"=3,"OSCollection"=4,"AppleARMFunctionEventTimestamp"=1,"AppleRawSPRAddressSpace"=0,"IOMikeyBusController"=1,"IOResources"=1,"IOAccessoryDock30PinBuiltIn"=0,"AppleA5AE2DeviceClockFunction"=1,"AppleUSBEHCIARM"=1,"IOHIDResourceDeviceUserClient"=0,"OSSet"=794,"IOUSBLowLatencyCommand"=0,"AppleOSXPerformanceMonitor"=0,"AppleSocHot"=1,"AppleEmbeddedI2CGyro"=1,"AppleAKM8975B"=1,"AppleD2018PMURTC"=1,"IOSHA1AcceleratorUserClient"=0,"IOHIDEventServiceUserClient"=88,"AppleSamsungDPTXControllerS5L8945X"=1,"IO80211AWDLPeerManager"=1,"AppleBCMWLANBusInterfaceHSICShim"=1,"AppleS5L8930XPerformanceController"=0,"AppleWMShadow9I2CAudio"=0,"IOMikeyBusFunctionGroupUserClient"=0,"IO80211Controller"=1,"OSKext"=168,"IOAccelResource"=1,"IMGSGXAllocation"=231,"AppleBCMWLANChipManager"=1,"AppleBCMWLANHSICMbufWrappingAdapter"=45,"AppleD2018PMUWatchDogTimer"=0,"AppleARMFunctionIISActive"=1,"IOMbufNaturalMemoryCursor"=0,"AppleS5L8930XGPIOFunction"=34,"AppleARMMIPIDSIController"=0,"IO80211AWDLMulticastPeer"=1,"AppleBCMWLANChipImage"=1,"IOAESAcceleratorCommand"=32,"IOHIDResourceQueue"=0,"AppleSimpleUARTSync"=5,"IONotifier"=2,"AppleEmbeddedUSBiPod"=0,"IOInterruptController"=4,"AppleTriStarIDBusTransport"=1,"ApplePerformanceCounterManager"=1,"IOFlashPartitionScheme"=1,"AppleSamsungDPTXController"=1,"IOAVDMACommand"=4,"AppleBCMWLANCommandQueue"=14,"IODPServiceUserClient"=0,"AppleS5L8920XPerformanceControllerFunctionSuspendHelper"=0,"AppleBCMWLANBasebandMonitor"=0,"IOAVDevice"=1,"IOUSBRequest"=1,"IOHIDUserDevice"=0,"IOAccelDrawable"=0,"AppleBCMWLANTimeKeeper"=1,"IOPMPowerSourceList"=0,"IOPMPowerSource"=1,"IOMikeyBusBulkPipe"=0,"OSSerializer"=37,"AppleBCMWLANPacketTransmitter"=1,"IMGSGXEventMachine"=1,"IOEthernetInterface"=2,"IO80211ActionFrameDescriptor"=0,"IOUSBPortInterruptEventSource"=2,"AppleD2018PMUBacklightRampFunction"=0,"AppleProfileThreadInfoAction"=1,"IMGSGXStatistics"=1,"AppleJPEGHal"=2,"AppleSynopsysOTGDevice"=1,"IODPDevice"=1,"IOPMRequestQueue"=2,"KDIURL"=0,"LwVMPartialIOPool"=1,"AppleS5L8930XPerformanceControllerFunctionNCOFrequency"=0,"IOUSBDeviceInterfaceUserClient"=1,"AppleSimpleUARTCommand"=80,"AppleD2018PMUGPIOConfigFunction"=0,"IOFlashNVRAM"=1,"IOUSBPort"=1,"AppleWMShadowI2CAudio"=0,"IOKernelDebugger"=0,"AppleS5L8920XAudioComplex"=0,"AppleD2018PMULDOFunction"=4,"IOPMemory"=80,"AppleARMIISAudioDevice"=2,"IOPMinformeeList"=61,"OSOrderedSet"=239,"IOMbufLittleMemoryCursor"=0,"AppleD2018PMU"=1,"IOCatalogue"=1,"IOPKEAccelerator"=1,"IOSHA1Accelerator"=0,"IOPTimeoutSourceContext"=2,"AppleBSDKextStarter"=2,"IOPFMICommandGate"=1,"AppleARMDMAAudioDevice"=1,"IOConfigurationDescriptorOrderedSet"=0,"IOUSBIsocCommand"=50,"PMHaltWorker"=0,"IOHIDElementPrivate"=0,"AppleSwissPPNFTL"=1,"AppleEffaceableNOR"=0,"IOAccelSharedUserClient"=1,"IO80211PacketDescriptor"=1024,"AppleARMPWMBacklight"=0,"IOUSBCompositeDriver"=1,"AppleBCMWLANBSSBeacon"=9,"M2ScalerDARTVMAllocation"=0,"AppleEHCIsitdMemoryBlock"=0,"AppleBCMWLANBusInterfaceHSIC"=1,"IOSerialBSDClient"=5,"IOMikeyBusAudioDevice"=0,"IOAccessoryPortUserClient"=2,"IODMAController"=1,"IODARTVMAllocator"=1,"IODARTVMAllocatorGeneric"=2,"USBConfiguration"=4,"IOAccessoryIDBusTransport"=1,"AppleARMPerformanceControllerFunctionPowerGate"=1,"IOSlaveMemory"=1,"IOMikeyBusPort"=1,"IOUSBDevice"=1,"AppleARMPWM"=1,"AppleLIS331DLH"=1,"IODPControllerUserClient"=0,"IOHDIXHDDrive"=0,"AppleS5L8930XUSBPhyDataMonitor"=1,"AppleBCMWLANHSICMbufAdapter"=1,"IOAVVideoInterfaceUserClient"=0,"IOUSBDeviceController"=1,"AppleARMFunction"=35,"AppleEmbeddedAudioButtons"=1,"IOUSBControllerIsochEndpoint"=0,"IOAccessoryManagerUserClient"=0,"IOSurfaceMemoryRegion"=1,"IOAVVideoInterface"=0,"OSSerialize"=1,"AppleIOFSNANDConfigAccess"=1,"AppleTconTempSensor"=0,"IMGSGXParameterBuffer"=3,"DPBDriver"=1,"IOSerialStreamSync"=1,"AppleS5L8920XIO"=0,"OSMetaClass"=0,"_IOServiceNotifier"=39,"AppleOSXPerformanceCounterConfig"=0,"AppleEmbeddedUSBNub"=2,"IOMbufBigMemoryCursor"=0,"IOFilterInterruptEventSource"=37,"IOStream"=1,"IOUSBDeviceConfigurator"=0,"AppleS5L8930XDART"=2,"AppleUSBPhyServiceClient"=4,"AppleJPEGDriver"=1,"IOUSBArbitratorCommandGate"=1,"IOFlashPartitionSchemeUserClient"=0,"IOAccelFrameDelimiter"=0,"CDMAAES"=1,"AppleCS35L19Amp"=1,"AppleEmbeddedAudioPTTButton"=0,"IOPartitionScheme"=1,"AppleCSI2CMultipleAudio"=1,"AppleMobileFileIntegrity"=1,"ApplePerformanceCounter"=0,"IOFlashTranslationLayer"=1,"AppleARMCPU"=2,"IOStreamUserClient"=0,"IOTextCrypter"=2,"AppleWMShadow16I2CAudio"=0}}
+  | }
+  | 
+  +-o device-tree  <class IOPlatformExpertDevice, registered, matched, active, busy 0, retain 24>
+    | {
+    |   "manufacturer" = <"Apple Inc.">
+    |   "IOPlatformArgs" = <0060bc9d00a0bd9d0000000000000000>
+    |   "mlb-serial-number" = <444d50333330343736315a463157444245000000000000000000000000000000>
+    |   "region-info" = <43482f4100000000000000000000000000000000000000000000000000000000>
+    |   "secure-root-prefix" = <"md">
+    |   "name" = <"device-tree">
+    |   "#size-cells" = <01000000>
+    |   "device_type" = <"bootrom">
+    |   "IOPlatformUUID" = "REDACTED-UUID"
+    |   "IOBusyInterest" = "IOCommand is not serializable"
+    |   "model" = <"iPad3,4">
+    |   "platform-name" = <73356c3839353578000000000000000000000000000000000000000000000000>
+    |   "config-number" = <0000000000000000000000000000000000000000000000000000000000000000>
+    |   "firmware-min-capacity" = <00002000>
+    |   "clock-frequency" = <801a3b0c>
+    |   "serial-number" = <444d514c354d505a463138350000000000000000000000000000000000000000>
+    |   "compatible" = <"P101AP","iPad3,4","AppleARM">
+    |   "IOPlatformSerialNumber" = "REDACTED"
+    |   "AAPL,phandle" = <00000001>
+    |   "model-number" = <4d44353133000000000000000000000000000000000000000000000000000000>
+    |   "#address-cells" = <01000000>
+    |   "IONWInterrupts" = "IONWInterrupts"
+    | }
+    | 
+    +-o chosen  <class IOService, !registered, !matched, active, busy 0, retain 8>
+    | | {
+    | |   "die-id" = <90134608ce43343a>
+    | |   "dram-vendor" = <456c7069646100000000000000000000>
+    | |   "root-ticket-hash" = <REDACTED-UDID>
+    | |   "firmware-version" = <69426f6f742d313533372e392e353500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>
+    | |   "software-behavior" = <41010000000000000000000000000000>
+    | |   "chip-id" = <55890000>
+    | |   "name" = <"chosen">
+    | |   "production-cert" = <01000000>
+    | |   "display-scale" = <02000000>
+    | |   "software-bundle-version" = <00000000000000000000000000000000>
+    | |   "secure-boot" = <01000000>
+    | |   "random-seed" = <0000>
+    | |   "display-rotation" = <5a000000>
+    | |   "unique-chip-id" = <0af30272c2000000>
+    | |   "system-trusted" = <01000000>
+    | |   "board-id" = <00000000>
+    | |   "gid-aes-key" = <01000000>
+    | |   "debug-enabled" = <00000000>
+    | |   "uid-aes-key" = <01000000>
+    | |   "development-cert" = <00000000>
+    | |   "AAPL,phandle" = <00000002>
+    | |   "bootp-response" = <020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>
+    | |   "root-matching" = <3c646963743e3c6b65793e494f50726f7669646572436c6173733c2f6b65793e3c737472696e673e494f4d656469613c2f737472696e673e3c6b65793e494f50726f70657274794d617463683c2f6b65793e3c646963743e3c6b65793e506172746974696f6e2049443c2f6b65793e3c696e74656765723e313c2f696e74656765723e3c2f646963743e3c2f646963743e000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>
+    | |   "#address-cells" = <01000000>
+    | | }
+    | | 
+    | +-o memory-map  <class IOService, !registered, !matched, active, busy 0, retain 11>
+    | |   {
+    | |     "Kernel-__LAST" = <0020348000000000>
+    | |     "MemoryMapReserved-13" = <0000000000000000>
+    | |     "Kernel-__PRELINK_TEXT" = <0060398000509900>
+    | |     "MemoryMapReserved-10" = <0000000000000000>
+    | |     "AAPL,phandle" = <00000003>
+    | |     "Kernel-__PRELINK_INFO" = <00b0d28000b00900>
+    | |     "MemoryMapReserved-14" = <0000000000000000>
+    | |     "Kernel-__DATA" = <00202d8000e00600>
+    | |     "MemoryMapReserved-11" = <0000000000000000>
+    | |     "BootArgs" = <00a0dd8000100000>
+    | |     "name" = <"memory-map">
+    | |     "Kernel-__PRELINK_STATE" = <0020348000000000>
+    | |     "MemoryMapReserved-15" = <0000000000000000>
+    | |     "MemoryMapReserved-12" = <0000000000000000>
+    | |     "Kernel-__TEXT" = <0010008000102d00>
+    | |   }
+    | |   
+    | +-o iBoot  <class IOService, !registered, !matched, active, busy 0, retain 4>
+    |     {
+    |       "populate-registry-time" = <53f33700>
+    |       "start-time" = <d6980900>
+    |       "load-kernel-start" = <b78d2700>
+    |       "debug-wait-start" = <938d2700>
+    |       "name" = <"iBoot">
+    |       "AAPL,phandle" = <00000004>
+    |     }
+    |     
+    +-o aliases  <class IOService, !registered, !matched, active, busy 0, retain 4>
+    |   {
+    |     "name" = <"aliases">
+    |     "AAPL,phandle" = <00000009>
+    |   }
+    |   
+    +-o memory@0  <class IOService, !registered, !matched, active, busy 0, retain 4>
+    |   {
+    |     "name" = <"memory">
+    |     "reg" = <0000000000000000>
+    |     "device_type" = <"memory">
+    |     "AAPL,phandle" = <0000000a>
+    |   }
+    |   
+    +-o options  <class IODTNVRAM, registered, matched, active, busy 0, retain 8>
+    |   {
+    |     "boot-args" = ""
+    |     "auto-boot" = <"true">
+    |     "bootdelay" = <30>
+    |     "backlight-level" = <"1632">
+    |   }
+    |   
+    +-o cpus  <class IOPlatformDevice, registered, matched, active, busy 0, retain 11>
+    | | {
+    | |   "name" = <"cpus">
+    | |   "AAPL,phandle" = <00000006>
+    | |   "#address-cells" = <01000000>
+    | |   "#size-cells" = <00000000>
+    | | }
+    | | 
+    | +-o cpu0@0  <class IOPlatformDevice, registered, matched, active, busy 0, retain 12>
+    | |   {
+    | |     "fixed-frequency" = <00366e01>
+    | |     "function-enable_core" = <0000001065726f4301000000>
+    | |     "state" = <"running">
+    | |     "interrupts" = <c0000000a3000000c1000000>
+    | |     "IOInterruptSpecifiers" = (<c0000000>,<a3000000>,<c1000000>)
+    | |     "name" = <"cpu0">
+    | |     "device_type" = <"cpu">
+    | |     "function-ipi_dispatch_other" = <0000000e44495049c1000000>
+    | |     "interrupt-parent" = <0000000e>
+    | |     "bus-frequency" = <801a3b0c>
+    | |     "cpu-version" = <00000000>
+    | |     "timebase-frequency" = <00366e01>
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000")
+    | |     "function-ipi_dispatch" = <0000000e44495049c0000000>
+    | |     "function-cpu_idle" = <0000001049757063>
+    | |     "clock-frequency" = <0046c323>
+    | |     "compatible" = <"apple,swift","ARM,v7">
+    | |     "AAPL,phandle" = <00000007>
+    | |     "peripheral-frequency" = <408d1d06>
+    | |     "reg" = <00000000>
+    | |     "memory-frequency" = <80161d1f>
+    | |   }
+    | |   
+    | +-o cpu1@1  <class IOPlatformDevice, registered, matched, active, busy 0, retain 12>
+    |     {
+    |       "device_type" = <"cpu">
+    |       "IOInterruptControllers" = ("IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000")
+    |       "function-cpu_idle" = <0000001049757063>
+    |       "function-ipi_dispatch_other" = <0000000e44495049c3000000>
+    |       "reg" = <01000000>
+    |       "bus-frequency" = <801a3b0c>
+    |       "state" = <"waiting">
+    |       "AAPL,phandle" = <00000008>
+    |       "timebase-frequency" = <00366e01>
+    |       "IOInterruptSpecifiers" = (<c2000000>,<a6000000>,<c3000000>)
+    |       "interrupt-parent" = <0000000e>
+    |       "compatible" = <"apple,swift","ARM,v7">
+    |       "name" = <"cpu1">
+    |       "function-enable_core" = <0000001065726f4302000000>
+    |       "clock-frequency" = <0046c323>
+    |       "interrupts" = <c2000000a6000000c3000000>
+    |       "function-ipi_dispatch" = <0000000e44495049c2000000>
+    |     }
+    |     
+    +-o pram@BFFFC000  <class IOPlatformDevice, registered, matched, active, busy 0, retain 7>
+    |   {
+    |     "name" = <"pram">
+    |     "reg" = <00c0ffbf00400000>
+    |     "device_type" = <"pram">
+    |     "AAPL,phandle" = <0000000b>
+    |     "IODeviceMemory" = (({"address"=18446744072635793408,"length"=16384}))
+    |   }
+    |   
+    +-o vram@BDBFC000  <class IOPlatformDevice, registered, matched, active, busy 0, retain 8>
+    |   {
+    |     "name" = <"vram">
+    |     "reg" = <00c0bfbd00004002>
+    |     "device_type" = <"vram">
+    |     "AAPL,phandle" = <0000000c>
+    |     "IODeviceMemory" = (({"address"=18446744072598044672,"length"=37748736}))
+    |   }
+    |   
+    +-o arm-io@3FB00000  <class IOPlatformDevice, registered, matched, active, busy 0, retain 60>
+    | | {
+    | |   "chip-revision" = <20000000>
+    | |   "IOInterruptSpecifiers" = (<7c000000>,<7d000000>)
+    | |   "IODeviceMemory" = (({"address"=1068498944,"length"=4096}),({"address"=1069547520,"length"=4096}))
+    | |   "interrupts" = <7c0000007d000000>
+    | |   "name" = <"arm-io">
+    | |   "function-clock_gate" = <00000010476b6c63>
+    | |   "#size-cells" = <01000000>
+    | |   "hsic-enabled" = <>
+    | |   "device_type" = <"s5l8955x-io">
+    | |   "iommu-present" = <>
+    | |   "interrupt-parent" = <0000000e>
+    | |   "usbphy-frequency" = <00366e01>
+    | |   "function-power_gate" = <0000001047727770>
+    | |   "IOInterruptControllers" = ("IOInterruptController0E000000","IOInterruptController0E000000")
+    | |   "bus-timeout" = <ffff7f00>
+    | |   "compatible" = <"arm-io,s5l8955x","arm-io,s5l8950x">
+    | |   "clock-frequencies" = <00366e010046c323000000000084d71780161d1f8084273d00692017009aad4e00389c1c00000000000000008084273d0069201780161d1f80161d1f0046c323801a3b0c20e1490f808162140069201700000000801a3b0c8066ab1320e1490f80816214401c3901801a3b0c80f93703801a3b0c20e1490f00389c1c001c4e0e801a3b0c801a3b0c20e1490f801a3b0c408d1d06408d1d0620e1490f408d1d06408d1d068081621400000000006cdc0200366e0100000000801a3b0cdd68da01c040310a801a3b0cc256a80000366e0100366e0100366e0100366e0100366e0140420f0050c3000000389c1c006cdc02001bb70080816214000000000000000000389c1c006cdc02000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>
+    | |   "AAPL,phandle" = <0000000d>
+    | |   "#address-cells" = <01000000>
+    | |   "reg" = <0000b03f001000000000c03f00100000>
+    | |   "ranges" = <000000000000003000000010>
+    | | }
+    | | 
+    | +-o aic@F200000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "IODeviceMemory" = (({"address"=1059061760,"length"=65536}))
+    | |     "target-destinations" = <a300000001000000a600000002000000>
+    | |     "device_type" = <"interrupt-controller">
+    | |     "IOInterruptControllers" = ("IOPlatformInterruptController","IOPlatformInterruptController")
+    | |     "reg" = <0000200f00000100>
+    | |     "#main-cpus" = <02000000>
+    | |     "ipid-mask" = <0f0000000000000000000000000000000000000000000000>
+    | |     "AAPL,phandle" = <0000000e>
+    | |     "IOInterruptSpecifiers" = (<00000000>,<01000000>)
+    | |     "compatible" = <"aic,1">
+    | |     "#interrupt-cells" = <01000000>
+    | |     "name" = <"aic">
+    | |     "interrupt-controller" = <"master">
+    | |     "#address-cells" = <00000000>
+    | |     "InterruptControllerName" = "IOInterruptController0E000000"
+    | |   }
+    | |   
+    | +-o gpio@FA00000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "IODeviceMemory" = (({"address"=1067450368,"length"=4096}))
+    | |     "device_type" = <"interrupt-controller">
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "#interrupt-groups" = <08000000>
+    | |     "reg" = <0000a00f00100000>
+    | |     "#gpio-ports" = <1f000000>
+    | |     "AAPL,phandle" = <0000000f>
+    | |     "IOInterruptSpecifiers" = (<77000000>)
+    | |     "interrupt-parent" = <0000000e>
+    | |     "compatible" = <"gpio,s5l8955x","gpio,s5l8950x","gpio,s5l8930x">
+    | |     "#interrupt-cells" = <02000000>
+    | |     "interrupt-controller" = <>
+    | |     "#address-cells" = <00000000>
+    | |     "interrupts" = <77000000>
+    | |     "name" = <"gpio">
+    | |     "InterruptControllerName" = "IOInterruptController0F000000"
+    | |   }
+    | |   
+    | +-o pmgr@F100000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "device-clocks-min" = <10000000>
+    | |     "firmware-p-perf-state" = <05000000>
+    | |     "nominal-performance1" = <55d50000>
+    | |     "voltage-states0" = <0000010000800000>
+    | |     "device_type" = <"timer">
+    | |     "dvb-boost-timeout" = <a00f0000>
+    | |     "dvb-thermal-period" = <40420f00>
+    | |     "#performance-domains" = <02000000>
+    | |     "clock-ids" = <3d0100003e0100003f010000>
+    | |     "boost-performance1" = <e8b70000>
+    | |     "firmware-m-perf-states" = <02000000030000000400000005000000>
+    | |     "device-clocks-max" = <80000000>
+    | |     "#bridges" = <03000000>
+    | |     "name" = <"pmgr">
+    | |     "compatible" = <"pmgr,s5l8955x","pmgr,s5l8950x">
+    | |     "nominal-performance0" = <00000100>
+    | |     "dvd-period" = <401f0000>
+    | |     "bridge-settings" = <000000003f3f0000040000003f3f000008010000070700000c0100000404000008020000070700000c02000004040000080300003f3f00000c0300003f3f0000080400003f3f00000c0400003f3f000008040100000000000804010001000001080401000200000208040100030000030c040100000000000c040100010000010c040100020000020c04010003000003140300000101010114040000010101010000000000000000080002003f3f00000c0002000f0f0000080102003f3f00000c0102003f3f0000080202003f3f00000c0202003f3f0000080302003f3f00000c0302003f3f000008040300000000000804030001000001080403000200000208040300030000030c040300000000000c040300010000010c040300020000020c0403000300000310030200000100000000000000000000040004003f3f00000c000400181800001c0004003f3f0000180004003f3f0000240004003f3f0000200004000f0f000008040500000000000c0405000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>
+    | |     "amc-pwrmntparam" = <ff100010>
+    | |     "turbolag-timeout" = <a0860100>
+    | |     "device-clocks" = <0800000000000000000000000000000000000000435055300000000000000000000000000000000100000000000000000000000000000000435055310000000000000000000000000000000802010000000000000b0000000000000048504552462d4e525400000000000000000000090202000000000000131800000000000048504552462d525400000000000000000000000a0000000009000000140000000000000048504552462d495350000000000000000000000b00000000000000002800000000000000415544494f00000000000000000000000100080e000000000000000000000000000000005247424f55542d4c41524745000000000100080f000000000000000000000000000000004455414c2d444953504c4159000000000000001000000000000000002f000000000000005344494f00000000000000000000000000000011000000000000000030000000000000005348412d31000000000000000000000000000012000000000000000031000000000000005348412d3200000000000000000000000100001400000000000000003200000000000000464d49300000000000000000000000000000001500000000000000003300000000000000464d49302d42434800000000000000000100001600000000000000003400000000000000464d49310000000000000000000000000000001700000000000000003500000000000000464d49312d42434800000000000000000000001800000000000000003600000000000000464d492d444c4c0000000000000000000000001a00000000000000003900000000000000535049300000000000000000000000000000001b00000000000000003a00000000000000535049310000000000000000000000000000001c00000000000000003b00000000000000535049320000000000000000000000000000001d00000000000000003c00000000000000535049330000000000000000000000000000001e00000000000000003d00000000000000535049340000000000000000000000000000031f00000000000000003e00000000000000554152543000000000000000000000000000002000000000000000003f00000000000000554152543100000000000000000000000000002100000000000000004000000000000000554152543200000000000000000000000000002200000000000000004100000000000000554152543300000000000000000000000000002300000000000000004200000000000000554152543400000000000000000000000000002400000000000000004300000000000000554152543500000000000000000000000000032500000000000000004400000000000000554152543600000000000000000000000000002800000000000000004500000000000000504b45000000000000000000000000000000002900000000000000004600000000000000493243300000000000000000000000000000002a00000000000000004700000000000000493243310000000000000000000000000000002b00000000000000004800000000000000493243320000000000000000000000000000002c0000000000000000490000000000000050574d000000000000000000000000000000033000000000000000001e000000000000004344494f0000000000000000000000000000033100000000000000001f0000000000000043444d410000000000000000000000000000103200000000000000002000000000000000494f500000000000000000000000000000000004000000000000000021000000000000005550455246000000000000000000000005000005000000000400000024000000000000005553423131484f535400000000000000000000060000000004000000270000000000000055534252454730000000000000000000000000070000000000000000000000005a0000005553422d465245452d434c4b0000000000000034000000000406000000000000000000005553422d50485900000000000000000001000035000000000400000022000000000000005553424f544730000000000000000000000000360000000004070000230000000000000055534232484f53543000000000000000000000370000000004060000250000000000000055534232484f5354305f4f484349000000000038000000000405060026000000000000005553423131484f53545f4f48434900000000003a0000000004070000500000000000000055534232484f535431000000000000000000003b0000000004060000510000000000000055534232484f5354315f4f48434900000000003c000000000000000000000000530000005553422d504859302d434c4b000000000000003d000000000000000000000000590000005553422d504859312d434c4b00000000010000400000000000000000090a0000000000004746580000000000000000000000000080000041000000000000000000000000000000004746582d4641535400000000000000000000004802000000080000000000000000000000444152542d4e525400000000000000000100004900000000080000000c00000000000000564445430000000000000000000000008000004a00000000000000000000000000000000564445432d46415354000000000000000100004b0000000008000000120000000000000056454e430000000000000000000000008001004c0000000000000000000000000000000056454e432d46415354000000000000000100004d00000000080000000d000000000000005343414c4552300000000000000000008000004e000000000000000000000000000000005343414c4552302d46415354000000000100004f00000000080000000e000000000000005343414c45523100000000000000000080000050000000000000000000000000000000005343414c4552312d46415354000000000100005100000000080000000f000000000000004a50454730000000000000000000000080000052000000000000000000000000000000004a504547302d4641535400000000000001000053000000000800000010000000000000004a50454731000000000000000000000080000054000000000000000000000000000000004a504547312d464153540000000000000000015c03000000090f0000161a000000000000434c43440000000000000000000000000000005e03000000090e0f00171c0000000000005247424f5554000000000000000000000000055f000000000e00000000000000000000005247424f55542d534d414c4c000000000000006000000000090000001d0000000000000044504c494e4b000000000000000000000000006100000000090000001b0000000000000054562d4f55540000000000000000000000000162000000000900000015000000000000004544500000000000000000000000000000000064000000000a0000000000000000000000444152542d525400000000000000000001001065000000000a00000000000000000000004953500000000000000000000000000000001068000000000b00000000000000000000004145320000000000000000000000000000000069000000000b0000002900000000000000493253300000000000000000000000000000006a000000000b0000002a00000000000000493253310000000000000000000000000000006b000000000b0000002b00000000000000493253320000000000000000000000000000006c000000000b0000002c00000000000000493253332f4d434131000000000000000000006d000000000b0000002d00000000000000535044494600000000000000000000000000006e000000000b00000038000000000000004d4341000000000000000000000000000500007e00000000000000004c00000000000000535749000000000000000000000000000000037f00000000000000004d0000000000000044574900000000000000000000000000>
+    | |     "pdmvr-rules" = <02000101>
+    | |     "amc-optmradjen" = <00014020>
+    | |     "dvc-active-timeout" = <a00f0000>
+    | |     "voltage-states1" = <aaaa0100f7fd000055d50000e8b7000000000000000000000000000000000000>
+    | |     "IODeviceMemory" = (({"address"=1058013184,"length"=28672}),({"address"=1065353216,"length"=4096}),({"address"=952107008,"length"=4096}),({"address"=953155584,"length"=4096}),({"address"=954204160,"length"=4096}),({"address"=955252736,"length"=4096}),({"address"=978321408,"length"=4096}),({"address"=979369984,"length"=4096}))
+    | |     "firmware-v-perf-states" = <0300000002000000>
+    | |     "reg" = <0000100f007000000000800f001000000000c008001000000000d008001000000000e008001000000000f008001000000000500a001000000000600a00100000>
+    | |     "dvc-grace-period" = <64000000>
+    | |     "AAPL,phandle" = <00000010>
+    | |     "dvb-relax-timeout" = <e02e0000>
+    | |     "performance-domain-features" = <0100010000070100>
+    | |     "dvd-threshold" = <e8030000>
+    | |   }
+    | |   
+    | +-o wdt@F103020  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "IODeviceMemory" = (({"address"=1058025504,"length"=16}))
+    | |     "device_type" = <"wdt">
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "clock-ids" = <04000000>
+    | |     "wdt-version" = <01000000>
+    | |     "reg" = <2030100f10000000>
+    | |     "AAPL,phandle" = <00000011>
+    | |     "IOInterruptSpecifiers" = (<04000000>)
+    | |     "interrupt-parent" = <0000000e>
+    | |     "compatible" = <"wdt,s5l8955x","wdt,s5l8950x","wdt,s5l8930x","wdt,s5l8920x">
+    | |     "name" = <"wdt">
+    | |     "interrupts" = <04000000>
+    | |   }
+    | |   
+    | +-o cdma@7000000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "max-channel" = <2b000000>
+    | |     "interrupts" = <330000003400000035000000360000003700000038000000390000003a0000003b0000003c0000003d0000003e0000003f000000400000004100000042000000430000004400000045000000460000004700000048000000490000004a0000004b0000004c0000004d0000004e0000004f000000500000005100000052000000530000005400000055000000560000005700000058000000590000005a0000005b0000005c0000005d000000>
+    | |     "IOInterruptSpecifiers" = (<33000000>,<34000000>,<35000000>,<36000000>,<37000000>,<38000000>,<39000000>,<3a000000>,<3b000000>,<3c000000>,<3d000000>,<3e000000>,<3f000000>,<40000000>,<41000000>,<42000000>,<43000000>,<44000000>,<45000000>,<46000000>,<47000000>,<48000000>,<49000000>,<4a000000>,<4b000000>,<4c000000>,<4d000000>,<4e000000>,<4f000000>,<50000000>,<51000000>,<52000000>,<53000000>,<54000000>,<55000000>,<56000000>,<57000000>,<58000000>,<59000000>,<5a000000>,<5b000000>,<5c000000>,<5d000000>)
+    | |     "name" = <"cdma">
+    | |     "cdma-version" = <05000000>
+    | |     "interrupt-parent" = <0000000e>
+    | |     "device_type" = <"cdma">
+    | |     "AAPL,phandle" = <00000012>
+    | |     "reg" = <0000000700d002000000800700900000>
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000")
+    | |     "IODeviceMemory" = (({"address"=922746880,"length"=184320}),({"address"=931135488,"length"=36864}))
+    | |   }
+    | |   
+    | +-o sha2@200000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 7>
+    | |   {
+    | |     "dma-parent" = <00000012>
+    | |     "IODeviceMemory" = (({"address"=807403520,"length"=4096}))
+    | |     "device_type" = <"sha2">
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "clock-ids" = <25010000>
+    | |     "dma-coherent" = <01000000>
+    | |     "slave-dma-only" = <>
+    | |     "reg" = <0000200000100000>
+    | |     "AAPL,phandle" = <00000013>
+    | |     "clock-gates" = <12000000>
+    | |     "IOInterruptSpecifiers" = (<26000000>)
+    | |     "interrupt-parent" = <0000000e>
+    | |     "compatible" = <"sha,s5l8955x","sha,s5l8950x","sha,s5l8940x">
+    | |     "name" = <"sha2">
+    | |     "dma-channels" = <04000000200020300400100001000000>
+    | |     "interrupts" = <26000000>
+    | |   }
+    | |   
+    | +-o flash-controller0@1200000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 9>
+    | | | {
+    | | |   "function-device0_reset" = <00000010545352412f000000>
+    | | |   "IODeviceMemory" = (({"address"=824180736,"length"=4096}),({"address"=824442880,"length"=4096}),({"address"=824705024,"length"=4096}),({"address"=825229312,"length"=4096}),({"address"=825491456,"length"=4096}),({"address"=825753600,"length"=4096}),({"address"=822083584,"length"=16}))
+    | | |   "device_type" = <"fmi">
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000","IOInterruptController0E000000")
+    | | |   "clock-ids" = <26010000>
+    | | |   "dma-coherent" = <01000000>
+    | | |   "reg" = <0000200100100000000024010010000000002801001000000000300100100000000034010010000000003801001000000000000110000000>
+    | | |   "AAPL,phandle" = <00000014>
+    | | |   "clock-gates" = <REDACTED-UDID>
+    | | |   "power-gates" = <REDACTED-UDID>
+    | | |   "IOInterruptSpecifiers" = (<21000000>,<22000000>)
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "compatible" = <"fmi,s5l8955x","fmi,s5l8950x","fmi,s5l8920x">
+    | | |   "name" = <"flash-controller0">
+    | | |   "interrupts" = <2100000022000000>
+    | | |   "function-device1_reset" = <000000105453524131000000>
+    | | | }
+    | | | 
+    | | +-o disk  <class IOFlashStorageDevice, registered, matched, active, busy 0, retain 8>
+    | |     {
+    | |       "write-pre-clks" = <03000000>
+    | |       "power-delay" = <80f0fa02>
+    | |       "adl-clks" = <4c000000>
+    | |       "cau-bits" = 1
+    | |       "ecc-correctable" = 0
+    | |       "#page-sectors" = 32
+    | |       "write-hold-clks" = <01000000>
+    | |       "#page-bytes" = 16384
+    | |       "device_type" = <"nand">
+    | |       "whr-clks" = <1e000000>
+    | |       "blocks-cau" = <28080000>
+    | |       "dbg-chipids" = <00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>
+    | |       "device-readid" = REDACTED
+    | |       "#bootloader-bytes" = 1536
+    | |       "bfn-max-spares" = 18
+    | |       "ce-hold-clks" = <03000000>
+    | |       "#ce" = 2
+    | |       "write-setup-clks" = <03000000>
+    | |       "diag-bits" = <01000000>
+    | |       "AAPL,phandle" = <00000015>
+    | |       "match-oddeven-caus" = <10000000>
+    | |       "metadata-whitening" = <01000000>
+    | |       "ppn-ftl-ver" = 2
+    | |       "valid-meta-per-logical-page" = 16
+    | |       "ppn-device" = Yes
+    | |       "read-dccycle-clks" = <03000000>
+    | |       "#databus" = 2
+    | |       "enable-vref" = <01000000>
+    | |       "#spare-bytes" = 64
+    | |       "block-stride" = 128
+    | |       "enable-diff-dqs" = <00000000>
+    | |       "read-hold-clks" = <01000000>
+    | |       "ecc-threshold" = 0
+    | |       "#die-ce" = <01000000>
+    | |       "is-bfn-partitioned" = Yes
+    | |       "name" = <"disk">
+    | |       "ce-setup-clks" = <05000000>
+    | |       "meta-per-logical-page" = 16
+    | |       "#block-pages" = 128
+    | |       "default-ftl-version" = <01000000>
+    | |       "max-transaction-size" = <00010000>
+    | |       "bbt-format" = 10
+    | |       "ppn-features" = <00000000000000000000000000000000000000000000000000000000000000000000000000000000>
+    | |       "controllers" = ({"tPURST"=10,"tWC"=20,"program-queue-size"=3,"tRC"=20,"cau-bits"=1,"tRHOH"=20,"read-queue-size"=128,"tREA"=12,"prep-function-buffer-size"=256,"nand-marketing-name"=<"1Xnm64Gb0B">,"tRST"=18,"caus"=2,"dies"=({"die-unique-id"=REDACTED,"die-chip-id"=REDACTED,"page-address-bits"=7,"controller-hw-id"=<41504f4c4c4f312e355f483031000000>,"tRLOH"=4,"blocks-per-cau"=2088,"default-bits-per-cell"=2,"tCERDY"=10,"firmware-version"=<30333038303050000000000000000000>,"#dies"=1,"tWH"=5,"tWP"=8,"tSCE"=1,"erase-queue-size"=128,"manufacturer-id"=REDACTED,"page-size"=16448,"block-bits"=12,"tRP"=8,"pages-per-block-mlc"=128,"tRHZ"=100,"pages-per-block-slc"=64,"bits-per-cell-bits"=1,"tREH"=5,"package-assembly-code"=REDACTED,"controller-unique-id"=REDACTED,{"tPURST"=10,"tWC"=20,"program-queue-size"=3,"tRC"=20,"cau-bits"=1,"tRHOH"=20,"read-queue-size"=128,"tREA"=12,"prep-function-buffer-size"=256,"nand-marketing-name"=<"1Xnm64Gb0B">,"tRST"=18,"caus"=2,"dies"=({"die-unique-id"=REDACTED,"die-chip-id"=REDACTED,"page-address-bits"=7,"controller-hw-id"=<41504f4c4c4f312e355f483031000000>,"tRLOH"=4,"blocks-per-cau"=2088,"default-bits-per-cell"=2,"tCERDY"=10,"firmware-version"=<30333038303050000000000000000000>,"#dies"=1,"tWH"=5,"tWP"=8,"tSCE"=1,"erase-queue-size"=128,"manufacturer-id"=REDACTED,"page-size"=16448,"block-bits"=12,"tRP"=8,"pages-per-block-mlc"=128,"tRHZ"=100,"pages-per-block-slc"=64,"bits-per-cell-bits"=1,"tREH"=5,"package-assembly-code"=REDACTED,"controller-unique-id"=REDACTED
+    | |       "compatible" = <"nand">
+    | |       "#ce-blocks" = 4176
+    | |       "boot-from-nand" = <01000000>
+    | |       "read-pre-clks" = <08000000>
+    | |       "toggle-device" = Yes
+    | |       "caus-ce" = <02000000>
+    | |       "mlc-pages" = <80000000>
+    | |       "banks-per-ce" = 2
+    | |       "write-post-clks" = <01000000>
+    | |       "logical-page-size" = 4096
+    | |       "page-bits" = 7
+    | |       "channels" = ({"ce-map"=(0,0,0,0,0,0,0,0)},{"ce-map"=(8,0,0,0,0,0,0,0)})
+    | |       "read-setup-clks" = <03000000>
+    | |       "bfn-enable-pool-format" = <01000000>
+    | |       "use-4k-aes-chain" = <01000000>
+    | |       "enable-diff-re" = <00000000>
+    | |       "ce-bitmap" = 257
+    | |       "ppn-spec-version" = <05050100>
+    | |       "retire-on-invalid-refresh" = <00000000>
+    | |       "vendor-type" = 0
+    | |       "reg-dqs-delay" = <000000c0>
+    | |       "block-bits" = 12
+    | |       "dqs-half-cycle-clks" = <00000000>
+    | |       "slc-pages" = 64
+    | |       "read-post-clks" = <05000000>
+    | |     }
+    | |     
+    | +-o spi1@2100000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 10>
+    | | | {
+    | | |   "IODeviceMemory" = (({"address"=839909376,"length"=4096}))
+    | | |   "device_type" = <"spi">
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "clock-ids" = <2701000034010000>
+    | | |   "dma-coherent" = <01000000>
+    | | |   "reg" = <0000100200100000>
+    | | |   "function-spi_cs0" = <0000000f4f495047070d000001000100>
+    | | |   "AAPL,phandle" = <00000016>
+    | | |   "clock-gates" = <1b000000>
+    | | |   "IOInterruptSpecifiers" = (<1d000000>)
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "compatible" = <"spi-1,samsung">
+    | | |   "#size-cells" = <07000000>
+    | | |   "spi-version" = <01000000>
+    | | |   "#address-cells" = <01000000>
+    | | |   "interrupts" = <1d000000>
+    | | |   "name" = <"spi1">
+    | | | }
+    | | | 
+    | | +-o audio-codec@0  <class AppleARMSPIDevice, registered, matched, active, busy 0, retain 11>
+    | |     {
+    | |       "device_type" = <"audio-control">
+    | |       "mic2-extmic" = <>
+    | |       "IOInterruptControllers" = ("IOInterruptController0F000000")
+    | |       "dmic1a-intmic" = <"cimi">
+    | |       "reg" = <0000000053000000000001080000000014000000000000000000000000000000>
+    | |       "hpout-hp" = <>
+    | |       "AAPL,phandle" = <00000017>
+    | |       "function-mbus_dock_parent" = <0000005f50636361>
+    | |       "function-xsp_master" = <000000483144554176327061>
+    | |       "function-spkr_mute_xxx" = <0000000f4f4950470519000001000100>
+    | |       "IOInterruptSpecifiers" = (<d300000001000000>)
+    | |       "interrupt-parent" = <0000000f>
+    | |       "compatible" = <"audio-control,cs42l81">
+    | |       "name" = <"audio-codec">
+    | |       "aout1-speaker_xxx" = <>
+    | |       "interrupts" = <d300000001000000>
+    | |       "function-xsp_active" = <0000004041733269336e6970>
+    | |       "aout2-speaker_xxx" = <>
+    | |     }
+    | |     
+    | +-o spi3@2300000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 10>
+    | | | {
+    | | |   "dma-parent" = <00000012>
+    | | |   "IODeviceMemory" = (({"address"=842006528,"length"=4096}))
+    | | |   "device_type" = <"spi">
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "clock-ids" = <2701000036010000>
+    | | |   "dma-coherent" = <01000000>
+    | | |   "reg" = <0000300200100000>
+    | | |   "function-spi_cs0" = <0000000f4f495047031c000001000100>
+    | | |   "AAPL,phandle" = <00000018>
+    | | |   "clock-gates" = <1d000000>
+    | | |   "IOInterruptSpecifiers" = (<1f000000>)
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "compatible" = <"spi-1,samsung">
+    | | |   "#size-cells" = <07000000>
+    | | |   "dma-channels" = <1100000010003032010001000600000012000000200040320100010007000000>
+    | | |   "#address-cells" = <01000000>
+    | | |   "interrupts" = <1f000000>
+    | | |   "spi-version" = <01000000>
+    | | |   "name" = <"spi3">
+    | | | }
+    | | | 
+    | | +-o multi-touch@0  <class AppleARMSPIDevice, registered, matched, active, busy 0, retain 15>
+    | |     {
+    | |       "device_type" = <"multi-touch">
+    | |       "IOInterruptControllers" = ("IOInterruptController0F000000")
+    | |       "multi-touch-calibration" = <4e5001020000000000463046443753304a4338463157334142375600000000003a3800140101010101010101010101020202020202424242424242420202020202020101010101010101010100000000000000000202020202020202020202020203030303030343434343030303030302020202020202020202020200000000000000000303030303030303030303434344444444444444444444444444444443430303030303030303030300000000000000001e1d1e1e1e1e1e1e1e1e1e191919191919191919191919191919191919191e1e1e1e1e1e1d1d1d1e00000000000000001c1b1b1b1b1b1b1b1b1b1b1b1b1616161616161616161616161616161b1b1b1b1b1b1b1b1b1b1b1c000000000000000019181818181818181818181818131313131313131313131313131313181818181818181818181819000000000000000020202020201f1e1f20201f1f1e1f1f1e1f20201f1e201e1f1e1e201e202000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000070707070707070707070707070707070707070707070707070707070707000000000000000000000000000000000000000000000000000000000000000000005002c3015502d601bc014c02c301e901f0013802b6014802d101b4013f02be01d601e7012d02b7014202c501b4013a02b101d101de0110000e000b004a00260218000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002020303003c00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000312e31302e3762300000000000000000323031332d30382d30312031333a30343a353900000000000000000000000000ee41d4ebf6aab7419a99f541578f01c42d72ad3f00000080>
+    | |       "reg" = <000000007c000000000001088813000010270000000000000000000000000000>
+    | |       "function-reset" = <0000000f4f495047071c000001000100>
+    | |       "function-clock_enable" = <000000264f4950470000000001010002>
+    | |       "AAPL,phandle" = <00000019>
+    | |       "IOInterruptSpecifiers" = (<cb00000000000000>)
+    | |       "interrupt-parent" = <0000000f>
+    | |       "compatible" = <"multi-touch,j1">
+    | |       "function-enable_download" = <0000000f4f495047061c000001000000>
+    | |       "function-power_ldo" = <000000264c756d7000020000>
+    | |       "function-enable_cs" = <0000000f4f495047031c000001010000>
+    | |       "interrupts" = <cb00000000000000>
+    | |       "name" = <"multi-touch">
+    | |     }
+    | |     
+    | +-o uart2@2700000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 10>
+    | | | {
+    | | |   "IODeviceMemory" = (({"address"=846200832,"length"=4096}))
+    | | |   "device_type" = <"uart">
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "clock-ids" = <2701000004000000>
+    | | |   "dma-coherent" = <01000000>
+    | | |   "reg" = <0000700200100000>
+    | | |   "AAPL,phandle" = <0000001a>
+    | | |   "clock-gates" = <21000000>
+    | | |   "IOInterruptSpecifiers" = (<17000000>)
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "compatible" = <"uart-1,samsung">
+    | | |   "name" = <"uart2">
+    | | |   "uart-version" = <01000000>
+    | | |   "function-tx" = <0000000f4f495047040b000002010000>
+    | | |   "interrupts" = <17000000>
+    | | | }
+    | | | 
+    | | +-o iap  <class AppleSimpleUARTSync, registered, matched, active, busy 0, retain 13>
+    | |     {
+    | |       "IOTTYSuffix" = ""
+    | |       "serial baud rate" = 115200
+    | |       "serial stop bits" = 2
+    | |       "serial data width" = 16
+    | |       "HiddenPort" = Yes
+    | |       "AppleOnboardSerialParent1B000000" = <>
+    | |       "CFBundleIdentifier" = "com.apple.driver.AppleSamsungSerial"
+    | |       "serial state" = 18446744073179758695
+    | |       "IOTTYBaseName" = "iap"
+    | |       "AAPL,phandle" = <0000001b>
+    | |       "serial parity" = 1
+    | |       "serial flow control" = 0
+    | |       "name" = <"iap">
+    | |       "function-dock_parent" = <0000005f50636361>
+    | |     }
+    | |     
+    | +-o uart3@2800000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 11>
+    | | | {
+    | | |   "dma-parent" = <00000012>
+    | | |   "IODeviceMemory" = (({"address"=847249408,"length"=4096}))
+    | | |   "device_type" = <"uart">
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "clock-ids" = <2701000004000000>
+    | | |   "function-rts" = <0000000f4f495047020c000002000000>
+    | | |   "dma-coherent" = <01000000>
+    | | |   "reg" = <0000800200100000>
+    | | |   "AAPL,phandle" = <0000001c>
+    | | |   "clock-gates" = <22000000>
+    | | |   "IOInterruptSpecifiers" = (<18000000>)
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "compatible" = <"uart-1,samsung">
+    | | |   "name" = <"uart3">
+    | | |   "dma-channels" = <100000002400803201000100110000000f000000200080320100010010000000>
+    | | |   "function-tx" = <0000000f4f495047000c000002010000>
+    | | |   "interrupts" = <18000000>
+    | | |   "dma-types" = <0200000004000000>
+    | | |   "uart-version" = <01000000>
+    | | | }
+    | | | 
+    | | +-o bluetooth  <class AppleSimpleUARTSync, registered, matched, active, busy 0, retain 12>
+    | |     {
+    | |       "serial baud rate" = 19200
+    | |       "supported-profiles" = <b93c0000>
+    | |       "serial data width" = 16
+    | |       "CFBundleIdentifier" = "com.apple.driver.AppleSamsungSerial"
+    | |       "serial state" = 786535
+    | |       "product-id" = <9f120000>
+    | |       "serial stop bits" = 2
+    | |       "name" = <"bluetooth">
+    | |       "coex" = <02000000>
+    | |       "serial flow control" = 0
+    | |       "device_type" = <"bluetooth">
+    | |       "vendor-id" = <ac050000>
+    | |       "serial parity" = 1
+    | |       "function-power_enable" = <000000264f4950470200000001010000>
+    | |       "IOTTYSuffix" = ""
+    | |       "local-mac-address" = <REDACTED>
+    | |       "transport-speed" = <c0c62d00>
+    | |       "IOTTYBaseName" = "bluetooth"
+    | |       "AppleOnboardSerialParent1D000000" = <>
+    | |       "compatible" = <"bluetooth,n88">
+    | |       "AAPL,phandle" = <0000001d>
+    | |       "HiddenPort" = Yes
+    | |       "function-bt_wake" = <0000000f4f4950470500000001010000>
+    | |       "transport-encoding" = <03000000>
+    | |     }
+    | |     
+    | +-o uart4@2900000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 10>
+    | | | {
+    | | |   "IODeviceMemory" = (({"address"=848297984,"length"=4096}))
+    | | |   "no-flow-control" = <>
+    | | |   "device_type" = <"uart">
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "clock-ids" = <2701000004000000>
+    | | |   "dma-coherent" = <01000000>
+    | | |   "reg" = <0000900200100000>
+    | | |   "AAPL,phandle" = <0000001e>
+    | | |   "clock-gates" = <23000000>
+    | | |   "IOInterruptSpecifiers" = (<19000000>)
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "compatible" = <"uart-1,samsung">
+    | | |   "name" = <"uart4">
+    | | |   "function-tx" = <0000000f4f495047040c000002010000>
+    | | |   "uart-version" = <01000000>
+    | | |   "interrupts" = <19000000>
+    | | | }
+    | | | 
+    | | +-o wlan-debug  <class AppleSimpleUARTSync, registered, matched, active, busy 0, retain 9>
+    | |     {
+    | |       "IOTTYSuffix" = ""
+    | |       "serial baud rate" = 0
+    | |       "serial stop bits" = 0
+    | |       "serial data width" = 0
+    | |       "device_type" = <"wlan-debug">
+    | |       "HiddenPort" = Yes
+    | |       "CFBundleIdentifier" = "com.apple.driver.AppleSamsungSerial"
+    | |       "AAPL,phandle" = <0000001f>
+    | |       "IOTTYBaseName" = "wlan-debug"
+    | |       "serial state" = 0
+    | |       "serial parity" = 0
+    | |       "serial flow control" = 0
+    | |       "AppleOnboardSerialParent1F000000" = <>
+    | |       "name" = <"wlan-debug">
+    | |     }
+    | |     
+    | +-o uart5@2A00000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 10>
+    | | | {
+    | | |   "IODeviceMemory" = (({"address"=849346560,"length"=4096}))
+    | | |   "no-flow-control" = <>
+    | | |   "device_type" = <"uart">
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "clock-ids" = <2701000004000000>
+    | | |   "dma-coherent" = <01000000>
+    | | |   "reg" = <0000a00200100000>
+    | | |   "AAPL,phandle" = <00000020>
+    | | |   "clock-gates" = <24000000>
+    | | |   "IOInterruptSpecifiers" = (<1a000000>)
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "compatible" = <"uart-1,samsung">
+    | | |   "name" = <"uart5">
+    | | |   "function-tx" = <0000000f4f495047041d000003010000>
+    | | |   "uart-version" = <01000000>
+    | | |   "interrupts" = <1a000000>
+    | | | }
+    | | | 
+    | | +-o gas-gauge  <class AppleSimpleUARTSync, registered, matched, active, busy 0, retain 11>
+    | |     {
+    | |       "serial baud rate" = 19200
+    | |       "serial data width" = 16
+    | |       "serial stop bits" = 2
+    | |       "CFBundleIdentifier" = "com.apple.driver.AppleSamsungSerial"
+    | |       "serial state" = 67895399
+    | |       "battery-id-block" = <0100000001000000>
+    | |       "serial flow control" = 0
+    | |       "name" = <"gas-gauge">
+    | |       "device_type" = <"gas-gauge">
+    | |       "serial parity" = 1
+    | |       "AppleOnboardSerialParent21000000" = <>
+    | |       "function-battery_swi" = <000000264f4950470500000000010000>
+    | |       "atv-current-limits" = <960000005e01000026020000ee020000b60300007e040000460500000e060000d60600009e070000660800002e090000f6090000be0a0000860b00004e0c0000>
+    | |       "charge-table-block" = <03000000>
+    | |       "IOTTYSuffix" = ""
+    | |       "atv-voltage-limits" = <100e0000420e0000740e0000a60e0000d80e00000a0f00003c0f00006e0f0000a00f0000d20f00000410000036100000681000009a100000cc100000fe100000>
+    | |       "IOTTYBaseName" = "gas-gauge"
+    | |       "compatible" = <"gas-gauge,bq27540","gas-gauge,hdq">
+    | |       "AAPL,phandle" = <00000021>
+    | |       "HiddenPort" = Yes
+    | |     }
+    | |     
+    | +-o uart6@2B00000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 10>
+    | | | {
+    | | |   "IODeviceMemory" = (({"address"=850395136,"length"=4096}))
+    | | |   "device_type" = <"uart">
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "clock-ids" = <2701000004000000>
+    | | |   "dma-coherent" = <01000000>
+    | | |   "reg" = <0000b00200100000>
+    | | |   "AAPL,phandle" = <00000022>
+    | | |   "clock-gates" = <25000000>
+    | | |   "IOInterruptSpecifiers" = (<1b000000>)
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "compatible" = <"uart-1,samsung">
+    | | |   "name" = <"uart6">
+    | | |   "uart-version" = <01000000>
+    | | |   "function-tx" = <0000000f4f495047000d000002010000>
+    | | |   "interrupts" = <1b000000>
+    | | |   "boot-console" = <>
+    | | | }
+    | | | 
+    | | +-o debug-console  <class AppleSimpleUARTSync, registered, matched, active, busy 0, retain 9>
+    | |     {
+    | |       "IOTTYSuffix" = ""
+    | |       "serial baud rate" = 0
+    | |       "serial stop bits" = 0
+    | |       "serial data width" = 0
+    | |       "HiddenPort" = Yes
+    | |       "CFBundleIdentifier" = "com.apple.driver.AppleSamsungSerial"
+    | |       "AAPL,phandle" = <00000023>
+    | |       "IOTTYBaseName" = "debug-console"
+    | |       "serial parity" = 0
+    | |       "serial state" = 0
+    | |       "AppleOnboardSerialParent23000000" = <>
+    | |       "serial flow control" = 0
+    | |       "name" = <"debug-console">
+    | |     }
+    | |     
+    | +-o pke@3100000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "IODeviceMemory" = (({"address"=856686592,"length"=4096}))
+    | |     "device_type" = <"pke">
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "clock-ids" = <28010000>
+    | |     "reg" = <0000100300100000>
+    | |     "AAPL,phandle" = <00000024>
+    | |     "clock-gates" = <28000000>
+    | |     "IOInterruptSpecifiers" = (<11000000>)
+    | |     "interrupt-parent" = <0000000e>
+    | |     "compatible" = <"pke-1,samsung">
+    | |     "name" = <"pke">
+    | |     "interrupts" = <11000000>
+    | |   }
+    | |   
+    | +-o i2c0@3200000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 15>
+    | | | {
+    | | |   "IODeviceMemory" = (({"address"=857735168,"length"=4096}))
+    | | |   "device_type" = <"i2c">
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "clock-ids" = <2c010000>
+    | | |   "#address-cels" = <01000000>
+    | | |   "function-device_reset" = <000000105453524146000000>
+    | | |   "reg" = <0000200300100000>
+    | | |   "AAPL,phandle" = <00000025>
+    | | |   "clock-gates" = <29000000>
+    | | |   "function-iic_sda" = <0000000f4f495047010f000002010100>
+    | | |   "function-iic_scl" = <0000000f4f495047000f000002010100>
+    | | |   "IOInterruptSpecifiers" = (<12000000>)
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "compatible" = <"i2c,s5l8955x","i2c,s5l8950x","i2c,s5l8940x","iic,soft">
+    | | |   "#size-cells" = <03000000>
+    | | |   "name" = <"i2c0">
+    | | |   "interrupts" = <12000000>
+    | | | }
+    | | | 
+    | | +-o pmu@3C  <class AppleARMIICDevice, registered, matched, active, busy 0, retain 9>
+    | | |   {
+    | | |     "InterruptControllerName" = "IOInterruptController26000000"
+    | | |     "location-tdev7" = <"H5G (bottom side)">
+    | | |     "IOUserClientClass" = "AppleARMIICUserClient"
+    | | |     "IOInterruptSpecifiers" = (<c300000001000000>)
+    | | |     "wled-enables" = <3f000000>
+    | | |     "interrupt-parent" = <0000000f>
+    | | |     "event_name-gpio15" = <"halleffect">
+    | | |     "device_type" = <"interrupt-controller">
+    | | |     "IOInterruptControllers" = ("IOInterruptController0F000000")
+    | | |     "location-tdev6" = <"MLB near Bridge Flex (bottom side)">
+    | | |     "location-id-tdev3" = <"PDPT">
+    | | |     "function-panic_reset" = <000000117254445700000000>
+    | | |     "location-id-tdev4" = <"PWPT">
+    | | |     "event_name-gpio6" = <"battery">
+    | | |     "name" = <"pmu">
+    | | |     "event_name-gpio7" = <"bluetooth">
+    | | |     "location-id-tdev5" = <"PNPT">
+    | | |     "location-tdev5" = <"near NAND (top side)">
+    | | |     "dwi-buck-control" = <d3000000>
+    | | |     "event_name-gpio8" = <"wlan">
+    | | |     "compatible" = <"pmu,d2018">
+    | | |     "gpio-pin-config" = <0000000000000000000000000000000000000000ffd8fd01000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>
+    | | |     "event_name-gpio9" = <"baseband">
+    | | |     "#interrupt-cells" = <01000000>
+    | | |     "location-id-tdev6" = <"PBPT">
+    | | |     "event_name-gpio10" = <"codec">
+    | | |     "location-id-tdev7" = <"S0PT">
+    | | |     "#address-cells" = <00000000>
+    | | |     "function-keepact" = <0000000f4f4950470218000001010000>
+    | | |     "location-tdev4" = <"near WiFi (bottom side)">
+    | | |     "interrupt-controller" = <>
+    | | |     "location-tdev8" = <"near WLED & Charger (bottom side)">
+    | | |     "location-id-tdev8" = <"PCPT">
+    | | |     "reg" = <3c000000c40900000000000000000000>
+    | | |     "AAPL,phandle" = <00000026>
+    | | |     "location-tdev3" = <"Dock Conn">
+    | | |     "interrupts" = <c300000001000000>
+    | | |   }
+    | | |   
+    | | +-o tristar@1A  <class AppleARMIICDevice, registered, matched, active, busy 0, retain 10>
+    | | |   {
+    | | |     "function-usb_dmonitor" = <000000324e4f4d4400000000>
+    | | |     "IOInterruptControllers" = ("IOInterruptController0F000000")
+    | | |     "function-brick_id_voltage" = <00000026566364610600000000000100>
+    | | |     "reg" = <1a000000c40900000000000000000000>
+    | | |     "AAPL,phandle" = <00000027>
+    | | |     "IOInterruptSpecifiers" = (<2700000003000000>)
+    | | |     "interrupt-parent" = <0000000f>
+    | | |     "compatible" = <"tristar,ths7383","tristar,cbtl1608">
+    | | |     "name" = <"tristar">
+    | | |     "dock" = <0000005f>
+    | | |     "IOUserClientClass" = "AppleARMIICUserClient"
+    | | |     "interrupts" = <2700000003000000>
+    | | |   }
+    | | |   
+    | | +-o audio-speaker0@40  <class AppleARMIICDevice, registered, matched, active, busy 0, retain 12>
+    | | |   {
+    | | |     "device_type" = <"audio-control">
+    | | |     "IOInterruptControllers" = ("IOInterruptController0F000000")
+    | | |     "speaker-config" = <002602706a80301e02040c8a8c10740305000000002602706a80301e02040c8a8b10740305000000>
+    | | |     "speaker-rdc" = <5d01000065010000>
+    | | |     "function-reset" = <0000000f4f4950470519000001000100>
+    | | |     "reg" = <40000000c40900000000000000000000>
+    | | |     "AAPL,phandle" = <00000028>
+    | | |     "function-alive" = <0000000f4f4950470619000001010000>
+    | | |     "function-mclk_control" = <000000444b4c434d>
+    | | |     "speaker1" = <00000029>
+    | | |     "interrupt-parent" = <0000000f>
+    | | |     "compatible" = <"audio-control,cs35l19">
+    | | |     "name" = <"audio-speaker0">
+    | | |     "IOInterruptSpecifiers" = (<d100000001000000>)
+    | | |     "IOUserClientClass" = "AppleARMIICUserClient"
+    | | |     "interrupts" = <d100000001000000>
+    | | |   }
+    | | |   
+    | | +-o audio-speaker1@41  <class AppleARMIICDevice, registered, matched, active, busy 0, retain 8>
+    | |     {
+    | |       "interrupts" = <cf00000001000000>
+    | |       "IOInterruptSpecifiers" = (<cf00000001000000>)
+    | |       "name" = <"audio-speaker1">
+    | |       "interrupt-parent" = <0000000f>
+    | |       "compatible" = <"audio-control-secondary,cs35l19">
+    | |       "device_type" = <"audio-control">
+    | |       "AAPL,phandle" = <00000029>
+    | |       "reg" = <41000000c40900000000000000000000>
+    | |       "IOInterruptControllers" = ("IOInterruptController0F000000")
+    | |       "IOUserClientClass" = "AppleARMIICUserClient"
+    | |     }
+    | |     
+    | +-o i2c1@3300000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 13>
+    | | | {
+    | | |   "IODeviceMemory" = (({"address"=858783744,"length"=4096}))
+    | | |   "device_type" = <"i2c">
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "clock-ids" = <2c010000>
+    | | |   "#address-cels" = <01000000>
+    | | |   "function-device_reset" = <000000105453524147000000>
+    | | |   "reg" = <0000300300100000>
+    | | |   "AAPL,phandle" = <0000002a>
+    | | |   "clock-gates" = <2a000000>
+    | | |   "function-iic_sda" = <0000000f4f495047020f000002010100>
+    | | |   "function-iic_scl" = <0000000f4f495047030f000002010100>
+    | | |   "IOInterruptSpecifiers" = (<13000000>)
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "compatible" = <"i2c,s5l8955x","i2c,s5l8950x","i2c,s5l8940x","iic,soft">
+    | | |   "#size-cells" = <03000000>
+    | | |   "name" = <"i2c1">
+    | | |   "interrupts" = <13000000>
+    | | | }
+    | | | 
+    | | +-o compass@E  <class AppleARMIICDevice, registered, matched, active, busy 0, retain 8>
+    | | |   {
+    | | |     "name" = <"compass">
+    | | |     "compass-calibration" = <0a01fcffceff8ffff5ffbcfff9fffbff82fff5fef4ffc1fffdff0e0077ffeffef8ffc3fffdfff9ff86ffe7fe0200bfff0e00040080fff3fef9ffc1ff0800efff88ff10ff0200b4ff040052d6>
+    | | |     "compatible" = <"compass,akm8975b">
+    | | |     "device_type" = <"compass">
+    | | |     "AAPL,phandle" = <0000002b>
+    | | |     "reg" = <0e000000c40900000000000000000000>
+    | | |     "orientation" = <00010000ff00000000000100>
+    | | |     "IOUserClientClass" = "AppleARMIICUserClient"
+    | | |   }
+    | | |   
+    | | +-o prox@2C  <class AppleARMIICDevice, registered, matched, active, busy 0, retain 7>
+    | |     {
+    | |       "name" = <"prox">
+    | |       "IOUserClientClass" = "AppleARMIICUserClient"
+    | |       "device_type" = <"prox">
+    | |       "IOInterruptControllers" = ("IOInterruptController0F000000")
+    | |       "reg" = <2c000000c40900000000000000000000>
+    | |       "AAPL,phandle" = <0000002c>
+    | |       "prox-stage-offsets" = <01000000>
+    | |       "prox-temp-base" = <00000000>
+    | |       "prox-centerpoint-base" = <00000000>
+    | |       "IOInterruptSpecifiers" = (<c000000001000000>)
+    | |       "interrupt-parent" = <0000000f>
+    | |       "compatible" = <"prox,ad7147a">
+    | |       "prox-calibration-blob" = <000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>
+    | |       "useJ2ProxConfig" = <01000000>
+    | |       "prox-bottom-calibration" = <00000000>
+    | |       "interrupts" = <c000000001000000>
+    | |       "prox-calibration-limits" = <c8000000ceffffff5000000020030000>
+    | |       "useAdaptiveBaselining" = <01000000>
+    | |     }
+    | |     
+    | +-o i2c2@3400000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 14>
+    | | | {
+    | | |   "IODeviceMemory" = (({"address"=859832320,"length"=4096}))
+    | | |   "device_type" = <"i2c">
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "clock-ids" = <2c010000>
+    | | |   "#address-cels" = <01000000>
+    | | |   "function-device_reset" = <000000105453524148000000>
+    | | |   "reg" = <0000400300100000>
+    | | |   "AAPL,phandle" = <0000002d>
+    | | |   "clock-gates" = <2b000000>
+    | | |   "function-iic_sda" = <0000000f4f495047041c000002010100>
+    | | |   "function-iic_scl" = <0000000f4f495047051c000002010100>
+    | | |   "IOInterruptSpecifiers" = (<14000000>)
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "compatible" = <"i2c,s5l8955x","i2c,s5l8950x","i2c,s5l8940x","iic,soft">
+    | | |   "#size-cells" = <03000000>
+    | | |   "name" = <"i2c2">
+    | | |   "interrupts" = <14000000>
+    | | | }
+    | | | 
+    | | +-o accelerometer@19  <class AppleARMIICDevice, registered, matched, active, busy 0, retain 8>
+    | | |   {
+    | | |     "device_type" = <"accelerometer">
+    | | |     "IOInterruptControllers" = ("IOInterruptController0F000000","IOInterruptController0F000000")
+    | | |     "function-int1_timestamp" = <00000031744950470100000000000000>
+    | | |     "reg" = <19000000c40900000000000000000000>
+    | | |     "AAPL,phandle" = <0000002e>
+    | | |     "low-temp-accel-offset" = <REDACTED-UDID>
+    | | |     "IOInterruptSpecifiers" = (<8200000001000000>,<0b00000001000000>)
+    | | |     "accel-sensitivity-calibration" = <82f700003efbffff3e000000c7faffffebee0000dafcffff9f000000b503000061f6000000000000>
+    | | |     "interrupt-parent" = <0000000f>
+    | | |     "name" = <"accelerometer">
+    | | |     "compatible" = <"accelerometer,lis331dlh">
+    | | |     "IOUserClientClass" = "AppleARMIICUserClient"
+    | | |     "interrupts" = <82000000010000000b00000001000000>
+    | | |     "orientation" = <0100000000ff000000000100>
+    | | |   }
+    | | |   
+    | | +-o als@39  <class AppleARMIICDevice, registered, matched, active, busy 0, retain 8>
+    | | |   {
+    | | |     "IOInterruptSpecifiers" = (<0400000001000000>)
+    | | |     "alsCalibration" = <00080200400067f0900108003200a000cdf70000d8ea01007b710000b6a000006b260100ffff000079f6000059e001000100000000000000f107e9070a020b028807940700000000>
+    | | |     "interrupts" = <0400000001000000>
+    | | |     "backlight-leakage-channel0" = <00000000>
+    | | |     "als-colorCfg" = <01000000000000000000000000000000>
+    | | |     "intercepts" = <520800008e0a00003c060000f8030000>
+    | | |     "name" = <"als">
+    | | |     "ratioLimits" = <9a000000c3000000e600000014010000>
+    | | |     "slopes" = <5c0f0000cc1600006e0b000066060000>
+    | | |     "device_type" = <"als">
+    | | |     "gainForLuxCurves" = <16000000>
+    | | |     "interrupt-parent" = <0000000f>
+    | | |     "numCurves" = <04000000>
+    | | |     "IOInterruptControllers" = ("IOInterruptController0F000000")
+    | | |     "backlight-leakage-channel1" = <00000000>
+    | | |     "compatible" = <"als,tsl2581">
+    | | |     "useAABPlugin" = <01000000>
+    | | |     "AAPL,phandle" = <0000002f>
+    | | |     "IOUserClientClass" = "AppleARMIICUserClient"
+    | | |     "reg" = <39000000c40900000000000000000000>
+    | | |     "integrationCycles" = <94000000>
+    | | |   }
+    | | |   
+    | | +-o gyro@68  <class AppleARMIICDevice, registered, matched, active, busy 0, retain 9>
+    | |     {
+    | |       "interrupts" = <c1000000030000008100000003000000>
+    | |       "gyro-interrupt-calibration" = <01000000bc120000>
+    | |       "gyro-sensitivity-calibration" = <21f00000f7ffffff68000000580000005bfa00007dfcffffebffffff08000000ee00010000000000>
+    | |       "name" = <"gyro">
+    | |       "function-int2_timestamp" = <00000031744950470000000001000000>
+    | |       "orientation-inverse" = <00ff0000ff0000000000ff00>
+    | |       "device_type" = <"gyro">
+    | |       "interrupt-parent" = <0000000f>
+    | |       "IOInterruptControllers" = ("IOInterruptController0F000000","IOInterruptController0F000000")
+    | |       "low-temp-offset" = <REDACTED-UDID>
+    | |       "gyro-sens-matrix-inverse" = <e81001000900000090ffffffa0ffffffc20501009303000015000000f7ffffff0fff000000000000>
+    | |       "gyro-temp-table" = <0200001ebbff2200c6ff001fb8ff2200d0ff0020baff1d00dbff0021c5ff1800dfff0022c8ff0d00dbff0023c6ff0e00ddff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>
+    | |       "use-2-interrupts" = <01000000>
+    | |       "compatible" = <"gyro,ap3gdl">
+    | |       "orientation" = <00ff0000ff0000000000ff00>
+    | |       "AAPL,phandle" = <00000030>
+    | |       "high-temp-offset" = <REDACTED-UDID>
+    | |       "IOUserClientClass" = "AppleARMIICUserClient"
+    | |       "reg" = <68000000c40900000000000000000000>
+    | |       "IOInterruptSpecifiers" = (<c100000003000000>,<8100000003000000>)
+    | |     }
+    | |     
+    | +-o pwm@3500000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "IODeviceMemory" = (({"address"=860880896,"length"=4096}))
+    | |     "device_type" = <"pwm">
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "clock-ids" = <04000000>
+    | |     "reg" = <0000500300100000>
+    | |     "AAPL,phandle" = <00000031>
+    | |     "clock-gates" = <2c000000>
+    | |     "IOInterruptSpecifiers" = (<10000000>)
+    | |     "interrupt-parent" = <0000000e>
+    | |     "compatible" = <"pwm,s5l8955x","pwm,s5l8950x","pwm,s5l8920x">
+    | |     "name" = <"pwm">
+    | |     "interrupts" = <10000000>
+    | |   }
+    | |   
+    | +-o otgphyctrl@6000000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "uotgtune2-device" = <f32f0000>
+    | |     "phy-tuning-val" = <f36f0000>
+    | |     "device_type" = <"otgphyctrl">
+    | |     "uotgtune1-device" = <49060000>
+    | |     "clock-ids" = <05000000>
+    | |     "IODeviceMemory" = (({"address"=905969664,"length"=4096}))
+    | |     "uotgtune1-host" = <4f060000>
+    | |     "reg" = <0000000600100000>
+    | |     "clock-mask" = <10000600>
+    | |     "AAPL,phandle" = <00000032>
+    | |     "uotgtune2-host" = <f36d0000>
+    | |     "ref-clock-sel" = <03000000>
+    | |     "usbhostset-en-incrx" = <e0000000>
+    | |     "compatible" = <"otgphyctrl,s5l8955x","otgphyctrl,s5l8950x","otgphyctrl,s5l8930x">
+    | |     "name" = <"otgphyctrl">
+    | |     "phy-version" = <04000000>
+    | |   }
+    | |   
+    | +-o usb-complex@F108000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 12>
+    | | | {
+    | | |   "IODeviceMemory" = (({"address"=1058045952,"length"=4096}))
+    | | |   "device_type" = <"usb-complex">
+    | | |   "ranges" = <00000000000010060000d000>
+    | | |   "clock-ids" = <2f010000>
+    | | |   "reg" = <0080100f00100000>
+    | | |   "AAPL,phandle" = <00000033>
+    | | |   "clock-gates" = <35000000360000003700000038000000340000003c0000003d0000003a0000003b000000>
+    | | |   "function-usb20_reset" = <000000105453524123000000>
+    | | |   "compatible" = <"usb-complex,s5l8955x","usb-complex,s5l8950x","usb-complex,s5l8930x">
+    | | |   "#size-cells" = <01000000>
+    | | |   "name" = <"usb-complex">
+    | | |   "#address-cells" = <01000000>
+    | | |   "usb_ctl" = <34000000>
+    | | | }
+    | | | 
+    | | +-o usb-ohci0@400000  <class IOService, !registered, !matched, active, busy 0, retain 5>
+    | | | | {
+    | | | |   "device_type" = <"usb-ohci">
+    | | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | | |   "location" = <03000000>
+    | | | |   "bus-number" = <03000000>
+    | | | |   "reg" = <0000400000000100>
+    | | | |   "clock-mask" = <06000100>
+    | | | |   "publish-criteria" = <04000000>
+    | | | |   "AAPL,phandle" = <00000038>
+    | | | |   "port-count" = <01000000>
+    | | | |   "companion-id" = <00000000>
+    | | | |   "interrupt-parent" = <0000000e>
+    | | | |   "compatible" = <"usb-ohci,s5l8955x","usb-ohci,s5l8950x","usb-ohci,s5l8930x">
+    | | | |   "name" = <"usb-ohci0">
+    | | | |   "IOInterruptSpecifiers" = (<0d000000>)
+    | | | |   "interrupts" = <0d000000>
+    | | | | }
+    | | | | 
+    | | | +-o usb-ohci0-port1  <class IOService, !registered, !matched, active, busy 0, retain 4>
+    | | |     {
+    | | |       "port-type" = <02000000>
+    | | |       "name" = <"usb-ohci0-port1">
+    | | |       "port" = <01000000>
+    | | |       "AAPL,phandle" = <00000039>
+    | | |       "device_type" = <"usb-ohci0-port1">
+    | | |       "port-current-limit" = <32000000>
+    | | |       "clock-mask" = <26000300>
+    | | |     }
+    | | |     
+    | | +-o usb-device@0  <class AppleEmbeddedUSBNub, registered, matched, active, busy 0, retain 17>
+    | | |   {
+    | | |     "IODeviceMemory" = (({"address"=907018240,"length"=65536}))
+    | | |     "num-of-eps" = <0e000000>
+    | | |     "eps-dir-bitmap" = <64020000>
+    | | |     "interrupts" = <0b000000>
+    | | |     "product-id" = <ab120000>
+    | | |     "device-mac-address" = <000000000000>
+    | | |     "name" = <"usb-device">
+    | | |     "device_type" = <"usb-device">
+    | | |     "publish-criteria" = <03000000>
+    | | |     "interrupt-parent" = <0000000e>
+    | | |     "function-usb_500_100" = <000000604752484300000000>
+    | | |     "fifo-depth" = <20080000>
+    | | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |     "configuration-string" = <"standardMuxPTPEthernet">
+    | | |     "host-mac-address" = <000000000000>
+    | | |     "product-version" = <40030000>
+    | | |     "product-string" = <"iPad">
+    | | |     "phy-id" = <00000000>
+    | | |     "IOPowerManagement" = {"DevicePowerState"=1,"CurrentPowerState"=1,"MaxPowerState"=1}
+    | | |     "clock-mask" = <21000500>
+    | | |     "compatible" = <"usb-device,s5l8955x","usb-device,s5l8950x","usb-device,s5l8900x">
+    | | |     "function-dock_parent" = <0000005f50636361>
+    | | |     "AAPL,phandle" = <00000034>
+    | | |     "reg" = <0000000000000100>
+    | | |     "IOInterruptSpecifiers" = (<0b000000>)
+    | | |   }
+    | | |   
+    | | +-o usb-ehci0@01000000  <class AppleEmbeddedUSBNub, registered, matched, active, busy 0, retain 17>
+    | |   | {
+    | |   |   "location" = <01000000>
+    | |   |   "IODeviceMemory" = (({"address"=910163968,"length"=65536}))
+    | |   |   "interrupts" = <0c000000>
+    | |   |   "name" = <"usb-ehci0">
+    | |   |   "hsic-enabled" = Yes
+    | |   |   "device_type" = <"usb-ehci">
+    | |   |   "publish-criteria" = <0c000000>
+    | |   |   "interrupt-parent" = <0000000e>
+    | |   |   "companion-id" = <00000000>
+    | |   |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |   |   "phy-id" = <00000000>
+    | |   |   "IOPowerManagement" = {"CurrentPowerState"=1,"DevicePowerState"=1,"MaxPowerState"=1,"ChildrenPowerState"=1}
+    | |   |   "clock-mask" = <02000000>
+    | |   |   "compatible" = <"usb-ehci,s5l8955x","usb-ehci,s5l8950x","usb-synopsys_ehci,s5l8930x">
+    | |   |   "bus-number" = <01000000>
+    | |   |   "disable-park-mode" = <>
+    | |   |   "AAPL,phandle" = <00000035>
+    | |   |   "AAPL,power-supply" = 50
+    | |   |   "reg" = <0000300000000100>
+    | |   |   "IOInterruptSpecifiers" = (<0c000000>)
+    | |   | }
+    | |   | 
+    | |   +-o wlan@1200000  <class AppleUSBHSICPort, registered, matched, active, busy 0, retain 22>
+    | |   |   {
+    | |   |     "function-device_reset" = <000000264f4950470300000001000100>
+    | |   |     "module-instance" = <"randall">
+    | |   |     "companion-id" = <00000000>
+    | |   |     "tx-calibration-2.4" = <0f19defc41ff>
+    | |   |     "idle-suspend" = <64000000>
+    | |   |     "function-device_ready" = <0000000f4f4950470418000000010000>
+    | |   |     "idle-disconnect" = <00000000>
+    | |   |     "identifier" = <01000300>
+    | |   |     "bcom.btc.params" = <060000004100000008000000c8af000009000000983a00000a000000204e0000>
+    | |   |     "interrupt-parent" = <0000000f>
+    | |   |     "IOInterruptSpecifiers" = (<c400000004000000>,<cc00000004000000>)
+    | |   |     "io-suspend" = <64000000>
+    | |   |     "tx-calibration-5.0" = <451be5fcacffe31911fdb7ff5b1a19fdd9ff>
+    | |   |     "device_type" = <"wlan">
+    | |   |     "IOInterruptControllers" = ("IOInterruptController0F000000","IOInterruptController0F000000")
+    | |   |     "bcom.ps.default" = <0300c80000000100a00f0000>
+    | |   |     "function-remote_wake" = <0000000f4f4950470419000000010000>
+    | |   |     "removable" = No
+    | |   |     "clock-mask" = <22000500>
+    | |   |     "bcom.ps.realtime" = <0300c80000000100a00f0000>
+    | |   |     "port-type" = <03000000>
+    | |   |     "name" = <"wlan">
+    | |   |     "wlan.bss.5GHz-preference" = <bfff1e00>
+    | |   |     "IOPowerManagement" = {"CurrentPowerState"=2,"DevicePowerState"=0,"MaxPowerState"=2,"ChildrenPowerState"=2,"DriverPowerState"=0}
+    | |   |     "port-timing" = <0a0000000a0000000300000064000000320000000a00000002000000>
+    | |   |     "port-status" = 4126
+    | |   |     "bcom.roam.default" = <REDACTED-UDID>
+    | |   |     "phy-port" = <02000000>
+    | |   |     "hsic-port-errata" = <01000000>
+    | |   |     "locationID" = 18874368
+    | |   |     "port-statistics" = {"kPortStatRemoteWakeCount"=87,"kPortStatEOF2ViolationCount"=0,"kPortStatAddressFailureCount"=0,"kPortStatEnumerationFailureCount"=0,"kPortStatOverCurrentCount"=0,"kPortStatPowerStateTime"={"kPowerStateOn"="100396ms (14%)","kPowerStateOff"="1223ms (0%)","kPowerStateSuspended"="611358ms (85%)"},"kPortStatConnectCount"=2}
+    | |   |     "CurrentState" = 7
+    | |   |     "port" = <02000000>
+    | |   |     "function-host_ready" = <0000000f4f4950470301000001010000>
+    | |   |     "AAPL,phandle" = <00000036>
+    | |   |     "bcom.roam.enterprise" = <REDACTED-UDID>
+    | |   |     "local-mac-address" = <REDACTED>
+    | |   |     "port-current-limit" = <fa000000>
+    | |   |     "wlan.awdl.params" = <0000000000000000>
+    | |   |     "interrupts" = <c400000004000000cc00000004000000>
+    | |   |   }
+    | |   |   
+    | |   +-o usb-ehci0-port1@1100000  <class AppleUSBEHCIRemovablePort, registered, matched, active, busy 0, retain 9>
+    | |       {
+    | |         "device_type" = <"usb-ehci0-port1">
+    | |         "port-status" = 15
+    | |         "port-current-limit" = <32000000>
+    | |         "port-statistics" = {"kPortStatRemoteWakeCount"=0,"kPortStatEOF2ViolationCount"=0,"kPortStatAddressFailureCount"=0,"kPortStatEnumerationFailureCount"=0,"kPortStatOverCurrentCount"=0,"kPortStatPowerStateTime"={"kPowerStateOn"="0ms (0%)","kPowerStateOff"="713189ms (100%)","kPowerStateSuspended"="0ms (0%)"},"kPortStatConnectCount"=0}
+    | |         "AAPL,phandle" = <00000037>
+    | |         "clock-mask" = <22000500>
+    | |         "companion-id" = <00000000>
+    | |         "name" = <"usb-ehci0-port1">
+    | |         "port-type" = <02000000>
+    | |         "locationID" = 17825792
+    | |         "port" = <01000000>
+    | |         "IOPowerManagement" = {"CurrentPowerState"=0,"DevicePowerState"=0,"MaxPowerState"=2,"PowerOverrideOn"=Yes,"DriverPowerState"=0}
+    | |       }
+    | |       
+    | +-o iop@F300000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 10>
+    | |   {
+    | |     "function-doorbell" = <0000000e4449504903000000>
+    | |     "IODeviceMemory" = (({"address"=1060110336,"length"=4096}))
+    | |     "device_type" = <"iop">
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "clock-ids" = <22010000>
+    | |     "idle-sleep" = <01000000>
+    | |     "reg" = <0000300f00100000>
+    | |     "function-device_reset" = <000000105453524116000000>
+    | |     "AAPL,phandle" = <0000003a>
+    | |     "clock-gates" = <32000000>
+    | |     "power-gates" = <32000000>
+    | |     "IOInterruptSpecifiers" = (<02000000>)
+    | |     "interrupt-parent" = <0000000e>
+    | |     "iop-version" = <02000000>
+    | |     "compatible" = <"iop,s5l8955x","iop,s5l8950x","iop,s5l8940x">
+    | |     "name" = <"iop">
+    | |     "interrupts" = <02000000>
+    | |     "function-nmi" = <0000000e4449504902000100>
+    | |   }
+    | |   
+    | +-o dwi@F700000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "IODeviceMemory" = (({"address"=1064304640,"length"=4096}))
+    | |     "device_type" = <"dwi">
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "clock-ids" = <04000000>
+    | |     "lockout-us" = <05000000>
+    | |     "reg" = <0000700f00100000>
+    | |     "str-delay" = <401f0000>
+    | |     "nclk-div" = <01000000>
+    | |     "AAPL,phandle" = <0000003b>
+    | |     "clock-gates" = <7f000000>
+    | |     "polarity-config" = <01000000>
+    | |     "IOInterruptSpecifiers" = (<06000000>)
+    | |     "interrupt-parent" = <0000000e>
+    | |     "compatible" = <"dwi,s5l8955x","dwi,s5l8950x","dwi,s5l8940x">
+    | |     "name" = <"dwi">
+    | |     "interrupts" = <06000000>
+    | |     "dwi-version" = <01000000>
+    | |   }
+    | |   
+    | +-o clcd@A100000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 9>
+    | |   {
+    | |     "IOInterruptSpecifiers" = (<2b000000>,<2a000000>,<24000000>)
+    | |     "IODeviceMemory" = (({"address"=974127104,"length"=28672}),({"address"=958398464,"length"=8192}),({"address"=959447040,"length"=4096}),({"address"=965738496,"length"=4096}),({"address"=959971328,"length"=4096}),({"address"=966787072,"length"=28672}),({"address"=967835648,"length"=16384}))
+    | |     "interrupts" = <2b0000002a00000024000000>
+    | |     "minimum-frequency" = <408d1d0600000000>
+    | |     "name" = <"clcd">
+    | |     "enable-aap" = <>
+    | |     "clock-gates" = <5c000000>
+    | |     "device_type" = <"clcd">
+    | |     "interrupt-parent" = <0000000e>
+    | |     "display-default-color" = <00000000>
+    | |     "function-lcd_enable" = <0000003d4564636c>
+    | |     "clock-ids" = <190100001a010000>
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000","IOInterruptController0E000000","IOInterruptController0E000000")
+    | |     "dma-channels" = <280000003c10203a0400080001000000>
+    | |     "dma-coherent" = <0000000001000000>
+    | |     "compatible" = <"clcd,s5l8955x">
+    | |     "AAPL,phandle" = <0000003c>
+    | |     "dma-parent" = <00000012>
+    | |     "power-gates" = <5c000000>
+    | |     "reg" = <0000100a0070000000002009002000000000300900100000000090090010000000003809001000000000a009007000000000b00900400000>
+    | |     "dot-pitch" = <08010000>
+    | |   }
+    | |   
+    | +-o edp@9500000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 10>
+    | | | {
+    | | |   "config_flags" = <11000000>
+    | | |   "reg" = <0000500900200000>
+    | | |   "IOInterruptSpecifiers" = (<90000000>,<91000000>)
+    | | |   "interrupts" = <9000000091000000>
+    | | |   "IODeviceMemory" = (({"address"=961544192,"length"=8192}))
+    | | |   "name" = <"edp">
+    | | |   "max_lane_count" = <04000000>
+    | | |   "clock-gates" = <62000000>
+    | | |   "device_type" = <"edp">
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "pre_configured" = <01000000>
+    | | |   "pll_ctl" = <14000000>
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000","IOInterruptController0E000000")
+    | | |   "min_lane_count" = <04000000>
+    | | |   "max_link_rate" = <0a000000>
+    | | |   "function-lcd_ldo" = <0000000f4f495047001a000001010100>
+    | | |   "compatible" = <"edp,s5l8955x","edp,s5l8945x">
+    | | |   "analog_ctl_3" = <60000000>
+    | | |   "AAPL,phandle" = <0000003d>
+    | | |   "analog_ctl_2" = <0d000000>
+    | | |   "power-gates" = <62000000>
+    | | |   "min_link_rate" = <06000000>
+    | | |   "downspread_support" = <00000000>
+    | | | }
+    | | | 
+    | | +-o lcd  <class IOService, !registered, !matched, active, busy 0, retain 4>
+    | |     {
+    | |       "name" = <"lcd">
+    | |       "raw-panel-id" = <c0280141000000000000000000000000>
+    | |       "compatible" = <"lcd,edp">
+    | |       "device_type" = <"lcd">
+    | |       "lcd-panel-id" = <410128c0>
+    | |       "AAPL,phandle" = <0000003e>
+    | |     }
+    | |     
+    | +-o ae2@41E0000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "IODeviceMemory" = (({"address"=874381312,"length"=4096}),({"address"=874385408,"length"=4096}),({"address"=874119168,"length"=4096}),({"address"=874254336,"length"=8192}),({"address"=872415232,"length"=196608}))
+    | |     "device_type" = <"ae2">
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000","IOInterruptController0E000000")
+    | |     "clock-ids" = <2e010000>
+    | |     "fw-clock-management" = <01000000>
+    | |     "idle-sleep" = <01000000>
+    | |     "reg" = <00001e040010000000101e040010000000001a040010000000101c04002000000000000400000300>
+    | |     "ae2-version" = <03000000>
+    | |     "AAPL,phandle" = <0000003f>
+    | |     "clock-gates" = <68000000>
+    | |     "IOInterruptSpecifiers" = (<61000000>,<62000000>)
+    | |     "interrupt-parent" = <0000000e>
+    | |     "compatible" = <"ae2,s5l8955x","ae2,s5l8950x","ae2,s5l8940x">
+    | |     "name" = <"ae2">
+    | |     "sram-available" = <0000000000000300>
+    | |     "interrupts" = <6100000062000000>
+    | |   }
+    | |   
+    | +-o i2s-switch@FA01000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "default-routes" = <637073643070736401010000>
+    | |     "name" = <"i2s-switch">
+    | |     "dsp-count" = <04000000>
+    | |     "IODeviceMemory" = (({"address"=1067454464,"length"=4096}))
+    | |     "compatible" = <"i2s-switch,s5l8955x","i2s-switch,s5l8950x">
+    | |     "device_type" = <"i2s-switch">
+    | |     "AAPL,phandle" = <00000040>
+    | |     "pin-count" = <05000000>
+    | |     "reg" = <0010a00f00100000>
+    | |   }
+    | |   
+    | +-o i2s0@4190000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 12>
+    | | | {
+    | | |   "function-i2s_route" = <REDACTED-UDID>
+    | | |   "IODeviceMemory" = (({"address"=874053632,"length"=4096}))
+    | | |   "interrupts" = <63000000>
+    | | |   "i2s-version" = <03000000>
+    | | |   "name" = <"i2s0">
+    | | |   "#size-cells" = <08000000>
+    | | |   "clock-gates" = <69000000>
+    | | |   "device_type" = <"i2s">
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "function-mclk_frequency" = <00000010664f434e00000000>
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "function-pclk_gate" = <0000003f5776646100000000>
+    | | |   "dma-channels" = <1b0000001000193402000400010000001c0000003800193402000400000000001b0000001000193404000400010000001c000000380019340400040000000000>
+    | | |   "dma-coherent" = <01000000>
+    | | |   "compatible" = <"i2s-1,samsung">
+    | | |   "AAPL,phandle" = <00000041>
+    | | |   "dma-parent" = <00000012>
+    | | |   "#address-cells" = <00000000>
+    | | |   "reg" = <0000190400100000>
+    | | |   "IOInterruptSpecifiers" = (<63000000>)
+    | | | }
+    | | | 
+    | | +-o audio-codec@100  <class AppleARMIISDevice, registered, matched, active, busy 0, retain 7>
+    | |     {
+    | |       "name" = <"audio-codec">
+    | |       "compatible" = <"audio-data,cs42l81">
+    | |       "reg" = <0001000000000000810010030400000000100000040000000000000000000000>
+    | |       "device_type" = <"audio-data">
+    | |       "IOGeneralInterest" = "IOCommand is not serializable"
+    | |       "AAPL,phandle" = <00000042>
+    | |     }
+    | |     
+    | +-o i2s1@4191000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 12>
+    | | | {
+    | | |   "function-i2s_route" = <REDACTED-UDID>
+    | | |   "IODeviceMemory" = (({"address"=874057728,"length"=4096}))
+    | | |   "interrupts" = <64000000>
+    | | |   "i2s-version" = <03000000>
+    | | |   "name" = <"i2s1">
+    | | |   "#size-cells" = <08000000>
+    | | |   "clock-gates" = <6a000000>
+    | | |   "device_type" = <"i2s">
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "function-mclk_frequency" = <00000010664f434e01000000>
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "function-pclk_gate" = <0000003f5776646101000000>
+    | | |   "dma-channels" = <1d0000001010193402000400030000001e0000003810193402000400020000001d0000001010193404000400030000001e000000381019340400040002000000>
+    | | |   "dma-coherent" = <01000000>
+    | | |   "compatible" = <"i2s-1,samsung">
+    | | |   "AAPL,phandle" = <00000043>
+    | | |   "dma-parent" = <00000012>
+    | | |   "#address-cells" = <00000000>
+    | | |   "reg" = <0010190400100000>
+    | | |   "IOInterruptSpecifiers" = (<64000000>)
+    | | | }
+    | | | 
+    | | +-o audio-bluetooth@100  <class AppleARMIISDevice, registered, matched, active, busy 0, retain 8>
+    | |     {
+    | |       "data-sources" = <73687462010100000000020000000000401f000000000000803e0000426c7565746f6f746800>
+    | |       "name" = <"audio-bluetooth">
+    | |       "function-data_source_route_ap2d" = <REDACTED-UDID>
+    | |       "compatible" = <"audio-data,bluetooth-voice">
+    | |       "device_type" = <"audio-data">
+    | |       "AAPL,phandle" = <00000044>
+    | |       "reg" = <0001000000000000810000030400000000100000040000000000000000000000>
+    | |     }
+    | |     
+    | +-o mca0@4196000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 12>
+    | | | {
+    | | |   "dma-parent" = <00000012>
+    | | |   "function-mclk_frequency" = <00000010664f434e06000000>
+    | | |   "device_type" = <"i2s">
+    | | |   "name" = <"mca0">
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "IODeviceMemory" = (({"address"=874078208,"length"=4096}))
+    | | |   "dma-coherent" = <01000000>
+    | | |   "reg" = <0060190400100000>
+    | | |   "AAPL,phandle" = <00000045>
+    | | |   "clock-gates" = <6e000000>
+    | | |   "IOInterruptSpecifiers" = (<67000000>)
+    | | |   "compatible" = <"mca,s5l8955x","mca,s5l8950x">
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "#size-cells" = <08000000>
+    | | |   "dma-channels" = <2300000028601934020004000b000000240000003c601934020004000a0000002300000028601934040004000b000000240000003c601934040004000a000000>
+    | | |   "function-pclk_gate" = <0000003f5776646105000000>
+    | | |   "interrupts" = <67000000>
+    | | |   "function-i2s_route" = <REDACTED-UDID>
+    | | |   "#address-cells" = <00000000>
+    | | | }
+    | | | 
+    | | +-o audio-speaker0@F107000  <class AppleARMIISDevice, registered, matched, active, busy 0, retain 7>
+    | |     {
+    | |       "name" = <"audio-speaker0">
+    | |       "compatible" = <"audio-data,cs35l19">
+    | |       "reg" = <0070100f0000000009010000030000000b010000ff0000000000000000000000>
+    | |       "device_type" = <"audio-data">
+    | |       "IOGeneralInterest" = "IOCommand is not serializable"
+    | |       "AAPL,phandle" = <00000046>
+    | |     }
+    | |     
+    | +-o mca1@4197000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 12>
+    | | | {
+    | | |   "dma-parent" = <00000012>
+    | | |   "function-mclk_frequency" = <00000010664f434e03000000>
+    | | |   "device_type" = <"i2s">
+    | | |   "name" = <"mca1">
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "IODeviceMemory" = (({"address"=874082304,"length"=4096}))
+    | | |   "dma-coherent" = <01000000>
+    | | |   "reg" = <0070190400100000>
+    | | |   "AAPL,phandle" = <00000047>
+    | | |   "clock-gates" = <6c000000>
+    | | |   "IOInterruptSpecifiers" = (<66000000>)
+    | | |   "compatible" = <"mca,s5l8955x","mca,s5l8950x">
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "#size-cells" = <08000000>
+    | | |   "dma-channels" = <21000000287019340200040007000000220000003c701934020004000600000021000000287019340400040007000000220000003c7019340400040006000000>
+    | | |   "function-pclk_gate" = <0000003f5776646106000000>
+    | | |   "interrupts" = <66000000>
+    | | |   "function-i2s_route" = <REDACTED-UDID>
+    | | |   "#address-cells" = <00000000>
+    | | | }
+    | | | 
+    | | +-o audio-codec-voice@F107005  <class AppleARMIISDevice, registered, matched, active, busy 0, retain 8>
+    | |     {
+    | |       "name" = <"audio-codec-voice">
+    | |       "compatible" = <"audio-data,voice">
+    | |       "reg" = <0570100f0000000009020000ff0000000b010000ff0000000000000000000000>
+    | |       "device_type" = <"audio-data">
+    | |       "AAPL,phandle" = <00000048>
+    | |       "data-sources" = <76327061202008000900090000000000401f000000000000112b000000000000e02e000000000000803e0000000000002256000000000000c05d000000000000007d00000000000044ac00000000000080bb0000436f64656300>
+    | |     }
+    | |     
+    | +-o dart-nrt@8B00000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 10>
+    | | | {
+    | | |   "IODeviceMemory" = (({"address"=951058432,"length"=8192}))
+    | | |   "device_type" = <"dart">
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "clock-ids" = <1c010000>
+    | | |   "reg" = <0000b00800200000>
+    | | |   "invalid-translation-target" = <00000030>
+    | | |   "AAPL,phandle" = <00000049>
+    | | |   "clock-gates" = <48000000>
+    | | |   "dart-version" = <01000000>
+    | | |   "IOInterruptSpecifiers" = (<74000000>)
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "compatible" = <"dart,s5l8955x","dart,s5l8950x","dart,s5l8930x">
+    | | |   "name" = <"dart-nrt">
+    | | |   "interrupts" = <74000000>
+    | | | }
+    | | | 
+    | | +-o mapper-jpeg@0  <class IODARTMapperNub, registered, matched, active, busy 0, retain 8>
+    | | |   {
+    | | |     "tail-padding" = <02000000>
+    | | |     "compatible" = <"iommu-mapper">
+    | | |     "name" = <"mapper-jpeg">
+    | | |     "device_type" = <"dart-mapper">
+    | | |     "reg" = <0000000001000000>
+    | | |     "AAPL,phandle" = <0000004a>
+    | | |   }
+    | | |   
+    | | +-o mapper-scaler@2  <class IODARTMapperNub, registered, matched, active, busy 0, retain 8>
+    | |     {
+    | |       "iomd-cache-size" = <40000000>
+    | |       "name" = <"mapper-scaler">
+    | |       "compatible" = <"iommu-mapper">
+    | |       "device_type" = <"dart-mapper">
+    | |       "AAPL,phandle" = <0000004b>
+    | |       "iomd-cache-ttl" = <d0070000>
+    | |       "reg" = <0200000003000000>
+    | |       "tail-padding" = <01000000>
+    | |     }
+    | |     
+    | +-o scaler@8300000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 9>
+    | |   {
+    | |     "IODeviceMemory" = (({"address"=942669824,"length"=4096}))
+    | |     "device_type" = <"scaler0">
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "clock-ids" = <1c010000>
+    | |     "reg" = <0000300800100000>
+    | |     "iommu-parent" = "IODARTMapper is not serializable"
+    | |     "clock-gates" = <4d0000004e000000>
+    | |     "power-gates" = <4d000000>
+    | |     "AAPL,phandle" = <0000004c>
+    | |     "IOInterruptSpecifiers" = (<09000000>)
+    | |     "interrupt-parent" = <0000000e>
+    | |     "compatible" = <"scaler,s5l8955x","scaler,s5l8720x">
+    | |     "name" = <"scaler">
+    | |     "interrupts" = <09000000>
+    | |   }
+    | |   
+    | +-o scaler@8400000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 9>
+    | |   {
+    | |     "IODeviceMemory" = (({"address"=943718400,"length"=4096}))
+    | |     "device_type" = <"scaler1">
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "clock-ids" = <1c010000>
+    | |     "reg" = <0000400800100000>
+    | |     "iommu-parent" = <0000004b>
+    | |     "clock-gates" = <4f00000050000000>
+    | |     "power-gates" = <4f000000>
+    | |     "AAPL,phandle" = <0000004d>
+    | |     "IOInterruptSpecifiers" = (<0a000000>)
+    | |     "interrupt-parent" = <0000000e>
+    | |     "compatible" = <"scaler,s5l8955x","scaler,s5l8720x">
+    | |     "name" = <"scaler">
+    | |     "interrupts" = <0a000000>
+    | |   }
+    | |   
+    | +-o jpeg@8200000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 9>
+    | |   {
+    | |     "IODeviceMemory" = (({"address"=941621248,"length"=4096}))
+    | |     "device_type" = <"jpeg0">
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "clock-ids" = <1c010000>
+    | |     "reg" = <0000200800100000>
+    | |     "iommu-parent" = "IODARTMapper is not serializable"
+    | |     "clock-gates" = <5100000052000000>
+    | |     "power-gates" = <51000000>
+    | |     "AAPL,phandle" = <0000004e>
+    | |     "IOInterruptSpecifiers" = (<76000000>)
+    | |     "interrupt-parent" = <0000000e>
+    | |     "compatible" = <"jpeg,s5l8955x","jpeg,s5l8950x","jpeg,s5l8920x">
+    | |     "name" = <"jpeg">
+    | |     "interrupts" = <76000000>
+    | |   }
+    | |   
+    | +-o jpeg@8500000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 9>
+    | |   {
+    | |     "IODeviceMemory" = (({"address"=944766976,"length"=4096}))
+    | |     "device_type" = <"jpeg1">
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "clock-ids" = <1c010000>
+    | |     "reg" = <0000500800100000>
+    | |     "iommu-parent" = "IODARTMapper is not serializable"
+    | |     "clock-gates" = <5300000054000000>
+    | |     "power-gates" = <53000000>
+    | |     "AAPL,phandle" = <0000004f>
+    | |     "IOInterruptSpecifiers" = (<7e000000>)
+    | |     "interrupt-parent" = <0000000e>
+    | |     "compatible" = <"jpeg,s5l8955x","jpeg,s5l8950x","jpeg,s5l8920x">
+    | |     "name" = <"jpeg">
+    | |     "interrupts" = <7e000000>
+    | |   }
+    | |   
+    | +-o vxe@8000000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 9>
+    | |   {
+    | |     "IODeviceMemory" = (({"address"=939524096,"length"=1048576}))
+    | |     "device_type" = <"vxe">
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "clock-ids" = <1f0100001e010000>
+    | |     "reg" = <0000000800001000>
+    | |     "power-gates" = <4b000000>
+    | |     "clock-gates" = <4b0000004c000000>
+    | |     "AAPL,phandle" = <00000050>
+    | |     "IOInterruptSpecifiers" = (<30000000>)
+    | |     "interrupt-parent" = <0000000e>
+    | |     "compatible" = <"vxe,s5l8955x","vxe,s5l8950x","vxe,s5l8940x">
+    | |     "name" = <"vxe">
+    | |     "interrupts" = <30000000>
+    | |   }
+    | |   
+    | +-o vxd@8100000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 9>
+    | |   {
+    | |     "IODeviceMemory" = (({"address"=940572672,"length"=1048576}))
+    | |     "device_type" = <"vxd">
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "clock-ids" = <19010000>
+    | |     "reg" = <0000100800001000>
+    | |     "power-gates" = <49000000>
+    | |     "clock-gates" = <490000004a000000>
+    | |     "AAPL,phandle" = <00000051>
+    | |     "vxd-version" = <02000000>
+    | |     "IOInterruptSpecifiers" = (<32000000>)
+    | |     "interrupt-parent" = <0000000e>
+    | |     "compatible" = <"vxd,s5l8955x","vxd,s5l8950x","vxd,s5l8920x">
+    | |     "allow-oold" = <00000000>
+    | |     "name" = <"vxd">
+    | |     "interrupts" = <32000000>
+    | |   }
+    | |   
+    | +-o sgx@5100000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "IOInterruptSpecifiers" = (<31000000>)
+    | |     "sgx-duty-KL" = <0040d344>
+    | |     "interrupts" = <31000000>
+    | |     "IODeviceMemory" = (({"address"=890241024,"length"=98304}),({"address"=1058058240,"length"=4096}))
+    | |     "sgx-duty-KI" = <17b7d13a>
+    | |     "sgx-vnom-ratio" = <0000a03f>
+    | |     "sgx-vnom-high" = <5a000000>
+    | |     "name" = <"sgx">
+    | |     "clock-gates" = <4000000041000000>
+    | |     "sgx-duty-FN" = <24977f3f>
+    | |     "interrupt-parent" = <0000000e>
+    | |     "device_type" = <"sgx">
+    | |     "clock-ids" = <1601000017010000>
+    | |     "enable-duty-management" = <01000000>
+    | |     "sgx-vnom-low" = <4b000000>
+    | |     "sgx-duty-FI" = <17b7d13a>
+    | |     "sgx-bif-cycle-scale" = <c801a942>
+    | |     "sgx-ticks-per-timer" = <91500000>
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "gfx-qos" = <0100000001000000>
+    | |     "sgx-compute-cycle-scale" = <ab659642>
+    | |     "compatible" = <"sgx,s5l8955x","sgx,s5l8950x">
+    | |     "sgx-max-power" = <0040d344>
+    | |     "AAPL,phandle" = <00000052>
+    | |     "sgx-texture-cycle-scale" = <e39cec41>
+    | |     "power-gates" = <40000000>
+    | |     "sgx-duty-KP" = <0000803f>
+    | |     "reg" = <000010050080010000b0100f00100000>
+    | |   }
+    | |   
+    | +-o dart-rt@A400000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 9>
+    | | | {
+    | | |   "IODeviceMemory" = (({"address"=977272832,"length"=8192}))
+    | | |   "device_type" = <"dart">
+    | | |   "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | | |   "clock-ids" = <21010000>
+    | | |   "reg" = <0000400a00200000>
+    | | |   "invalid-translation-target" = <00000030>
+    | | |   "AAPL,phandle" = <00000053>
+    | | |   "clock-gates" = <64000000>
+    | | |   "dart-version" = <01000000>
+    | | |   "no-fault-clients" = <08000000>
+    | | |   "interrupt-parent" = <0000000e>
+    | | |   "compatible" = <"dart,s5l8955x","dart,s5l8950x","dart,s5l8930x">
+    | | |   "name" = <"dart-rt">
+    | | |   "IOInterruptSpecifiers" = (<75000000>)
+    | | |   "interrupts" = <75000000>
+    | | | }
+    | | | 
+    | | +-o mapper-isp@0  <class IODARTMapperNub, registered, matched, active, busy 0, retain 8>
+    | |     {
+    | |       "name" = <"mapper-isp">
+    | |       "compatible" = <"iommu-mapper">
+    | |       "device_type" = <"dart-mapper">
+    | |       "AAPL,phandle" = <00000054>
+    | |       "iomd-cache-ttl" = <d0070000>
+    | |       "reg" = <00000000010000000200000003000000>
+    | |       "iomd-cache-size" = <40000000>
+    | |     }
+    | |     
+    | +-o isp@A000000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 13>
+    | |   {
+    | |     "IOInterruptSpecifiers" = (<07000000>,<08000000>)
+    | |     "function-sensor_reset" = <0000000f4f4950470314000001000100>
+    | |     "IODeviceMemory" = (({"address"=973078528,"length"=1048576}))
+    | |     "interrupts" = <0700000008000000>
+    | |     "function-device_reset" = <000000105453524112000000>
+    | |     "name" = <"isp">
+    | |     "iommu-parent" = "IODARTMapper is not serializable"
+    | |     "clock-gates" = <65000000>
+    | |     "camera-calibration" = <0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>
+    | |     "function-sensor_extclk2" = <0000000f4f4950470311000001010002>
+    | |     "interrupt-parent" = <0000000e>
+    | |     "device_type" = <"isp">
+    | |     "function-sensor_shutdown2" = <0000000f4f4950470211000002000000>
+    | |     "clock-ids" = <21010000>
+    | |     "function-sensor_extclk" = <0000000f4f4950470111000001010002>
+    | |     "function-power_enable" = <000000264c756d700a030000>
+    | |     "sensor-type" = <0c000000>
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000","IOInterruptController0E000000")
+    | |     "function-saca1" = <0000006241434153316d6163>
+    | |     "camera-front" = <01000000>
+    | |     "compatible" = <"isp,s5l8940x">
+    | |     "camera-rear" = <01000000>
+    | |     "function-sensor_shutdown" = <0000000f4f4950470011000002000000>
+    | |     "AAPL,phandle" = <00000055>
+    | |     "power-gates" = <65000000>
+    | |     "function-saca0" = <0000006241434153306d6163>
+    | |     "reg" = <0000000a00001000>
+    | |   }
+    | |   
+    | +-o perfcounter@F104000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 7>
+    | |   {
+    | |     "name" = <"perfcounter">
+    | |     "compatible" = <"perfcounter,s5l8955x","perfcounter,s5l8940x">
+    | |     "reg" = <0040100f001000000000800f00100000>
+    | |     "device_type" = <"perfcounter">
+    | |     "AAPL,phandle" = <00000056>
+    | |     "IODeviceMemory" = (({"address"=1058029568,"length"=4096}),({"address"=1065353216,"length"=4096}))
+    | |   }
+    | |   
+    | +-o tempsensor0@F10C000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "location-id" = <"s0ST">
+    | |     "sensor-offset-readSum" = <18000000>
+    | |     "IOInterruptSpecifiers" = (<aa000000>)
+    | |     "interrupts" = <aa000000>
+    | |     "IODeviceMemory" = (({"address"=1058062336,"length"=4096}),({"address"=1065353216,"length"=4096}))
+    | |     "sensor-offset-readBK" = <10000000>
+    | |     "name" = <"tempsensor0">
+    | |     "sensor-offset-readBK1" = <14000000>
+    | |     "sensor-offset-CTL2" = <08000000>
+    | |     "alarm-temp" = <00000000>
+    | |     "device_type" = <"tempsensor0">
+    | |     "interrupt-parent" = <0000000e>
+    | |     "sensor-accuracy" = <01000000>
+    | |     "sensor-offset-CTL1" = <04000000>
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "sensor-AvgMax" = <01000000>
+    | |     "location-name" = <"PMGR SOC Die Temp Sensor0">
+    | |     "sensor-offset-CTL0" = <00000000>
+    | |     "compatible" = <"tempsensor,s5l8945x">
+    | |     "sensor-offset-readCnt" = <1c000000>
+    | |     "AAPL,phandle" = <00000057>
+    | |     "sensor-offset-fuseslope" = <0c000000>
+    | |     "reg" = <00c0100f001000000000800f00100000>
+    | |   }
+    | |   
+    | +-o tempsensor1@F10C000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "location-id" = <"s3ST">
+    | |     "sensor-offset-readSum" = <58000000>
+    | |     "IOInterruptSpecifiers" = (<ab000000>)
+    | |     "interrupts" = <ab000000>
+    | |     "IODeviceMemory" = (({"address"=1058062336,"length"=4096}),({"address"=1065353216,"length"=4096}))
+    | |     "sensor-offset-readBK" = <50000000>
+    | |     "name" = <"tempsensor1">
+    | |     "sensor-offset-readBK1" = <54000000>
+    | |     "sensor-offset-CTL2" = <48000000>
+    | |     "alarm-temp" = <00000000>
+    | |     "device_type" = <"tempsensor1">
+    | |     "interrupt-parent" = <0000000e>
+    | |     "sensor-accuracy" = <01000000>
+    | |     "sensor-offset-CTL1" = <44000000>
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000")
+    | |     "sensor-AvgMax" = <01000000>
+    | |     "location-name" = <"PMGR SOC Die Temp Sensor1">
+    | |     "sensor-offset-CTL0" = <40000000>
+    | |     "compatible" = <"tempsensor,s5l8945x">
+    | |     "sensor-offset-readCnt" = <5c000000>
+    | |     "AAPL,phandle" = <00000058>
+    | |     "sensor-offset-fuseslope" = <4c000000>
+    | |     "reg" = <00c0100f001000000000800f00100000>
+    | |   }
+    | |   
+    | +-o scctemp0@F101600  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "location-name" = <"DVFM SCC0">
+    | |     "IODeviceMemory" = (({"address"=1058018816,"length"=4096}))
+    | |     "calibration_address" = <00000000>
+    | |     "device_type" = <"scctemp0">
+    | |     "reg" = <0016100f00100000>
+    | |     "location-id" = <"s6ST">
+    | |     "AAPL,phandle" = <00000059>
+    | |     "scc_tmp_sen_rslt" = <84000000>
+    | |     "compatible" = <"scctempsensor,s5l8950x">
+    | |     "offset" = <ecbc0600>
+    | |     "name" = <"scctemp0">
+    | |     "slope" = <192e0000>
+    | |     "scc" = <00000000>
+    | |   }
+    | |   
+    | +-o scctemp1@F101600  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "location-name" = <"DVFM SCC1">
+    | |     "IODeviceMemory" = (({"address"=1058018816,"length"=4096}))
+    | |     "calibration_address" = <00000000>
+    | |     "device_type" = <"scctemp1">
+    | |     "reg" = <0016100f00100000>
+    | |     "location-id" = <"s7ST">
+    | |     "AAPL,phandle" = <0000005a>
+    | |     "scc_tmp_sen_rslt" = <88000000>
+    | |     "compatible" = <"scctempsensor,s5l8950x">
+    | |     "offset" = <ecbc0600>
+    | |     "name" = <"scctemp1">
+    | |     "slope" = <192e0000>
+    | |     "scc" = <01000000>
+    | |   }
+    | |   
+    | +-o sochot@F10D000  <class AppleARMIODevice, registered, matched, active, busy 0, retain 8>
+    | |   {
+    | |     "IODeviceMemory" = (({"address"=1058066432,"length"=4096}))
+    | |     "interrupts" = <7000000071000000>
+    | |     "name" = <"sochot">
+    | |     "scc_divider_1" = <30000000>
+    | |     "gfx_divider_1" = <28000000>
+    | |     "assert_count_1" = <10000000>
+    | |     "device_type" = <"sochot">
+    | |     "interrupt-parent" = <0000000e>
+    | |     "deassert_count_0" = <14000000>
+    | |     "trip_temp_0" = <04000000>
+    | |     "trip_temp_1" = <08000000>
+    | |     "scc_divider_0" = <2c000000>
+    | |     "gfx_divider_0" = <24000000>
+    | |     "IOInterruptControllers" = ("IOInterruptController0E000000","IOInterruptController0E000000")
+    | |     "assert_count_0" = <0c000000>
+    | |     "compatible" = <"sochot,s5l8955x">
+    | |     "deassert_count_1" = <18000000>
+    | |     "AAPL,phandle" = <0000005b>
+    | |     "sochot_ctl" = <00000000>
+    | |     "reg" = <00d0100f00100000>
+    | |     "IOInterruptSpecifiers" = (<70000000>,<71000000>)
+    | |   }
+    | |   
+    | +-o sccdebug@D220400  <class AppleARMIODevice, registered, matched, active, busy 0, retain 7>
+    | |   {
+    | |     "name" = <"sccdebug">
+    | |     "reg" = <0004220d000400000008220d000400000060220d00100000>
+    | |     "device_type" = <"sccdebug">
+    | |     "AAPL,phandle" = <0000005c>
+    | |     "IODeviceMemory" = (({"address"=1025639424,"length"=1024}),({"address"=1025640448,"length"=1024}),({"address"=1025662976,"length"=4096}))
+    | |   }
+    | |   
+    | +-o cpu-debug-interface  <class AppleARMIODevice, registered, matched, active, busy 0, retain 7>
+    |     {
+    |       "cpu_halt" = <0010200d000400001400000003000000>
+    |       "trace_halt" = <0060220d000400000000000001000000>
+    |       "name" = <"cpu-debug-interface">
+    |       "device_type" = <"cpu-debug-interface">
+    |       "AAPL,phandle" = <0000005d>
+    |       "enable_trace" = <0000220d006400003060000001000000000500001100000000090000110000002c040000910000002c080000910000003060000001010000>
+    |       "enable_alt_trace" = <0000220d0064000030600000010000000060000000000000000500001400000000090000140000002c040000000000002c080000000000003060000001010000>
+    |     }
+    |     
+    +-o buttons  <class IOPlatformDevice, registered, matched, active, busy 0, retain 16>
+    |   {
+    |     "function-button_ringerab" = <0000000f4f4950470219000000000000>
+    |     "device_type" = <"buttons">
+    |     "button-names" = <"hold","menu","volup","voldown","ringerab","halleffect">
+    |     "function-button_hold" = <0000000f4f4950470100000000000000>
+    |     "IOInterruptControllers" = ("IOInterruptController0F000000","IOInterruptController0F000000","IOInterruptController0F000000","IOInterruptController0F000000","IOInterruptController0F000000","IOInterruptController26000000")
+    |     "function-button_voldown" = <0000000f4f4950470401000000000000>
+    |     "AAPL,phandle" = <0000005e>
+    |     "function-button_menu" = <0000000f4f4950470000000000000000>
+    |     "function-button_halleffect" = <000000264f4950470e00000000000000>
+    |     "function-wake_button_menu" = <000000265441545380010000>
+    |     "interrupt-parent" = <0000000f0000000f0000000f0000000f0000000f00000026>
+    |     "function-wake_button_hold" = <000000265441545381010000>
+    |     "name" = <"buttons">
+    |     "IOInterruptSpecifiers" = (<0100000007000000>,<0000000007000000>,<0300000005000000>,<0c00000005000000>,<ca00000007000000>,<1e000000>)
+    |     "function-button_volup" = <0000000f4f4950470300000000000000>
+    |     "interrupts" = <0100000007000000000000000700000003000000050000000c00000005000000ca000000070000001e000000>
+    |   }
+    |   
+    +-o dock  <class IOPlatformDevice, registered, matched, active, busy 0, retain 13>
+    |   {
+    |     "function-acc_pwr" = <000000264c756d7005000000>
+    |     "function-vbus_voltage" = <00000026566364611300000000000100>
+    |     "name" = <"dock">
+    |     "primary-port-id" = <01000000>
+    |     "function-acc_sleep_pwr" = <000000264c756d7016020000>
+    |     "compatible" = <"dock,9pin">
+    |     "AAPL,phandle" = <0000005f>
+    |     "function-acc_sw_en" = <000000264c756d7005000080>
+    |     "device_type" = <"dock">
+    |     "function-usb_dock_control" = <000000606442535500000000>
+    |   }
+    |   
+    +-o charger  <class IOPlatformDevice, registered, matched, active, busy 0, retain 11>
+    |   {
+    |     "function-usb_dmonitor" = <000000274e4f4d4400000000>
+    |     "function-dock_parent" = <0000005f50636361>
+    |     "device_type" = <"charger">
+    |     "charge-limits" = <4e0c0000980800000e06000084030000>
+    |     "charger-sleep-interval" = <2c010000>
+    |     "boot-voltage" = <c80f0000>
+    |     "usb-input-limit-max" = <60090000>
+    |     "charge-currents" = <e803400603000000a00f4e0c04102e09ffff4605dc05340803000000a00f4e0c04104e0cffff2e09d007ac0d03000000a00f4e0c04104e0cffff4e0c480d941103000000a00f4e0c04104e0cffff4e0c>
+    |     "min-charge-capable-current" = <e8030000>
+    |     "AAPL,phandle" = <00000060>
+    |     "ichg-tbat-max" = <00003f3f3f000000>
+    |     "function-acc_reverify" = <0000005f52636361>
+    |     "boot-adapter-id" = <00000000>
+    |     "battery-id" = <4330313933323133394341554532315a4c000000000000000000000000000000>
+    |     "compatible" = <"charger,k48">
+    |     "name" = <"charger">
+    |     "function-battery_pack" = <0000005f416363610b000000>
+    |     "battery-family" = <03000000>
+    |   }
+    |   
+    +-o backlight  <class IOPlatformDevice, registered, matched, active, busy 0, retain 10>
+    |   {
+    |     "display-backlight-calibration" = <00000000>
+    |     "milliAmps2DACTablePart2" = <a805b505c205ce05da05e505f005fb0505060f06180622062b0634063c0645064d0655065d0665066c0673067a06810688068f0696069c06a206a806af06b506ba06c006c606cb06d106d606dc06e106e606eb06f006f506fa06fe06030708070c07110715071a071e07220726072b072f07330737073b073f07420746074a074e075207550759075c076007630767076a076e077107740778077b077e078107840788078b078e079107940797079a079d07a007a207a507a807ab07ae07b107b307b607b907bb07be07c107c307c607c807cb07cd07d007d207d507d707da07dc07df07e107e307e607e807ea07ed07ef07f107f307f607f807fa07fc07ff07>
+    |     "milliAmps2DACPart2MaxCurrent" = <00801200>
+    |     "name" = <"backlight">
+    |     "nits2mAmps1stOrderCoef" = <f0271000>
+    |     "LminProduct" = <0d000500>
+    |     "calibratedMaxCurrent" = <00801200>
+    |     "iDAC2MilliAmpsTable" = <85000000880000008b0000008f0000009200000096000000990000009d000000a1000000a5000000a9000000ad000000b2000000b6000000bb000000bf000000c4000000c9000000ce000000d3000000d8000000dd000000e3000000e8000000ee000000f4000000fa00000000010000060100000d010000130100001a010000210100002801000030010000370100003f010000470100004f010000570100005f01000068010000710100007a010000830100008d01000097010000a1010000ab010000b5010000c0010000cb010000d7010000e2010000ee010000fa0100000702000014020000210200002e0200003c0200004a0200005802000067020000760200008602000096020000a6020000b7020000c8020000d9020000eb020000fe0200001003000024030000380300004c03000061030000760300008c030000a2030000b9030000d0030000e9030000010400001a040000340400004f0400006a04000086040000a2040000bf040000dd040000fc0400001b0500003c0500005d0500007e050000a1050000c5050000e90500000e060000340600005b06000083060000ac060000d7060000020700002e0700005b07000089070000b9070000e90700001b0800004e08000083080000b8080000ef08000028090000610900009c090000d9090000170a0000570a0000980a0000db0a00001f0b0000650b0000ad0b0000f60b0000420c00008f0c0000de0c00002f0d0000820d0000d70d00002f0e0000880e0000e40e0000410f0000a10f00000410000069100000d01000003a110000a71100001612000088120000fd12000074130000ef1300006c140000ed14000071150000f81500008216000010170000a217000037180000cf1800006b1900000c1a0000b01a0000581b0000041c0000b51c0000691d0000231e0000e11e0000a31f00006a2000003721000008220000de220000ba2300009b240000822500006e2600006027000058280000562900005b2a0000662b0000772c00008f2d0000ae2e0000d42f0000023100003732000073330000b73400000336000057370000b4380000193a0000873b0000fe3c00007f3e0000084000009c41000039430000e1440000934600004f480000174a0000ea4b0000c84d0000b24f0000a8510000aa530000b9550000d6570000ff590000365c00007b5e0000ce60000030630000a165000021680000b16a0000516d000002700000c4720000977500007c780000737b00007c7e000099810000ca8400000e880000678b0000d68e00005a920000f4950000a49900006c9d00004ca1000044a5000055a9000080ad0000c5b1000025b60000a1ba000039bf0000edc30000c0c80000b0cd0000c0d20000f0d7000040dd0000b2e2000046e80000feed0000d9f30000d9f9000000000100>
+    |     "use-AAP" = <01000000>
+    |     "device_type" = <"backlight">
+    |     "function-backlight_enable" = <00000026456c6b62>
+    |     "LmidProduct" = <00008c00>
+    |     "mA2Nits1stOrderCoef" = <940f0000>
+    |     "mA2Nits0thOrderCoef" = <37ffffff>
+    |     "LmaxProduct" = <00009001>
+    |     "calibratedMidCurrent" = <33330600>
+    |     "nits2mAmps2ndOrderCoef" = <5d4d0200>
+    |     "backlight-id" = <e9030000>
+    |     "nits2mAmps0thOrderCoef" = <e5110000>
+    |     "mA2Nits2ndOrderCoef" = <e8ffffff>
+    |     "milliAmps2DACPart1MaxCurrent" = <00000300>
+    |     "backlight-calibration" = <0001000034184448c801000000000000>
+    |     "compatible" = <"backlight">
+    |     "use-AAB-architecture" = <01000000>
+    |     "AAPL,phandle" = <00000061>
+    |     "backlight-marketing-table" = <00000400815308008ef50f00ee2a1c0093c72d002c8344006b6a5e00aacf770000008c00624f9d008380b1003420c90085d9e400c67c05017f082c017ab4590100009001>
+    |     "function-backlight_update" = <0000003b4269776400000000>
+    |     "milliAmps2DACTablePart1" = <000000000000000052009b00d7000a0136015c017f019e01bb01d501ee0104021a022d024002520263027302820291029f02ac02b902c602d202dd02e802f302fe02080311031b0324032d0336033f0347034f0357035f0366036e0375037c0383038a03900397039d03a303aa03b003b603bb03c103c703cc03d203d703dc03e203e703ec03f103f503fa03ff03040408040d04110416041a041e04230427042b042f04330437043b043f04430446044a044e045204550459045c046004630467046a046e047104740478047b047e048104840487048b048e049104940497049a049c049f04a204a504a804ab04ae04b004b304b604b804bb04be04c004c304c504c804cb04cd04d004d204d504d704d904dc04de04e104e304e504e804ea04ec04ee04f104f304f504f704fa04fc04fe04000502050405070509050b050d050f05110513051505170519051b051d051f05210523052505270529052a052c052e053005320534053605370539053b053d053f054005420544054605470549054b054d054e055005520553055505570558055a055c055d055f056005620564056505670568056a056b056d056f0570057205730575057605780579057b057c057e057f0580058205830585058605880589058a058c058d058f0590059105930594059605970598059a059b059c059e059f05a005a205a305a405a605a705a805>
+    |   }
+    |   
+    +-o sacm  <class IOPlatformDevice, registered, matched, active, busy 0, retain 8>
+    |   {
+    |     "AAPL,phandle" = <00000062>
+    |     "name" = <"sacm">
+    |     "compatible" = <"sacm,1">
+    |   }
+    |   
+    +-o defaults  <class IOPlatformDevice, registered, matched, active, busy 0, retain 15>
+    |   {
+    |     "data-journaling" = <>
+    |     "use-lwvm" = <>
+    |     "kern.maxvnodes" = <e2040000>
+    |     "kern.sched" = <747261646974696f6e616c5f776974685f707365745f72756e71756575650000>
+    |     "kern.maxkfsevents" = <00040000>
+    |     "kern.hibernation_min_processes" = <04000000>
+    |     "AAPL,phandle" = <00000063>
+    |     "name" = <"defaults">
+    |     "content-protect" = <>
+    |     "kern.max_task_pmem" = <8a020000>
+    |   }
+    |   
+    +-o product  <class IOPlatformDevice, registered, matched, active, busy 0, retain 9>
+      | {
+      |   "video-cap" = <02000000>
+      |   "name" = <"product">
+      |   "itunes-min-ver" = <00070a00>
+      |   "lockdown-certtype" = <01000000>
+      |   "AAPL,phandle" = <00000064>
+      |   "dictation" = <01000000>
+      |   "product-id" = <REDACTED-UDID>
+      |   "assistant" = <01000000>
+      |   "udid-version" = <01000000>
+      | }
+      | 
+      +-o facetime  <class IOService, !registered, !matched, active, busy 0, retain 4>
+      |   {
+      |     "decoding" = <400100000f00f000800200001e00e001000400001e000003000500001e00d002>
+      |     "name" = <"facetime">
+      |     "bitrate-wifi" = <d0070000>
+      |     "encoding" = <400100000f00f000400100001e00f000e00100001e007001800200001e00e001000400001e000003000500001e00d002>
+      |     "pref-decoding" = <000400001e000003>
+      |     "AAPL,phandle" = <00000065>
+      |   }
+      |   
+      +-o maps  <class IOService, !registered, !matched, active, busy 0, retain 4>
+          {
+            "name" = <"maps">
+            "3d-maps" = <00000000>
+            "3d-imagery" = <00000000>
+            "AAPL,phandle" = <00000066>
+          }
+          

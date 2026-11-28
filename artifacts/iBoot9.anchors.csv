@@ -1,0 +1,882 @@
+string,source_object,string_va,ref_va,func_va
+ (tgt !& %#x),hdqgauge.o,0x9ff3f1e7,0x9ff1469c,0x9ff144f4
+ (tgt >= %d),hdqgauge.o,0x9ff3f205,0x9ff146a4,0x9ff144f4
+ len 0x%x,image3_wrapper.o,0x9ff3f3a3,0x9ff183d0,0x9ff18364
+ | partBank: %2d,nand_part_core.o,0x9ff3ef7d,0x9ff0e324,0x9ff0df20
+" | { ce: %2d, block: 0x%08x, addr: 0x%08x }",nand_part_core.o,0x9ff3efc3,0x9ff0e330,0x9ff0df20
+!device_name,upgrade.o,0x9ff3aba5,0x9ff0153c,0x9ff014d4
+!lookup-blockdev,boot.o,0x9ff3a76a,0x9ff00b9c,0x9ff00b30
+#block-pages,nandid.o,0x9ff40115,0x9ff1e2d0,0x9ff1dfa0
+#ce-blocks,nandid.o,0x9ff4010a,0x9ff1e2cc,0x9ff1dfa0
+#databus,nandid.o,0x9ff40101,0x9ff1e2c8,0x9ff1dfa0
+#page-bytes,nandid.o,0x9ff40122,0x9ff1e2d4,0x9ff1dfa0
+#spare-bytes,nandid.o,0x9ff4012e,0x9ff1e2d8,0x9ff1dfa0
+%s backlight-level=%d ,kernelcache.o,0x9ff3fb0b,0x9ff19bb0,0x9ff196c0
+%s force-usb-power=1 ,kernelcache.o,0x9ff3faf1,0x9ff19ba8,0x9ff196c0
+%s: uart 0 does not support flow control,uart.o,0x9ff3f2a8,0x9ff15cb8,0x9ff15b80
+'%s' is not a file,LIBHFS.a,0x9ff4392b,0x9ff33d2c,0x9ff33c0c
+/221xkcd,LIBHEAP.a,0x9ff47df0,0x9ff34af8,0x9ff34aa4
+/221xkcd,LIBHEAP.a,0x9ff47df0,0x9ff34c80,0x9ff34afc
+/221xkcd,LIBHEAP.a,0x9ff47df0,0x9ff35118,0x9ff34fc8
+/System/Library/Caches/com.apple.kernelcaches/kernelcache,default_env.o,0x9ff3aa50,0x9ff013d4,0x9ff01330
+/boot/apticket.der,upgrade.o,0x9ff3aaf8,0x9ff014c0,0x9ff01418
+/boot/iBEC,upgrade.o,0x9ff3ab0b,0x9ff014c4,0x9ff01418
+; %d mV; %d mA; %d.%d C,hdqgauge.o,0x9ff3f212,0x9ff146a8,0x9ff144f4
+; cap %d/%d mAh,hdqgauge.o,0x9ff3f1f5,0x9ff146a0,0x9ff144f4
+<dict><key>IOProviderClass</key><string>IOMedia</string><key>IOPropertyMatch</ke,dt.o,0x9ff3f6ca,0x9ff18ec8,0x9ff186dc
+Apple Mobile Device (Recovery Mode),platform_dep.o,0x9ff40433,0x9ff1e650,0x9ff1e64c
+Apple Mobile Device (Recovery Mode),platform_dep.o,0x9ff40433,0x9ff21808,0x9ff217ec
+Apple USB Serial Interface,usb_serial.o,0x9ff4048b,0x9ff47d20,-
+Bad Block Table,nand_part_core.o,0x9ff3cf0c,0x9ff101ac,0x9ff100e0
+Boot Block,nand_part_core.o,0x9ff3cebe,0x9ff101a8,0x9ff100e0
+BootArgs,kernelcache.o,0x9ff3fb49,0x9ff19bd0,0x9ff196c0
+CPID:%04X CPRV:%02X CPFM:%02X SCEP:%02X BDID:%02X ECID:%016llX IBFL:%02X,platform_dep.o,0x9ff40656,0x9ff218f0,0x9ff2180c
+Capacity,effaceable_storage_core.o,0x9ff406fe,0x9ff21ffc,0x9ff21ce4
+CopiesPerUnit,effaceable_storage_core.o,0x9ff40729,0x9ff2200c,0x9ff21ce4
+CopySize,effaceable_storage_core.o,0x9ff40737,0x9ff22010,0x9ff21ce4
+Could not find '%s',LIBHFS.a,0x9ff43916,0x9ff33d28,0x9ff33c0c
+Delaying boot for %d seconds. Hit enter to break into the command prompt...,main.o,0x9ff3a98c,0x9ff01100,0x9ff00d4c
+DeviceTree,kernelcache.o,0x9ff3fb52,0x9ff19bd4,0x9ff196c0
+Diagnostic Data,nand_part_core.o,0x9ff3cec9,0x9ff101cc,0x9ff100e0
+Effaceable,nand_part_core.o,0x9ff3cf01,0x9ff101c0,0x9ff100e0
+"Entering recovery mode, starting command prompt",main.o,0x9ff3a88c,0x9ff0111c,0x9ff00d4c
+Ethernet disabled,dt.o,0x9ff3f7ec,0x9ff19278,0x9ff186dc
+Failed to setup devicetree ,kernelcache.o,0x9ff3faac,0x9ff199ec,0x9ff196c0
+Filesystem,nand_part_core.o,0x9ff3cef6,0x9ff101b0,0x9ff100e0
+Firmware,nand_part_core.o,0x9ff3ceed,0x9ff101bc,0x9ff100e0
+Generation,effaceable_storage_core.o,0x9ff3e634,0x9ff0fe28,0x9ff0f65c
+Generation,effaceable_storage_core.o,0x9ff3e634,0x9ff22380,0x9ff22348
+GroupCount,effaceable_storage_core.o,0x9ff40707,0x9ff22000,0x9ff21ce4
+GroupIndex,effaceable_storage_core.o,0x9ff40939,0x9ff22384,0x9ff22348
+HFSInitPartition: %p,LIBHFS.a,0x9ff43900,0x9ff3379c,0x9ff3363c
+ICFM-malloc-fail,image.o,0x9ff404d3,0x9ff20058,0x9ff1fffc
+IsFormatted,effaceable_storage_core.o,0x9ff40944,0x9ff22388,0x9ff22348
+Kernel-%s,kernelcache.o,0x9ff3fb68,0x9ff19b98,0x9ff196c0
+Kernelcache image not valid,kernelcache.o,0x9ff3fa8f,0x9ff19c40,0x9ff19be0
+Memory image not valid,boot.o,0x9ff3a709,0x9ff01324,0x9ff01280
+Not HFS+ (signature 0x%04x),LIBHFS.a,0x9ff4395f,0x9ff337a4,0x9ff3363c
+Offset is too large.,LIBHFS.a,0x9ff43998,0x9ff33d30,0x9ff33c0c
+Permission Denied,debug.o,0x9ff3a721,0x9ff0131c,0x9ff01280
+Permission Denied,debug.o,0x9ff3a721,0x9ff33450,0x9ff333c8
+System Config,nand_part_core.o,0x9ff3ced9,0x9ff101b8,0x9ff100e0
+Unallocated,nand_part_core.o,0x9ff3cf1c,0x9ff101c4,0x9ff100e0
+Unformatted,nand_part_core.o,0x9ff3ceb2,0x9ff101a4,0x9ff100e0
+UnitSize,effaceable_storage_core.o,0x9ff40720,0x9ff22008,0x9ff21ce4
+UnitsPerGroup,effaceable_storage_core.o,0x9ff40712,0x9ff22004,0x9ff21ce4
+Unrecognized,nand_part_core.o,0x9ff3cf28,0x9ff101c8,0x9ff100e0
+UpdateDeviceTree: failed to find the /chosen node,dt.o,0x9ff3f4be,0x9ff18ee4,0x9ff186dc
+VersionMajor,effaceable_storage_core.o,0x9ff3e61a,0x9ff0fe20,0x9ff0f65c
+VersionMajor,effaceable_storage_core.o,0x9ff3e61a,0x9ff22014,0x9ff21ce4
+VersionMinor,effaceable_storage_core.o,0x9ff3e627,0x9ff0fe24,0x9ff0f65c
+VersionMinor,effaceable_storage_core.o,0x9ff3e627,0x9ff22018,0x9ff21ce4
+WMR_BEEP,WMROAM.o,0x9ff3ffb7,0x9ff1da90,0x9ff1da84
+WMR_FILL_STRUCT,H2fmi.o,0x9ff3ffa7,0x9ff1da48,0x9ff1da0c
+WMR_Start,ppn_syscfg.o,0x9ff421c8,0x9ff2a384,0x9ff2a1c4
+[%s:%s@%4d]     ,nand_part_core.o,0x9ff3ef90,0x9ff0e320,0x9ff0df20
+"[%s:%s@%4d]                         0x%02x, 0x%02x, 0x%02x, 0x%02x",nand_part_core.o,0x9ff3dbde,0x9ff116b8,0x9ff11504
+"[%s:%s@%4d]                         0x%02x, 0x%02x, 0x%02x, 0x%02x,",nand_part_core.o,0x9ff3db99,0x9ff116b4,0x9ff11504
+"[%s:%s@%4d]                0x%02X, 0x%02X, 0x%02X, 0x%02X",nand_part_core.o,0x9ff3dcfe,0x9ff1191c,0x9ff116c4
+"[%s:%s@%4d]                0x%02X, 0x%02X, 0x%02X, 0x%02X,",nand_part_core.o,0x9ff3dcc2,0x9ff11918,0x9ff116c4
+[%s:%s@%4d]            [%3u]:      %u,nand_part_core.o,0x9ff3f057,0x9ff0e2f4,0x9ff0df20
+[%s:%s@%4d]         [%2d]:          %u,nand_part_core.o,0x9ff3e5f2,0x9ff122b0,0x9ff12140
+"[%s:%s@%4d]         [%2d]:          { block: 0x%06x, ce: %u }",nand_part_core.o,0x9ff3e538,0x9ff12130,0x9ff11fbc
+[%s:%s@%4d]         content:      '%c%c%c%c',nand_part_core.o,0x9ff3dda2,0x9ff11b34,0x9ff1192c
+[%s:%s@%4d]         flags:        0x%08x,nand_part_core.o,0x9ff3df04,0x9ff11b54,0x9ff1192c
+[%s:%s@%4d]         flags:        0x%08x (usingFullPages:%c usingSLCBlocks:%c),nand_part_core.o,0x9ff3deb4,0x9ff11b50,0x9ff1192c
+[%s:%s@%4d]         pool.depth:   %u,nand_part_core.o,0x9ff3de42,0x9ff11b44,0x9ff1192c
+[%s:%s@%4d]         pool.width:   %u,nand_part_core.o,0x9ff3de1c,0x9ff11b40,0x9ff1192c
+[%s:%s@%4d]         reserved_0:   %u,nand_part_core.o,0x9ff3de68,0x9ff11b48,0x9ff1192c
+[%s:%s@%4d]         reserved_1:   %u,nand_part_core.o,0x9ff3de8e,0x9ff11b4c,0x9ff1192c
+[%s:%s@%4d]         slice.depth:  %u,nand_part_core.o,0x9ff3ddf6,0x9ff11b3c,0x9ff1192c
+[%s:%s@%4d]         slice.offset: %u,nand_part_core.o,0x9ff3ddd0,0x9ff11b38,0x9ff1192c
+[%s:%s@%4d]     [%3u]: { isValid: %c; isReplaced: %c; spareIndex: %2u },nand_part_core.o,0x9ff3f0f5,0x9ff0e310,0x9ff0df20
+[%s:%s@%4d]     [%u]: {,nand_part_core.o,0x9ff3dd89,0x9ff11b30,0x9ff1192c
+[%s:%s@%4d]     bitsPerBlockAddr:     %u,nand_part_core.o,0x9ff3ef00,0x9ff0defc,0x9ff0dd3c
+[%s:%s@%4d]     bitsPerCauAddr:       %u,nand_part_core.o,0x9ff3eeac,0x9ff0def4,0x9ff0dd3c
+[%s:%s@%4d]     bitsPerPageAddr:      %u,nand_part_core.o,0x9ff3eed6,0x9ff0def8,0x9ff0dd3c
+[%s:%s@%4d]     blockStride:          %u,nand_part_core.o,0x9ff3edb0,0x9ff0dedc,0x9ff0dd3c
+[%s:%s@%4d]     blocksPerCE:          %u,nand_part_core.o,0x9ff3ed86,0x9ff0ded8,0x9ff0dd3c
+[%s:%s@%4d]     bytesPerBootPage:     %u,nand_part_core.o,0x9ff3ee2e,0x9ff0dee8,0x9ff0dd3c
+[%s:%s@%4d]     bytesPerFullPage:     %u,nand_part_core.o,0x9ff3ee58,0x9ff0deec,0x9ff0dd3c
+[%s:%s@%4d]     bytesPerFullPageMeta: %u,nand_part_core.o,0x9ff3ee82,0x9ff0def0,0x9ff0dd3c
+[%s:%s@%4d]     ceCount:              %u,nand_part_core.o,0x9ff3ed5c,0x9ff0ded4,0x9ff0dd3c
+"[%s:%s@%4d]     checks:        { 0x%02x, 0x%02x }",nand_part_core.o,0x9ff3e577,0x9ff12138,0x9ff11fbc
+"[%s:%s@%4d]     checks:        { 0x%02x, 0x%02x }",nand_part_core.o,0x9ff3e577,0x9ff122b8,0x9ff12140
+[%s:%s@%4d]     count:         %u,nand_part_core.o,0x9ff3e491,0x9ff12120,0x9ff11fbc
+[%s:%s@%4d]     count:         %u,nand_part_core.o,0x9ff3e491,0x9ff122a0,0x9ff12140
+[%s:%s@%4d]     counts[]:     {,nand_part_core.o,0x9ff3f036,0x9ff0e2f0,0x9ff0df20
+[%s:%s@%4d]     flags:         0x%02x,nand_part_core.o,0x9ff3e4b4,0x9ff12124,0x9ff11fbc
+[%s:%s@%4d]     flags:         0x%02x,nand_part_core.o,0x9ff3e4b4,0x9ff122a4,0x9ff12140
+[%s:%s@%4d]     flags: 0x%02X,nand_part_core.o,0x9ff3dc89,0x9ff11910,0x9ff116c4
+[%s:%s@%4d]     gate:  0x%08X,nand_part_core.o,0x9ff3dc6a,0x9ff1190c,0x9ff116c4
+[%s:%s@%4d]     generation:     0x%08x,nand_part_core.o,0x9ff3db4e,0x9ff116ac,0x9ff11504
+[%s:%s@%4d]     isPpn:                %c,nand_part_core.o,0x9ff3ed32,0x9ff0ded0,0x9ff0dd3c
+[%s:%s@%4d]     locations[]:   {,nand_part_core.o,0x9ff3e516,0x9ff1212c,0x9ff11fbc
+"[%s:%s@%4d]     locks: { 0x%02X, 0x%02X }",nand_part_core.o,0x9ff3dd39,0x9ff11924,0x9ff116c4
+[%s:%s@%4d]     magic:          '%c%c%c%c',nand_part_core.o,0x9ff3daaa,0x9ff1169c,0x9ff11504
+[%s:%s@%4d]     magic:         '%c%c%c%c',nand_part_core.o,0x9ff3e466,0x9ff1211c,0x9ff11fbc
+[%s:%s@%4d]     magic:         '%c%c%c%c',nand_part_core.o,0x9ff3e466,0x9ff1229c,0x9ff12140
+[%s:%s@%4d]     maps[]:        {,nand_part_core.o,0x9ff3e5d0,0x9ff122ac,0x9ff12140
+[%s:%s@%4d]     offsets[]:    {,nand_part_core.o,0x9ff3f07e,0x9ff0e2fc,0x9ff0df20
+[%s:%s@%4d]     pagesPerMLCBlock:     %u,nand_part_core.o,0x9ff3edda,0x9ff0dee0,0x9ff0dd3c
+[%s:%s@%4d]     pagesPerSLCBlock:     %u,nand_part_core.o,0x9ff3ee04,0x9ff0dee4,0x9ff0dd3c
+[%s:%s@%4d]     partBlock: %2d,nand_part_core.o,0x9ff3efa4,0x9ff0e32c,0x9ff0df20
+[%s:%s@%4d]     partIndex: %2d,nand_part_core.o,0x9ff3ef5e,0x9ff0e318,0x9ff0df20
+[%s:%s@%4d]     plots: {,nand_part_core.o,0x9ff3dca8,0x9ff11914,0x9ff116c4
+"[%s:%s@%4d]     reserved:      { 0x%02x, 0x%02x, 0x%02x }",nand_part_core.o,0x9ff3e4db,0x9ff12128,0x9ff11fbc
+"[%s:%s@%4d]     reserved:      { 0x%02x, 0x%02x, 0x%02x }",nand_part_core.o,0x9ff3e4db,0x9ff122a8,0x9ff12140
+[%s:%s@%4d]     reserved[]:     {,nand_part_core.o,0x9ff3db76,0x9ff116b0,0x9ff11504
+[%s:%s@%4d]     should_be_zero: 0x%08x,nand_part_core.o,0x9ff3dad6,0x9ff116a0,0x9ff11504
+[%s:%s@%4d]     total:        %u,nand_part_core.o,0x9ff3f014,0x9ff0e2ec,0x9ff0df20
+[%s:%s@%4d]     versionMajor:   0x%08x,nand_part_core.o,0x9ff3dafe,0x9ff116a4,0x9ff11504
+[%s:%s@%4d]     versionMinor:   0x%08x,nand_part_core.o,0x9ff3db26,0x9ff116a8,0x9ff11504
+[%s:%s@%4d]     },nand_part_core.o,0x9ff3dc22,0x9ff0e2f8,0x9ff0df20
+[%s:%s@%4d]     },nand_part_core.o,0x9ff3dc22,0x9ff116bc,0x9ff11504
+[%s:%s@%4d]     },nand_part_core.o,0x9ff3dc22,0x9ff11920,0x9ff116c4
+[%s:%s@%4d] LLB is too large; can't write boot partition,nand_part_core.o,0x9ff3e721,0x9ff0ed60,0x9ff0e9c0
+[%s:%s@%4d] NandPartCemetery @ %p: {,nand_part_core.o,0x9ff3dc44,0x9ff11904,0x9ff116c4
+[%s:%s@%4d] NandPartEntry[] @ %p: {,nand_part_core.o,0x9ff3dd64,0x9ff11b28,0x9ff1192c
+[%s:%s@%4d] NandPartGeometry @        %p: {,nand_part_core.o,0x9ff3ed05,0x9ff0dec8,0x9ff0dd3c
+[%s:%s@%4d] NandPartHeader @    %p: {,nand_part_core.o,0x9ff3da83,0x9ff11694,0x9ff11504
+[%s:%s@%4d] NandPartMapping @ %p: {,nand_part_core.o,0x9ff3efef,0x9ff0e2e4,0x9ff0df20
+[%s:%s@%4d] NandPartReplacement[] @ %p: {,nand_part_core.o,0x9ff3f09f,0x9ff0e304,0x9ff0df20
+[%s:%s@%4d] NandPartSpare @    %p: {,nand_part_core.o,0x9ff3e440,0x9ff12114,0x9ff11fbc
+[%s:%s@%4d] NandPartSubst @    %p: {,nand_part_core.o,0x9ff3e5aa,0x9ff12294,0x9ff12140
+[%s:%s@%4d] adding kNandPartEntryFlagsIgnoreFBBT to partition %u,nand_part_core.o,0x9ff3d6b2,0x9ff0e720,0x9ff0e348
+[%s:%s@%4d] alloc failed,nand_part_core.o,0x9ff3ca77,0x9ff0dd00,0x9ff0db20
+[%s:%s@%4d] alloc failed,nand_part_core.o,0x9ff3ca77,0x9ff0ed68,0x9ff0e9c0
+[%s:%s@%4d] alloc failed,nand_part_core.o,0x9ff3ca77,0x9ff0fe4c,0x9ff0f65c
+[%s:%s@%4d] applied ptab diff provided by part:%u,nand_part_core.o,0x9ff3e9b3,0x9ff0f2e0,0x9ff0ef88
+[%s:%s@%4d] attempted to scrub without format enabled,nand_part_core.o,0x9ff3d185,0x9ff105e0,0x9ff101d0
+[%s:%s@%4d] bad diff magic,nand_part_core.o,0x9ff3ea06,0x9ff0f2a0,0x9ff0ef88
+[%s:%s@%4d] bad diff size,nand_part_core.o,0x9ff3ea22,0x9ff0f2a4,0x9ff0ef88
+[%s:%s@%4d] bad magic - %c%c%c%c,nand_part_core.o,0x9ff3cd5d,0x9ff0ffe4,0x9ff0ff34
+[%s:%s@%4d] bad magic - expected:0x%08x found:0x%08x,nand_part_core.o,0x9ff3dff3,0x9ff1243c,0x9ff1237c
+[%s:%s@%4d] bad magic - expected:0x%08x found:0x%08x,nand_part_core.o,0x9ff3dff3,0x9ff12510,0x9ff12450
+[%s:%s@%4d] bad page index %u,nand_part_core.o,0x9ff3e787,0x9ff0ed6c,0x9ff0e9c0
+[%s:%s@%4d] block %u:%u:%u %s scrub,nand_part_core.o,0x9ff3d1bc,0x9ff105f0,0x9ff101d0
+[%s:%s@%4d] block %u:%u:%u is dead,nand_part_core.o,0x9ff3d456,0x9ff1074c,0x9ff106e0
+[%s:%s@%4d] block %u:%u:%u is dead,nand_part_core.o,0x9ff3d456,0x9ff111e8,0x9ff11068
+[%s:%s@%4d] block %u:%u:%u is stillborn,nand_part_core.o,0x9ff3d0fe,0x9ff105f4,0x9ff101d0
+[%s:%s@%4d] boot partition erase not allowed in this context,nand_part_core.o,0x9ff3e679,0x9ff128e0,0x9ff1287c
+[%s:%s@%4d] boot partition write not allowed in this context,nand_part_core.o,0x9ff3e6e3,0x9ff0ed58,0x9ff0e9c0
+"[%s:%s@%4d] broken locks - expected:{0x%02X, 0x%02X}; found:{0x%02X, 0x%02X}",nand_part_core.o,0x9ff3da35,0x9ff12378,0x9ff122c0
+[%s:%s@%4d] bulk spec'ed more than once,nand_part_core.o,0x9ff3cfda,0x9ff0e96c,0x9ff0e348
+[%s:%s@%4d] cemetery is haunted,nand_part_core.o,0x9ff3d9da,0x9ff0fe40,0x9ff0f65c
+[%s:%s@%4d] copied new partition table and created specified partitions,nand_part_core.o,0x9ff3ecbc,0x9ff0f3b4,0x9ff0f2e8
+[%s:%s@%4d] couldn't prepare %s state,nand_part_core.o,0x9ff3d88b,0x9ff0fe08,0x9ff0f65c
+[%s:%s@%4d] couldn't prepare newborn state,nand_part_core.o,0x9ff3d8c0,0x9ff0fe0c,0x9ff0f65c
+"[%s:%s@%4d] counting spares - extra:%u = {newExtra:%u,oldExtra:%u}",nand_part_core.o,0x9ff3d66e,0x9ff10660,0x9ff10604
+[%s:%s@%4d] counting spares - need:%u = scrub:%u + pool:%u,nand_part_core.o,0x9ff3d0c2,0x9ff10600,0x9ff101d0
+[%s:%s@%4d] created %u partitions,nand_part_core.o,0x9ff3d7a1,0x9ff0f970,0x9ff0f65c
+[%s:%s@%4d] created devices for partition entries,nand_part_core.o,0x9ff3cc15,0x9ff0e994,0x9ff0e348
+[%s:%s@%4d] created partition %u as '%s',nand_part_core.o,0x9ff3ce40,0x9ff10074,0x9ff0fffc
+[%s:%s@%4d] created unformatted device,nand_part_core.o,0x9ff3cba7,0x9ff0e734,0x9ff0e348
+[%s:%s@%4d] created_count:%u != publish_count:%u; created_mask:0x%08x; publish_m,nand_part_core.o,0x9ff3d955,0x9ff0fe1c,0x9ff0f65c
+"[%s:%s@%4d] dead have risen - oldPlots[%u]:0x%08x, newPlots[%u]:0x%08x",nand_part_core.o,0x9ff3ebb7,0x9ff0f2d4,0x9ff0ef88
+[%s:%s@%4d] diff checksum fail,nand_part_core.o,0x9ff3eb05,0x9ff0f2bc,0x9ff0ef88
+"[%s:%s@%4d] diff generation earlier than ptab - diff: %u, ptab: %u",nand_part_core.o,0x9ff3ea9d,0x9ff0f2b0,0x9ff0ef88
+[%s:%s@%4d] diff has sequence of 0,nand_part_core.o,0x9ff3eae1,0x9ff0f2b4,0x9ff0ef88
+"[%s:%s@%4d] diff major version mismatch - diff: %u, ptab: %u",nand_part_core.o,0x9ff3ea5f,0x9ff0f2ac,0x9ff0ef88
+[%s:%s@%4d] diff still too small,nand_part_core.o,0x9ff3ea3d,0x9ff0f2a8,0x9ff0ef88
+[%s:%s@%4d] diff way too small,nand_part_core.o,0x9ff3e9e6,0x9ff0f298,0x9ff0ef88
+"[%s:%s@%4d] during initial partitioning, %u out of %u blocks found dead in mappe",nand_part_core.o,0x9ff3d127,0x9ff105f8,0x9ff101d0
+[%s:%s@%4d] empty boot pages should only be written for PPN devices,nand_part_core.o,0x9ff3e7c6,0x9ff0ed70,0x9ff0e9c0
+[%s:%s@%4d] eraseBlock => %c,nand_part_core.o,0x9ff3d352,0x9ff109d4,0x9ff1086c
+"[%s:%s@%4d] eraseBlock(%u, %u, %u, %c)",nand_part_core.o,0x9ff3d32a,0x9ff109d0,0x9ff1086c
+[%s:%s@%4d] erasing %u:%u:%u,nand_part_core.o,0x9ff3d8ec,0x9ff0fe10,0x9ff0f65c
+[%s:%s@%4d] failed boot page write at %u:%u,nand_part_core.o,0x9ff3e83e,0x9ff0ed7c,0x9ff0e9c0
+[%s:%s@%4d] failed compare for boot page %u:%u,nand_part_core.o,0x9ff3e3be,0x9ff12870,0x9ff12608
+[%s:%s@%4d] failed empty boot page write at %u:%u,nand_part_core.o,0x9ff3e80b,0x9ff0ed78,0x9ff0e9c0
+[%s:%s@%4d] failed entire page stripe during LLB write,nand_part_core.o,0x9ff3e86b,0x9ff0ed80,0x9ff0e9c0
+[%s:%s@%4d] failed erase of %u:%u:%u,nand_part_core.o,0x9ff3d90a,0x9ff0fe14,0x9ff0f65c
+[%s:%s@%4d] failed erase of boot block %u:%u,nand_part_core.o,0x9ff3e330,0x9ff12864,0x9ff12608
+[%s:%s@%4d] failed erase of boot partition,nand_part_core.o,0x9ff3e75b,0x9ff0ed64,0x9ff0e9c0
+[%s:%s@%4d] failed host spare validation,nand_part_core.o,0x9ff3dfc9,0x9ff0fddc,0x9ff0f65c
+[%s:%s@%4d] failed merge - part:%u,nand_part_core.o,0x9ff3e98f,0x9ff0f2dc,0x9ff0ef88
+[%s:%s@%4d] failed read from boot page %u:%u (%c),nand_part_core.o,0x9ff3e38b,0x9ff1286c,0x9ff12608
+[%s:%s@%4d] failed to create device for partition %u with '%s' content,nand_part_core.o,0x9ff3ce6a,0x9ff10080,0x9ff0fffc
+[%s:%s@%4d] failed to create partition devices,nand_part_core.o,0x9ff3cbe5,0x9ff0e990,0x9ff0e348
+[%s:%s@%4d] failed to init replacements,nand_part_core.o,0x9ff3d862,0x9ff0f988,0x9ff0f65c
+[%s:%s@%4d] failed to publish partition %u,nand_part_core.o,0x9ff3cf59,0x9ff100dc,0x9ff10084
+[%s:%s@%4d] failed write to boot page %u:%u,nand_part_core.o,0x9ff3e35e,0x9ff12868,0x9ff12608
+[%s:%s@%4d] fbbt service now available,nand_part_core.o,0x9ff3d83a,0x9ff0f978,0x9ff0f65c
+[%s:%s@%4d] final %u pages of boot blocks %s,nand_part_core.o,0x9ff3e8f5,0x9ff0ed94,0x9ff0e9c0
+[%s:%s@%4d] first %u pages of boot blocks written with copies of partition table,nand_part_core.o,0x9ff3e3ee,0x9ff12878,0x9ff12608
+[%s:%s@%4d] hostEraseBlock => %c,nand_part_core.o,0x9ff3d4a2,0x9ff11270,0x9ff111f0
+"[%s:%s@%4d] hostEraseBlock(%u, 0x%08x)",nand_part_core.o,0x9ff3d47a,0x9ff11268,0x9ff111f0
+[%s:%s@%4d] hostReadBootPage => %c (%c),nand_part_core.o,0x9ff3cd34,0x9ff0ff30,0x9ff0fe88
+"[%s:%s@%4d] hostReadBootPage(%u, 0x%08x, %p, %p)",nand_part_core.o,0x9ff3cd02,0x9ff0ff28,0x9ff0fe88
+[%s:%s@%4d] hostReadFullPage => %c (%c),nand_part_core.o,0x9ff3d645,0x9ff10dc0,0x9ff10b90
+"[%s:%s@%4d] hostReadFullPage(%u, 0x%08x, %p, %p, %p)",nand_part_core.o,0x9ff3d60f,0x9ff10dbc,0x9ff10b90
+[%s:%s@%4d] hostWriteBootPage => %c,nand_part_core.o,0x9ff3d597,0x9ff11470,0x9ff113ec
+"[%s:%s@%4d] hostWriteBootPage(%u, 0x%08x, %p)",nand_part_core.o,0x9ff3d568,0x9ff11468,0x9ff113ec
+[%s:%s@%4d] hostWriteFullPage => %c,nand_part_core.o,0x9ff3d543,0x9ff113d4,0x9ff11344
+"[%s:%s@%4d] hostWriteFullPage(%u, 0x%08x, %p, %p)",nand_part_core.o,0x9ff3d510,0x9ff113cc,0x9ff11344
+[%s:%s@%4d] ignoring invalid diff - part:%u,nand_part_core.o,0x9ff3e962,0x9ff0f2c0,0x9ff0ef88
+[%s:%s@%4d] incompatible major version - 0x%08X,nand_part_core.o,0x9ff3cd7f,0x9ff0ffec,0x9ff0ff34
+[%s:%s@%4d] incorrect checksum,nand_part_core.o,0x9ff3e05b,0x9ff1244c,0x9ff1237c
+[%s:%s@%4d] incorrect checksum,nand_part_core.o,0x9ff3e05b,0x9ff12520,0x9ff12450
+[%s:%s@%4d] initializing cemetery state,nand_part_core.o,0x9ff3d9b1,0x9ff0f950,0x9ff0f65c
+[%s:%s@%4d] insufficient spares - needed:%u received:%u,nand_part_core.o,0x9ff3e1ff,0x9ff11fa0,0x9ff11b60
+[%s:%s@%4d] invalid needed spares count,nand_part_core.o,0x9ff3e0d5,0x9ff11f78,0x9ff11b60
+[%s:%s@%4d] invalid replacement - map:%u,nand_part_core.o,0x9ff3d29d,0x9ff0f984,0x9ff0f65c
+[%s:%s@%4d] invalid replacement - map:%u,nand_part_core.o,0x9ff3d29d,0x9ff10e20,0x9ff10dc8
+[%s:%s@%4d] invalid replacement - map:%u,nand_part_core.o,0x9ff3d29d,0x9ff125f8,0x9ff12524
+[%s:%s@%4d] invalid replacement - spare:%u map:%u,nand_part_core.o,0x9ff3e07b,0x9ff12600,0x9ff12524
+[%s:%s@%4d] invalid request for bank width of partition 0x%08x,nand_part_core.o,0x9ff3caf5,0x9ff0f500,0x9ff0f480
+[%s:%s@%4d] invalid request for block depth of partition 0x%08x,nand_part_core.o,0x9ff3cb35,0x9ff0f5a0,0x9ff0f520
+[%s:%s@%4d] invalid request for block offset of partition 0x%08x,nand_part_core.o,0x9ff3d414,0x9ff11064,0x9ff10f38
+[%s:%s@%4d] invalid scrub count,nand_part_core.o,0x9ff3d0a1,0x9ff105fc,0x9ff101d0
+[%s:%s@%4d] limiting spares from %u to %u,nand_part_core.o,0x9ff3e12a,0x9ff11f60,0x9ff11b60
+[%s:%s@%4d] logical to physical translation tables,nand_part_core.o,0x9ff3ef2a,0x9ff0e314,0x9ff0df20
+[%s:%s@%4d] main cemetery unsafe,nand_part_core.o,0x9ff3eb70,0x9ff0f2d0,0x9ff0ef88
+[%s:%s@%4d] main cemetery unsafe after merge,nand_part_core.o,0x9ff3ebff,0x9ff0f2d8,0x9ff0ef88
+[%s:%s@%4d] marked part %u with content '%c%c%c%c' as type 0x%08x,nand_part_core.o,0x9ff3d739,0x9ff0e98c,0x9ff0e348
+[%s:%s@%4d] merging cemetery from part:%u,nand_part_core.o,0x9ff3eb45,0x9ff0f2cc,0x9ff0ef88
+"[%s:%s@%4d] minor version on device, 0x%08X, newer than driver, 0x%08X",nand_part_core.o,0x9ff3cdf8,0x9ff0fff8,0x9ff0ff34
+"[%s:%s@%4d] minor version on device, 0x%08X, older than driver, 0x%08X",nand_part_core.o,0x9ff3cdb0,0x9ff0fff4,0x9ff0ff34
+[%s:%s@%4d] missing boot partition,nand_part_core.o,0x9ff3e30c,0x9ff0ed50,0x9ff0e9c0
+[%s:%s@%4d] missing boot partition,nand_part_core.o,0x9ff3e30c,0x9ff12854,0x9ff12608
+[%s:%s@%4d] missing gate - expected:0x%08X; found:0x%08X,nand_part_core.o,0x9ff3d9fb,0x9ff12370,0x9ff122c0
+[%s:%s@%4d] missing location,nand_part_core.o,0x9ff3d39d,0x9ff10f34,0x9ff10e68
+[%s:%s@%4d] missing location,nand_part_core.o,0x9ff3d39d,0x9ff11058,0x9ff10f38
+[%s:%s@%4d] nand has not yet been formatted,nand_boot.o,0x9ff3f19d,0x9ff12ccc,0x9ff12c24
+[%s:%s@%4d] nand_boot_init() %s,nand_boot.o,0x9ff3f168,0x9ff12acc,0x9ff1291c
+[%s:%s@%4d] nand_boot_init() starting,nand_boot.o,0x9ff3f141,0x9ff12a7c,0x9ff1291c
+[%s:%s@%4d] nand_part_init(),nand_part_core.o,0x9ff3ca59,0x9ff0dcf4,0x9ff0db20
+[%s:%s@%4d] next %u pages of boot blocks written with LLB image of size %u bytes,nand_part_core.o,0x9ff3e8a3,0x9ff0ed88,0x9ff0e9c0
+[%s:%s@%4d] no bulk partition defined,nand_part_core.o,0x9ff3cfb3,0x9ff0e988,0x9ff0e348
+[%s:%s@%4d] no fbbt service available,nand_part_core.o,0x9ff3d813,0x9ff0fdec,0x9ff0f65c
+[%s:%s@%4d] no partition devices created,nand_part_core.o,0x9ff3ec92,0x9ff0f3ac,0x9ff0f2e8
+[%s:%s@%4d] no partition table found,nand_part_core.o,0x9ff3ccdc,0x9ff0e730,0x9ff0e348
+[%s:%s@%4d] no spare info available,nand_part_core.o,0x9ff3dfa4,0x9ff0fdfc,0x9ff0f65c
+[%s:%s@%4d] no subst info available,nand_part_core.o,0x9ff3df7f,0x9ff0fdf8,0x9ff0f65c
+[%s:%s@%4d] no valid partitions created,nand_part_core.o,0x9ff3d7c4,0x9ff0fde8,0x9ff0f65c
+[%s:%s@%4d] not enough spares,nand_part_core.o,0x9ff3e238,0x9ff11fa8,0x9ff11b60
+[%s:%s@%4d] not mapped - partIndex:%u,nand_part_core.o,0x9ff3d219,0x9ff10860,0x9ff10754
+[%s:%s@%4d] offset exceeds bank length,nand_part_core.o,0x9ff3d079,0x9ff0e980,0x9ff0e348
+[%s:%s@%4d] out of bounds - depth:%u block:%u,nand_part_core.o,0x9ff3d26e,0x9ff10868,0x9ff10754
+[%s:%s@%4d] out of bounds - limit:%u >= count:%u,nand_part_core.o,0x9ff3e029,0x9ff12448,0x9ff1237c
+[%s:%s@%4d] out of bounds - limit:%u >= count:%u,nand_part_core.o,0x9ff3e029,0x9ff1251c,0x9ff12450
+[%s:%s@%4d] out of bounds - map:%u,nand_part_core.o,0x9ff3d2c7,0x9ff10e60,0x9ff10e28
+[%s:%s@%4d] out of bounds - part:%u,nand_part_core.o,0x9ff3caa0,0x9ff0ef80,0x9ff0eeb8
+[%s:%s@%4d] out of bounds - part:%u,nand_part_core.o,0x9ff3caa0,0x9ff0f290,0x9ff0ef88
+[%s:%s@%4d] out of bounds - part:%u,nand_part_core.o,0x9ff3caa0,0x9ff0f470,0x9ff0f410
+[%s:%s@%4d] out of bounds - part:%u bank:%u,nand_part_core.o,0x9ff3d370,0x9ff10f28,0x9ff10e68
+[%s:%s@%4d] out of bounds - part:%u block:%u,nand_part_core.o,0x9ff3d3e6,0x9ff1104c,0x9ff10f38
+[%s:%s@%4d] out of bounds - partIndex:%u,nand_part_core.o,0x9ff3d1ef,0x9ff10858,0x9ff10754
+[%s:%s@%4d] out of bounds - spareIndex:%u,nand_part_core.o,0x9ff3d3bb,0x9ff112ac,0x9ff11274
+[%s:%s@%4d] out of bounds - width:%u bank:%u,nand_part_core.o,0x9ff3d240,0x9ff10864,0x9ff10754
+[%s:%s@%4d] out of spares - idx:%u,nand_part_core.o,0x9ff3e2b3,0x9ff11fb4,0x9ff11b60
+[%s:%s@%4d] pageBuf unassigned,nand_part_core.o,0x9ff3e7a6,0x9ff0ed98,0x9ff0e9c0
+[%s:%s@%4d] part %u with content '%c%c%c%c' already has type 0x%08x,nand_part_core.o,0x9ff3d6f4,0x9ff0e958,0x9ff0e348
+[%s:%s@%4d] part:%u cemetery unsafe,nand_part_core.o,0x9ff3eb92,0x9ff0f2e4,0x9ff0ef88
+[%s:%s@%4d] part:%u indicates unformatted nand,nand_part_core.o,0x9ff3cac5,0x9ff0f47c,0x9ff0f410
+[%s:%s@%4d] partition table format not allowed in this context,nand_part_core.o,0x9ff3ec2d,0x9ff0f39c,0x9ff0f2e8
+[%s:%s@%4d] partition table invalid,nand_part_core.o,0x9ff3ec6d,0x9ff0f3a8,0x9ff0f2e8
+[%s:%s@%4d] ptab diff is valid,nand_part_core.o,0x9ff3eb25,0x9ff0f2c8,0x9ff0ef88
+[%s:%s@%4d] ptab is NULL,nand_part_core.o,0x9ff3e0bb,0x9ff11f70,0x9ff11b60
+[%s:%s@%4d] published %u partitions,nand_part_core.o,0x9ff3d930,0x9ff0fe18,0x9ff0f65c
+[%s:%s@%4d] published partition %u,nand_part_core.o,0x9ff3cf35,0x9ff100d0,0x9ff10084
+[%s:%s@%4d] read valid partition table,nand_part_core.o,0x9ff3ccb4,0x9ff0e714,0x9ff0e348
+[%s:%s@%4d] readPage => %c (%c),nand_part_core.o,0x9ff3d5ee,0x9ff10dc4,0x9ff10b90
+"[%s:%s@%4d] readPage(%u, %u, %u, %u, %p, %p, %c)",nand_part_core.o,0x9ff3d5bc,0x9ff10db8,0x9ff10b90
+[%s:%s@%4d] reading partition tables from boot blocks,nand_part_core.o,0x9ff3cc48,0x9ff0e708,0x9ff0e348
+[%s:%s@%4d] requesting %d spare blocks,nand_part_core.o,0x9ff3e176,0x9ff11f8c,0x9ff11b60
+[%s:%s@%4d] slice spec'ed after bulk,nand_part_core.o,0x9ff3d003,0x9ff0e970,0x9ff0e348
+[%s:%s@%4d] spare request failed,nand_part_core.o,0x9ff3e19e,0x9ff11f94,0x9ff11b60
+[%s:%s@%4d] spare substitution failed,nand_part_core.o,0x9ff3e257,0x9ff11fb8,0x9ff11b60
+[%s:%s@%4d] spares - desired:%u,nand_part_core.o,0x9ff3e155,0x9ff11f84,0x9ff11b60
+[%s:%s@%4d] spares - received:%u,nand_part_core.o,0x9ff3e1c0,0x9ff11f98,0x9ff11b60
+[%s:%s@%4d] substituting %u:%u:%u with spare idx:%u,nand_part_core.o,0x9ff3e2d7,0x9ff11fac,0x9ff11b60
+[%s:%s@%4d] too many blocks allocated,nand_part_core.o,0x9ff3d052,0x9ff0e97c,0x9ff0e348
+[%s:%s@%4d] too many spares,nand_part_core.o,0x9ff3e1e2,0x9ff11f9c,0x9ff11b60
+[%s:%s@%4d] too many spares requested - %u,nand_part_core.o,0x9ff3e0fe,0x9ff11f7c,0x9ff11b60
+"[%s:%s@%4d] total map count, %u, greater than max replacement count, %u",nand_part_core.o,0x9ff3df2e,0x9ff0fe48,0x9ff0f65c
+[%s:%s@%4d] unable to add partition %d of %d,nand_part_core.o,0x9ff3cf85,0x9ff0e984,0x9ff0e348
+[%s:%s@%4d] unable to create unformatted device,nand_part_core.o,0x9ff3cb76,0x9ff0e960,0x9ff0e348
+[%s:%s@%4d] unable to erase boot partition,nand_part_core.o,0x9ff3e6b7,0x9ff128ec,0x9ff1287c
+[%s:%s@%4d] unable to init cemetery,nand_part_core.o,0x9ff3d77c,0x9ff0fe44,0x9ff0f65c
+[%s:%s@%4d] unable to map - part:%u bank:%u block:%u spare:%c,nand_part_core.o,0x9ff3d2eb,0x9ff109c8,0x9ff1086c
+[%s:%s@%4d] unable to map - part:%u bank:%u block:%u spare:%c,nand_part_core.o,0x9ff3d2eb,0x9ff10b80,0x9ff109d8
+[%s:%s@%4d] unable to map - part:%u bank:%u block:%u spare:%c,nand_part_core.o,0x9ff3d2eb,0x9ff10db0,0x9ff10b90
+[%s:%s@%4d] unable to read boot block at %u:%u (%c),nand_part_core.o,0x9ff3cc7f,0x9ff0e718,0x9ff0e348
+[%s:%s@%4d] unable to store newborn partition table,nand_part_core.o,0x9ff3e27e,0x9ff11fb0,0x9ff11b60
+[%s:%s@%4d] unmapped replacement - idx:%u,nand_part_core.o,0x9ff3f0ca,0x9ff0e30c,0x9ff0df20
+[%s:%s@%4d] unrecognized partition type,nand_part_core.o,0x9ff3d029,0x9ff0e978,0x9ff0e348
+[%s:%s@%4d] waiting for fbbt service,nand_part_core.o,0x9ff3d7ed,0x9ff0f974,0x9ff0f65c
+[%s:%s@%4d] writePage => %c,nand_part_core.o,0x9ff3d4f3,0x9ff10b8c,0x9ff109d8
+"[%s:%s@%4d] writePage(%u, %u, %u, %u, %p, %c)",nand_part_core.o,0x9ff3d4c4,0x9ff10b88,0x9ff109d8
+[%s:%s@%4d] },nand_part_core.o,0x9ff3dc35,0x9ff0df00,0x9ff0dd3c
+[%s:%s@%4d] },nand_part_core.o,0x9ff3dc35,0x9ff0e300,0x9ff0df20
+[%s:%s@%4d] },nand_part_core.o,0x9ff3dc35,0x9ff116c0,0x9ff11504
+[NAND] %s:%d %d blocks per cau - rdar://8426007,H2fmi_ppn.o,0x9ff3c378,0x9ff08e94,0x9ff089a4
+[NAND] %s:%d %d sized LBAs are not supported,H2fmi.o,0x9ff3b395,0x9ff03a9c,0x9ff03114
+[NAND] %s:%d Aborting read due to general error,fmiss_ppn.o,0x9ff3c93b,0x9ff0b28c,0x9ff0a478
+[NAND] %s:%d Attempting to pull RMA data for CE %d page 0x%08x,fmiss_ppn.o,0x9ff3c8af,0x9ff0b274,0x9ff0a478
+"[NAND] %s:%d Bank %d reports incorrect PPN firmware version: expected ""%16s"", go",H2fmi_ppn_fil.o,0x9ff3c681,0x9ff0a218,0x9ff0a180
+[NAND] %s:%d Bank %d reports incorrect PPN manufacturer id: expected %02X %02X %,H2fmi_ppn_fil.o,0x9ff3c73f,0x9ff0a350,0x9ff0a25c
+[NAND] %s:%d Board support not found!,nandid.o,0x9ff4005a,0x9ff1dec0,0x9ff1dc58
+[NAND] %s:%d Bus %d ceIdx %d setting index %d (page 0x%08x) status to 0x%02x,H2fmi_ppn.o,0x9ff3b947,0x9ff08108,0x9ff08054
+[NAND] %s:%d CE 0x%x Page 0x%08x is not in the command structure!,H2fmi_ppn.o,0x9ff3b9b2,0x9ff08110,0x9ff08054
+[NAND] %s:%d CE Map failed!,H2fmi.o,0x9ff3aed5,0x9ff03c4c,0x9ff03b64
+[NAND] %s:%d Chip ID %02X %02X %02X %02X %02X %02X on FMI%d:CE%d,H2fmi.o,0x9ff3ae13,0x9ff03d18,0x9ff03c54
+[NAND] %s:%d Chip IDs not identical!,nandid.o,0x9ff3ffed,0x9ff1decc,0x9ff1dc58
+[NAND] %s:%d Chip IDs not symmetrical!,nandid.o,0x9ff40013,0x9ff1deac,0x9ff1dc58
+[NAND] %s:%d Command type 0x%08x failed due to PPN Controller General Error on b,H2fmi_ppn_fil.o,0x9ff3c3e7,0x9ff09bc0,0x9ff095a0
+[NAND] %s:%d Command type 0x%08x failed due to PPN controller status timeout on ,H2fmi_ppn_fil.o,0x9ff3c461,0x9ff09bc8,0x9ff095a0
+[NAND] %s:%d ESF ce %d block %d,H2fmi.o,0x9ff3b0fe,0x9ff04f2c,0x9ff04e98
+[NAND] %s:%d Enabling Diff DQS failed on CE %d,H2fmi_ppn.o,0x9ff3bd96,0x9ff09168,0x9ff09058
+[NAND] %s:%d Enabling Diff DQS on CE %d,H2fmi_ppn.o,0x9ff3bd49,0x9ff09160,0x9ff09058
+[NAND] %s:%d Enabling Diff RE failed on CE %d,H2fmi_ppn.o,0x9ff3bdee,0x9ff09170,0x9ff09058
+[NAND] %s:%d Enabling Diff RE on CE %d,H2fmi_ppn.o,0x9ff3bdc6,0x9ff0916c,0x9ff09058
+[NAND] %s:%d Enabling PPN generic debug flags 0x%08x on CE %d,H2fmi_ppn.o,0x9ff3be6e,0x9ff0904c,0x9ff08f8c
+[NAND] %s:%d Enabling PPN vendor-specific debug flags 0x%08x on CE %d,H2fmi_ppn.o,0x9ff3becc,0x9ff09054,0x9ff08f8c
+[NAND] %s:%d Enabling VREF failed on CE %d,H2fmi_ppn.o,0x9ff3be42,0x9ff09178,0x9ff09058
+[NAND] %s:%d Enabling VREF on CE %d,H2fmi_ppn.o,0x9ff3be1d,0x9ff09174,0x9ff09058
+[NAND] %s:%d Error 0x%02x bus: %d ce: %d p:0x%08x,H2fmi_ppn.o,0x9ff3b7ea,0x9ff07ec8,0x9ff07d14
+[NAND] %s:%d Error status: 0x%08x ce: %d p:0x%08x,H2fmi_ppn_fil.o,0x9ff3c5cd,0x9ff09f68,0x9ff09e64
+[NAND] %s:%d FMC_DQS_TIMING_CTRL = 0x%x,H2fmi.o,0x9ff3ad54,0x9ff03aa0,0x9ff03114
+[NAND] %s:%d FMC_IF_CTRL = 0x%x,H2fmi.o,0x9ff3adcb,0x9ff03aac,0x9ff03114
+[NAND] %s:%d FMC_IF_CTRL [DDR] = 0x%x,H2fmi.o,0x9ff3adec,0x9ff03ab0,0x9ff03114
+[NAND] %s:%d FMC_TOGGLE_CTRL_1 = 0x%x,H2fmi.o,0x9ff3ad7d,0x9ff03aa4,0x9ff03114
+[NAND] %s:%d FMC_TOGGLE_CTRL_2 = 0x%x,H2fmi.o,0x9ff3ada4,0x9ff03aa8,0x9ff03114
+[NAND] %s:%d Failed to find NAND property: %s,nandid.o,0x9ff400a6,0x9ff1df98,0x9ff1df48
+[NAND] %s:%d Failed to retrieve PPN firmware version from bank %d,H2fmi_ppn_fil.o,0x9ff3c6fc,0x9ff0a220,0x9ff0a180
+[NAND] %s:%d Failed to retrieve PPN manufacturer id from bank %d,H2fmi_ppn_fil.o,0x9ff3c7e6,0x9ff0a358,0x9ff0a25c
+[NAND] %s:%d GEB ce: %d p:0x%08x,H2fmi_ppn_fil.o,0x9ff3c5ab,0x9ff09f64,0x9ff09e64
+[NAND] %s:%d General Error bit asserted during Read Boot Page,H2fmi_ppn.o,0x9ff3b7ab,0x9ff07ec4,0x9ff07d14
+[NAND] %s:%d IOCtl on buffer of size %d with %d bytes of src data!,WMROAM.o,0x9ff3ff63,0x9ff1da44,0x9ff1da0c
+[NAND] %s:%d IOP returning kIOPFMI_STATUS_PPN_GENERAL_ERROR,fmiss_ppn.o,0x9ff3b716,0x9ff0b280,0x9ff0a478
+[NAND] %s:%d Inconsistent PPN controller firmware versions,H2fmi.o,0x9ff3b21e,0x9ff03878,0x9ff03114
+[NAND] %s:%d Inconsistent PPN controller manufacturer ids,H2fmi.o,0x9ff3b1e3,0x9ff03874,0x9ff03114
+[NAND] %s:%d Invalid fmi count: %d,H2fmi.o,0x9ff3b17a,0x9ff0385c,0x9ff03114
+[NAND] %s:%d Invalid operation status reading PPN device parameters: 0x%02x,H2fmi_ppn.o,0x9ff3bca8,0x9ff08d88,0x9ff089a4
+[NAND] %s:%d Nand timing not found!,nandid.o,0x9ff40081,0x9ff1dec4,0x9ff1dc58
+[NAND] %s:%d No NAND Detected,nandid.o,0x9ff3ffc1,0x9ff1dea4,0x9ff1dc58
+[NAND] %s:%d PPN Controller Version: %16.16s,H2fmi.o,0x9ff3aea7,0x9ff03d24,0x9ff03c54
+[NAND] %s:%d PPN Controller Version: %16.16s,H2fmi.o,0x9ff3aea7,0x9ff0a3e8,0x9ff0a35c
+[NAND] %s:%d PPN Device FW is unsupported.,H2fmi.o,0x9ff3b25a,0x9ff03ab8,0x9ff03114
+[NAND] %s:%d PPN Manufacturer ID: %02X %02X %02X %02X %02X %02X,H2fmi.o,0x9ff3ae66,0x9ff03d20,0x9ff03c54
+[NAND] %s:%d PPN Manufacturer ID: %02X %02X %02X %02X %02X %02X,H2fmi.o,0x9ff3ae66,0x9ff0a3dc,0x9ff0a35c
+[NAND] %s:%d PPN device has missing or corrupted firmware,H2fmi.o,0x9ff3ac50,0x9ff034e4,0x9ff03114
+[NAND] %s:%d PPN device reported an error PPN version 0x%06lx,H2fmi.o,0x9ff3ac8b,0x9ff034d4,0x9ff03114
+[NAND] %s:%d PPN device reported unsupported PPN version 0x%06lx,H2fmi.o,0x9ff3acca,0x9ff034e8,0x9ff03114
+[NAND] %s:%d PPN device reports %d pages failed program,fmiss_ppn.o,0x9ff3b874,0x9ff0c0f4,0x9ff0b2b0
+[NAND] %s:%d PPN device reports %d pages pending after program failure,fmiss_ppn.o,0x9ff3b8ad,0x9ff0c0fc,0x9ff0b2b0
+[NAND] %s:%d PPN device reports %d pages should be retired after program failure,fmiss_ppn.o,0x9ff3b8f5,0x9ff0c100,0x9ff0b2b0
+[NAND] %s:%d PPN device reports program error (0x%02x) on write boot page 0x%08x,H2fmi_ppn.o,0x9ff3ba53,0x9ff082d0,0x9ff08114
+[NAND] %s:%d PPN feature 0x%04x is unsupported on CH %d: status = 0x%02x,H2fmi_ppn.o,0x9ff3baa5,0x9ff07c3c,0x9ff07a98
+"[NAND] %s:%d PPN status check reported success, but ECC status check reported 0x",H2fmi_ppn.o,0x9ff3b81d,0x9ff07ecc,0x9ff07d14
+[NAND] %s:%d Program aborted due to GEB - resetting sequencer,fmiss_ppn.o,0x9ff3c982,0x9ff0c104,0x9ff0b2b0
+[NAND] %s:%d Retrieving PPN Controller Version failed!,H2fmi_ppn_fil.o,0x9ff3c877,0x9ff0a3ec,0x9ff0a35c
+[NAND] %s:%d Retrieving PPN Manufacturer ID failed!,H2fmi_ppn_fil.o,0x9ff3c842,0x9ff0a3e4,0x9ff0a35c
+[NAND] %s:%d Sending SET_DEBUG_DATA to collect page on bus %d ce %d page 0x%08x,H2fmi_ppn.o,0x9ff3bf13,0x9ff09458,0x9ff093e0
+[NAND] %s:%d Sent command to force GEB,H2fmi_ppn.o,0x9ff3bf80,0x9ff09460,0x9ff093e0
+[NAND] %s:%d Setting power state failed on FMI %d!,H2fmi.o,0x9ff3b286,0x9ff03a84,0x9ff03114
+[NAND] %s:%d Single Page PPN Read failed - overall NAND status 0x%02x,H2fmi_ppn_fil.o,0x9ff3c52c,0x9ff09e58,0x9ff09cbc
+"[NAND] %s:%d Single Page PPN Read saw refresh - read status: 0x%02X, CE: %d, Pag",H2fmi_ppn_fil.o,0x9ff3c4ba,0x9ff09e50,0x9ff09cbc
+[NAND] %s:%d Timeout reading operation status in Read Bootpage,H2fmi_ppn.o,0x9ff3b753,0x9ff07ebc,0x9ff07d14
+[NAND] %s:%d Timeout reading operation status in SetDebugData - don't trust any ,H2fmi_ppn.o,0x9ff3bb9c,0x9ff0873c,0x9ff0865c
+[NAND] %s:%d Timeout waiting for DMA: channel=%d,H2fmi_dma_iboot.o,0x9ff3b6d5,0x9ff06ee8,0x9ff06e54
+[NAND] %s:%d Timeout waiting for controller status in Write bootpage,H2fmi_ppn.o,0x9ff3b9f4,0x9ff082c8,0x9ff08114
+[NAND] %s:%d Timeout waiting for operation status,H2fmi_ppn.o,0x9ff3bc59,0x9ff08d7c,0x9ff089a4
+[NAND] %s:%d UECC ce %d page 0x%08x,H2fmi.o,0x9ff3b04d,0x9ff04abc,0x9ff048c4
+[NAND] %s:%d UECC ce %d page 0x%08x,H2fmi.o,0x9ff3b04d,0x9ff04ce4,0x9ff04be8
+[NAND] %s:%d UECC ce: %d p:0x%08x,H2fmi_ppn_fil.o,0x9ff3c573,0x9ff09f5c,0x9ff09e64
+[NAND] %s:%d Unable to derive bus timings,H2fmi.o,0x9ff3b33e,0x9ff03a90,0x9ff03114
+[NAND] %s:%d Unable to derive toggle bus timings,H2fmi.o,0x9ff3b2ba,0x9ff03a88,0x9ff03114
+[NAND] %s:%d Unable to get PPN feature 0x%04x: status = 0x%02x,H2fmi_ppn.o,0x9ff3bb46,0x9ff07a90,0x9ff07954
+[NAND] %s:%d Unable to set PPN feature 0x%04x: status = 0x%02x,H2fmi_ppn.o,0x9ff3bb06,0x9ff07c44,0x9ff07a98
+[NAND] %s:%d Unknown Chip ID!,nandid.o,0x9ff4003b,0x9ff1deb4,0x9ff1dc58
+[NAND] %s:%d Valid CE bit detected on an invalid landing bit!,nandid.o,0x9ff402f7,0x9ff1e4b4,0x9ff1e480
+"[NAND] %s:%d WMR_DMA_START_ASYNC_FAILED: direction=%d, channel=%d, length=%d",H2fmi_dma_iboot.o,0x9ff3b66f,0x9ff06e4c,0x9ff06dec
+[NAND] %s:%d WSF ce %d page 0x%08x,H2fmi.o,0x9ff3b0c7,0x9ff04e88,0x9ff04ddc
+[NAND] %s:%d [FIL:DBG]  FNAND_GetStruct 0x%X is not identified as FIL data struc,H2fmi.o,0x9ff3af09,0x9ff04414,0x9ff04058
+[NAND] %s:%d [FIL:DBG]  FNAND_h2fmiGetDeviceParameters 0x%X is not identified as,H2fmi.o,0x9ff3b3c3,0x9ff04424,0x9ff04058
+[NAND] %s:%d [FIL:ERR] FAIL -> %s@%d,H2fmi_read.o,0x9ff3b44a,0x9ff03b58,0x9ff03abc
+[NAND] %s:%d [FIL:ERR] FAIL -> %s@%d,H2fmi_read.o,0x9ff3b44a,0x9ff0544c,0x9ff05398
+[NAND] %s:%d [FIL:ERR] FAIL -> %s@%d,H2fmi_read.o,0x9ff3b44a,0x9ff054e0,0x9ff05458
+[NAND] %s:%d [FIL:ERR] FMI - No recognized NAND found!,H2fmi.o,0x9ff3b135,0x9ff034ec,0x9ff03114
+[NAND] %s:%d [FIL:ERR] General Error writing bootpage,H2fmi_ppn_fil.o,0x9ff3c64a,0x9ff0a05c,0x9ff09f74
+[NAND] %s:%d [FIL:ERR] Hardware error detected during scattered read: 0x%08x,H2fmi.o,0x9ff3afe7,0x9ff048bc,0x9ff0474c
+[NAND] %s:%d [FIL:ERR] Hardware error detected during scattered read: 0x%08x,H2fmi.o,0x9ff3afe7,0x9ff04bdc,0x9ff04ac8
+[NAND] %s:%d [FIL:ERR] Hardware error: 0x%08x,H2fmi.o,0x9ff3b084,0x9ff04ab4,0x9ff048c4
+[NAND] %s:%d [FIL:ERR] Hardware error: 0x%08x,H2fmi.o,0x9ff3b084,0x9ff04cdc,0x9ff04be8
+[NAND] %s:%d [FIL:ERR] Hardware error: 0x%08x,H2fmi.o,0x9ff3b084,0x9ff0a060,0x9ff09f74
+[NAND] %s:%d [FIL:ERR] Uncorrectable page detected during scattered read; contin,H2fmi.o,0x9ff3af77,0x9ff048b4,0x9ff0474c
+[NAND] %s:%d [FIL:ERR] Uncorrectable page detected during scattered read; contin,H2fmi.o,0x9ff3af77,0x9ff04bd4,0x9ff04ac8
+[NAND] %s:%d [FIL:LOG] Error programming boot page,H2fmi_ppn_fil.o,0x9ff3c600,0x9ff0a054,0x9ff09f74
+[NAND] %s:%d [FIL] PPN Device Detected,H2fmi.o,0x9ff3ac1e,0x9ff034c8,0x9ff03114
+[NAND] %s:%d [FIL] Using DDR mode.,H2fmi.o,0x9ff3ad0c,0x9ff034f8,0x9ff03114
+[NAND] %s:%d [FIL] Using SDR mode.,H2fmi.o,0x9ff3ad30,0x9ff034fc,0x9ff03114
+[NAND] %s:%d ce_index (%d) < PPN_MAX_CES_PER_BUS (%d),fmiss_ppn.o,0x9ff3c904,0x9ff0b27c,0x9ff0a478
+[NAND] %s:%d ddr_rs %d rpre %d rpst %d wpre %d wpst %d cs %d ch %d adl %d whr %d,H2fmi.o,0x9ff3b2ec,0x9ff03a8c,0x9ff03114
+[NAND] %s:%d expected device tree property %s of at least %lu bytes,nandid.o,0x9ff40355,0x9ff1e2b4,0x9ff1dfa0
+[NAND] %s:%d failed CE %d,H2fmi_ppn.o,0x9ff3bc25,0x9ff087e4,0x9ff08778
+[NAND] %s:%d failed setting power state on ce %d,H2fmi_ppn.o,0x9ff3bcf5,0x9ff09234,0x9ff0917c
+[NAND] %s:%d failure with %s = %d,H2fmi_ppn.o,0x9ff3bfa8,0x9ff08e14,0x9ff089a4
+[NAND] %s:%d h2fmi_ppn_init_channel for channel %d failed!,H2fmi.o,0x9ff3b1a7,0x9ff03870,0x9ff03114
+[NAND] %s:%d pages_per_block:%d != 1 << page_address_bits:%d,H2fmi_ppn.o,0x9ff3c3a9,0x9ff08e98,0x9ff089a4
+[NAND] %s:%d rs %d rh %d dc %d ws %d wh %d,H2fmi.o,0x9ff3b369,0x9ff03a94,0x9ff03114
+[NAND] Found Chip ID %02X %02X %02X %02X %02X %02X on FMI%d:CE%d,H2fmi_misc.o,0x9ff3b50e,0x9ff05d98,0x9ff05d98
+[NAND] Ignoring mismatched Chip ID %02X %02X %02X %02X %02X %02X on FMI%d:CE%d,H2fmi_misc.o,0x9ff3b550,0x9ff05d9c,0x9ff05d9c
+[effaceable:%s] %s,effaceable_storage_core.o,0x9ff41097,0x9ff22798,0x9ff226e4
+[effaceable:%s] all %d units unreadable during confirmation of group %d,effaceable_storage_core.o,0x9ff40cb1,0x9ff22f78,0x9ff22d6c
+[effaceable:%s] attempt to efface locker sentinel,effaceable_storage_core.o,0x9ff40d4b,0x9ff2305c,0x9ff22f7c
+[effaceable:%s] attempt to wildcard efface from untrusted client,effaceable_storage_core.o,0x9ff40d7e,0x9ff23064,0x9ff22f7c
+[effaceable:%s] attempting to read past end of content,effaceable_storage_core.o,0x9ff40fba,0x9ff226dc,0x9ff2267c
+[effaceable:%s] bad magic for closing page,effaceable_nand_core.o,0x9ff410ab,0x9ff234f8,0x9ff234c2
+[effaceable:%s] cannot get bytes to buffer referenced by NULL pointer,effaceable_storage_core.o,0x9ff40f72,0x9ff226d4,0x9ff2267c
+[effaceable:%s] cannot set bytes from buffer referenced by 0 pointer,effaceable_storage_core.o,0x9ff40b33,0x9ff22d58,0x9ff22b94
+"[effaceable:%s] checksum failed - calculated 0x%08X, have 0x%08X",effaceable_storage_core.o,0x9ff4087f,0x9ff22184,0x9ff220e8
+[effaceable:%s] client trying to create locker sentinel,effaceable_storage_core.o,0x9ff40a4f,0x9ff22b88,0x9ff22a54
+[effaceable:%s] couldn't find the droid you were looking for,effaceable_storage_core.o,0x9ff40b79,0x9ff226e0,0x9ff2267c
+[effaceable:%s] couldn't find the droid you were looking for,effaceable_storage_core.o,0x9ff40b79,0x9ff22d60,0x9ff22b94
+[effaceable:%s] external client tried to efface driver private locker,effaceable_storage_core.o,0x9ff40e0b,0x9ff2306c,0x9ff22f7c
+[effaceable:%s] external client tried to overwrite private locker,effaceable_storage_core.o,0x9ff40acf,0x9ff22b90,0x9ff22a54
+[effaceable:%s] external client tried to read private locker,effaceable_storage_core.o,0x9ff4098e,0x9ff22840,0x9ff227ac
+[effaceable:%s] external client tried to write private locker,effaceable_storage_core.o,0x9ff40a10,0x9ff22b84,0x9ff22a54
+[effaceable:%s] failed to efface nonce,effaceable_storage_core.o,0x9ff40e77,0x9ff2259c,0x9ff22510
+[effaceable:%s] failed to get lockers,effaceable_storage_core.o,0x9ff40cfa,0x9ff22440,0x9ff223b4
+[effaceable:%s] format succeeded,effaceable_storage_core.o,0x9ff40f0e,0x9ff2266c,0x9ff225a4
+[effaceable:%s] formatting storage,effaceable_storage_core.o,0x9ff40e9f,0x9ff22664,0x9ff225a4
+"[effaceable:%s] found current generation, %d, in group %d",effaceable_storage_core.o,0x9ff408fe,0x9ff2201c,0x9ff21ce4
+[effaceable:%s] group %d will neither store a clone nor can it be effaced,effaceable_storage_core.o,0x9ff40ec3,0x9ff22670,0x9ff225a4
+[effaceable:%s] have 'invalid' generation: 0x%08X,effaceable_storage_core.o,0x9ff4079b,0x9ff22174,0x9ff220e8
+[effaceable:%s] have 'invalid' minor version: 0x%08X,effaceable_storage_core.o,0x9ff40849,0x9ff22180,0x9ff220e8
+[effaceable:%s] have 'unknown' generation: 0x%08X,effaceable_storage_core.o,0x9ff40768,0x9ff2216c,0x9ff220e8
+[effaceable:%s] have 'unknown' minor version: 0x%08X,effaceable_storage_core.o,0x9ff40813,0x9ff2217c,0x9ff220e8
+[effaceable:%s] internal locker overflow,effaceable_storage_core.o,0x9ff40d21,0x9ff22438,0x9ff223b4
+[effaceable:%s] locker overflow,effaceable_storage_core.o,0x9ff40b12,0x9ff22d68,0x9ff22b94
+"[effaceable:%s] major version mismatch - expect 0x%08X, have 0x%08X",effaceable_storage_core.o,0x9ff407ce,0x9ff22178,0x9ff220e8
+[effaceable:%s] no storage available,effaceable_storage.o,0x9ff406b5,0x9ff21cc0,0x9ff21c8e
+[effaceable:%s] no valid copies found given %d of %d readable units during confi,effaceable_storage_core.o,0x9ff40c4c,0x9ff22f74,0x9ff22d6c
+[effaceable:%s] started,effaceable_storage_core.o,0x9ff406e0,0x9ff2202c,0x9ff21ce4
+[effaceable:%s] unable to commit initial generation to any group,effaceable_storage_core.o,0x9ff40f30,0x9ff22678,0x9ff225a4
+[effaceable:%s] unable to efface at least %d out of %d groups,effaceable_storage_core.o,0x9ff41058,0x9ff22790,0x9ff226e4
+[effaceable:%s] unable to efface group %d after %d attempts,effaceable_storage_core.o,0x9ff408c1,0x9ff22288,0x9ff22188
+[effaceable:%s] unable to either write modified content to or efface group %d,effaceable_storage_core.o,0x9ff40bb7,0x9ff22d64,0x9ff22b94
+[effaceable:%s] unable to find content,effaceable_storage_core.o,0x9ff40740,0x9ff22024,0x9ff21ce4
+[effaceable:%s] unable to set nonce,effaceable_storage_core.o,0x9ff40e52,0x9ff22508,0x9ff2244c
+[effaceable:%s] unable to write any units in group %d during commit,effaceable_storage_core.o,0x9ff40c07,0x9ff22f6c,0x9ff22d6c
+[effaceable:%s] unprivileged client attempting to efface protected locker,effaceable_storage_core.o,0x9ff40dc0,0x9ff23068,0x9ff22f7c
+[effaceable:%s] untrusted client tried to read protected key,effaceable_storage_core.o,0x9ff40950,0x9ff22838,0x9ff227ac
+[effaceable:%s] untrusted client trying to create protected locker,effaceable_storage_core.o,0x9ff409cc,0x9ff22b7c,0x9ff22a54
+[effaceable:%s] untrusted client trying to overwrite protected locker,effaceable_storage_core.o,0x9ff40a88,0x9ff22b8c,0x9ff22a54
+[effaceable:%s] wipe of formatted storage not permitted without 'effaceable-enab,effaceable_storage_core.o,0x9ff40ff3,0x9ff22788,0x9ff226e4
+__LINKEDIT,macho.o,0x9ff3fb84,0x9ff1a134,0x9ff19dd8
+__PAGEZERO,kernelcache.o,0x9ff3fb5d,0x9ff19b94,0x9ff196c0
+__PAGEZERO,kernelcache.o,0x9ff3fb5d,0x9ff1a130,0x9ff19dd8
+_initPPN,H2fmi.o,0x9ff3b19e,0x9ff03860,0x9ff03114
+_initPPN,H2fmi.o,0x9ff3b19e,0x9ff03a80,0x9ff03114
+_initRawNand,H2fmi.o,0x9ff3b16d,0x9ff034f0,0x9ff03114
+_validate_device_parameters,H2fmi_ppn.o,0x9ff3bfcb,0x9ff08e18,0x9ff089a4
+aborting autoboot due to user intervention.,main.o,0x9ff3a9d9,0x9ff01104,0x9ff00d4c
+accel-sensitivity-calibration,init.o,0x9ff3fef3,0x9ff1cffc,0x9ff1cb94
+addNandProperty,nandid.o,0x9ff400d5,0x9ff1df9c,0x9ff1df48
+adfe-tunables,main.o,0x9ff3abbf,0x9ff01668,0x9ff01594
+adl-clks,nandid.o,0x9ff40276,0x9ff1e330,0x9ff1dfa0
+als-colorCfg,init.o,0x9ff3fe3c,0x9ff1cfd8,0x9ff1cb94
+alsCalibration,init.o,0x9ff3fe2d,0x9ff1cfd4,0x9ff1cb94
+arm-io/audio-complex,init.o,0x9ff3fc36,0x9ff1a6f4,0x9ff1a500
+arm-io/clcd,init.o,0x9ff3fd58,0x9ff1cfa8,0x9ff1cb94
+arm-io/dwi,init.o,0x9ff3fd2f,0x9ff1cf5c,0x9ff1cb94
+arm-io/flash-controller0/disk,init.o,0x9ff3fc5c,0x9ff1a700,0x9ff1a500
+arm-io/i2c0/headset-switch,init.o,0x9ff3ff38,0x9ff1d010,0x9ff1cb94
+arm-io/i2c1/prox,init.o,0x9ff3fd83,0x9ff1cfb4,0x9ff1cb94
+arm-io/i2c2/accelerometer,init.o,0x9ff3fec3,0x9ff1cff4,0x9ff1cb94
+arm-io/i2c2/als,init.o,0x9ff3fde7,0x9ff1cfc8,0x9ff1cb94
+arm-io/i2c2/gyro,init.o,0x9ff3fe49,0x9ff1cfdc,0x9ff1cb94
+arm-io/isp,dt.o,0x9ff3f9c6,0x9ff19678,0x9ff186dc
+arm-io/isp,dt.o,0x9ff3f9c6,0x9ff1d000,0x9ff1cb94
+arm-io/mipi-dsim/lcd,init.o,0x9ff3fd64,0x9ff1cfac,0x9ff1cb94
+arm-io/otgphyctrl,init.o,0x9ff3fc7a,0x9ff1a704,0x9ff1a500
+arm-io/pmgr,init.o,0x9ff3fc2a,0x9ff1a6f0,0x9ff1a500
+arm-io/sdio,dt.o,0x9ff3f830,0x9ff19284,0x9ff186dc
+arm-io/spi1/multi-touch,dt.o,0x9ff3f996,0x9ff19670,0x9ff186dc
+arm-io/uart3/bluetooth,dt.o,0x9ff3f8ff,0x9ff192b0,0x9ff186dc
+arm-io/usb-complex/usb-device,dt.o,0x9ff3f7ff,0x9ff1927c,0x9ff186dc
+auto-boot,power.o,0x9ff3a7dd,0x9ff010f4,0x9ff00d4c
+auto-boot,power.o,0x9ff3a7dd,0x9ff01404,0x9ff01330
+auto-boot,power.o,0x9ff3a7dd,0x9ff21484,0x9ff21448
+backlight,power.o,0x9ff3fd79,0x9ff1cfb0,0x9ff1cb94
+backlight-id,pinot.o,0x9ff3ca29,0x9ff0d72c,0x9ff0d614
+backlight-leakage-channel0,init.o,0x9ff3fdf7,0x9ff1cfcc,0x9ff1cb94
+backlight-leakage-channel1,init.o,0x9ff3fe12,0x9ff1cfd0,0x9ff1cb94
+backlight-level,init.o,0x9ff3a806,0x9ff1a274,0x9ff1a228
+backlight-level,init.o,0x9ff3a806,0x9ff43d68,-
+baseband,dt.o,0x9ff3f952,0x9ff19658,0x9ff186dc
+battery voltage %d mV,power.o,0x9ff404e4,0x9ff20e3c,0x9ff20cf8
+battery-id,dt.o,0x9ff3f95b,0x9ff1965c,0x9ff186dc
+bbt-format,nandid.o,0x9ff40143,0x9ff1e2e0,0x9ff1dfa0
+block-bits,nandid.o,0x9ff40406,0x9ff1e370,0x9ff1dfa0
+blocks-cau,nandid.o,0x9ff403b9,0x9ff1e354,0x9ff1dfa0
+bluetooth-rx-calibration,dt.o,0x9ff3f92f,0x9ff19650,0x9ff186dc
+bluetooth-tx-calibration,dt.o,0x9ff3f916,0x9ff1964c,0x9ff186dc
+board-id,dt.o,0x9ff3f60c,0x9ff18e7c,0x9ff186dc
+boot-adapter-id,dt.o,0x9ff3f986,0x9ff1966c,0x9ff186dc
+boot-args,kernelcache.o,0x9ff3a7e7,0x9ff43d54,-
+boot-command,power.o,0x9ff3a816,0x9ff01108,0x9ff00d4c
+boot-command,power.o,0x9ff3a816,0x9ff013f8,0x9ff01330
+boot-command,power.o,0x9ff3a816,0x9ff014d0,0x9ff01418
+boot-device,boot.o,0x9ff3a73d,0x9ff00b24,0x9ff00ac8
+boot-device,boot.o,0x9ff3a73d,0x9ff1cb7c,0x9ff1cb54
+boot-partition,dt.o,0x9ff3a74e,0x9ff00b28,0x9ff00ac8
+boot-partition,dt.o,0x9ff3a74e,0x9ff013c8,0x9ff01330
+boot-path,boot.o,0x9ff3a799,0x9ff00c9c,0x9ff00ba4
+boot-path,boot.o,0x9ff3a799,0x9ff013d0,0x9ff01330
+boot-ramdisk,boot.o,0x9ff3a7a3,0x9ff00ca4,0x9ff00ba4
+boot-voltage,dt.o,0x9ff3f979,0x9ff19668,0x9ff186dc
+bootdelay,default_env.o,0x9ff3a982,0x9ff010fc,0x9ff00d4c
+bootdelay,default_env.o,0x9ff3a982,0x9ff01400,0x9ff01330
+bootp-response,dt.o,0x9ff3f67f,0x9ff18ea4,0x9ff186dc
+bridge-settings,miu.o,0x9ff3fc8c,0x9ff1abd0,0x9ff1ab8c
+build-style,default_env.o,0x9ff3aa8a,0x9ff013dc,0x9ff01330
+build-version,default_env.o,0x9ff3aa96,0x9ff013e4,0x9ff01330
+bus-frequency,init.o,0x9ff3fbc1,0x9ff1a6d4,0x9ff1a500
+camera-calibration,init.o,0x9ff3ff11,0x9ff1d004,0x9ff1cb94
+camera-rear,dt.o,0x9ff3f9d1,0x9ff1967c,0x9ff186dc
+cau-bits,nandid.o,0x9ff403f3,0x9ff1e368,0x9ff1dfa0
+ce-bitmap,nandid.o,0x9ff400e9,0x9ff1e2c0,0x9ff1dfa0
+ce-hold-clks,nandid.o,0x9ff40269,0x9ff1e32c,0x9ff1dfa0
+ce-setup-clks,nandid.o,0x9ff4025b,0x9ff1e328,0x9ff1dfa0
+certificate-production-status,dt.o,0x9ff3f555,0x9ff18e54,0x9ff186dc
+certificate-security-mode,dt.o,0x9ff3f573,0x9ff18e58,0x9ff186dc
+checkPpnLandingMap,H2fmi.o,0x9ff40336,0x9ff1e4b8,0x9ff1e480
+chip-epoch,dt.o,0x9ff3f6ad,0x9ff18ebc,0x9ff186dc
+chip-revision,dt.o,0x9ff3f421,0x9ff189b8,0x9ff186dc
+chip-revision,dt.o,0x9ff3f421,0x9ff1a6fc,0x9ff1a500
+chosen/iBoot,dt.o,0x9ff3fa3d,0x9ff196a0,0x9ff186dc
+chosen/memory-map,kernelcache.o,0x9ff3fb72,0x9ff19dc0,0x9ff19d6c
+clock-frequencies,init.o,0x9ff3fc07,0x9ff1a6e8,0x9ff1a500
+clock-frequency,init.o,0x9ff3fba0,0x9ff1a6cc,0x9ff1a500
+cmd-results,usb_core.o,0x9ff4047f,0x9ff1f424,0x9ff1f404
+cmd-results,usb_core.o,0x9ff4047f,0x9ff32f8c,0x9ff32f50
+com.apple.System.,LIBENV.a,0x9ff438ea,0x9ff32f4c,0x9ff32f34
+com.apple.System.boot-nonce,main.o,0x9ff3a823,0x9ff43d70,-
+comms wd,power.o,0x9ff4062d,0x9ff2161c,0x9ff215a4
+compatible,dt.o,0x9ff3f7dd,0x9ff19270,0x9ff186dc
+config-number,dt.o,0x9ff3f3fe,0x9ff189a0,0x9ff186dc
+config_board,default_env.o,0x9ff3aaa4,0x9ff013e8,0x9ff01330
+cpu-clk-cfgs,pmgr.o,0x9ff3fcac,0x9ff1b618,0x9ff1b400
+cpus/cpu0,init.o,0x9ff3fb96,0x9ff1a6c8,0x9ff1a500
+darkboot,power.o,0x9ff3a875,0x9ff2148c,0x9ff21448
+darkboot,power.o,0x9ff3a875,0x9ff214c8,0x9ff21490
+darkboot,power.o,0x9ff3a875,0x9ff43d88,-
+dbg-chipids,nandid.o,0x9ff40349,0x9ff1e2b0,0x9ff1dfa0
+debug-enabled,dt.o,0x9ff3f502,0x9ff18a24,0x9ff186dc
+debug-uarts,default_env.o,0x9ff3a7f1,0x9ff010c4,0x9ff00d4c
+debug-uarts,default_env.o,0x9ff3a7f1,0x9ff43d58,-
+debug-uarts,default_env.o,0x9ff3a7f1,0x9ff43d74,-
+debug-wait-start,dt.o,0x9ff3fa55,0x9ff196ac,0x9ff186dc
+development-cert,dt.o,0x9ff3f510,0x9ff18a50,0x9ff186dc
+device-color-legacy,dt.o,0x9ff3f450,0x9ff189c8,0x9ff186dc
+device-color-policy,dt.o,0x9ff3f48d,0x9ff189dc,0x9ff186dc
+device-colors,dt.o,0x9ff3f47f,0x9ff189d8,0x9ff186dc
+device-mac-address,dt.o,0x9ff3f81d,0x9ff19280,0x9ff186dc
+device-material,main.o,0x9ff3a83f,0x9ff43d78,-
+device-readid,nandid.o,0x9ff400f3,0x9ff1e2c4,0x9ff1dfa0
+diags-path,boot.o,0x9ff3a7d2,0x9ff00aa4,0x9ff009d8
+display-backlight-calibration,pinot.o,0x9ff3ca0b,0x9ff0d728,0x9ff0d614
+display-color-space,main.o,0x9ff3abdd,0x9ff02c44,0x9ff02a14
+display-color-space,main.o,0x9ff3abdd,0x9ff1cb84,0x9ff1cb54
+display-default-color,pinot.o,0x9ff3c9eb,0x9ff0d720,0x9ff0d614
+display-rotation,dt.o,0x9ff3a84f,0x9ff18e9c,0x9ff186dc
+display-rotation,dt.o,0x9ff3a84f,0x9ff43d7c,-
+display-scale,dt.o,0x9ff3f671,0x9ff18ea0,0x9ff186dc
+display-timing,main.o,0x9ff3ac0b,0x9ff02f18,0x9ff02ecc
+display-timing,main.o,0x9ff3ac0b,0x9ff1cb8c,0x9ff1cb54
+dot-pitch,pinot.o,0x9ff3ca01,0x9ff0d724,0x9ff0d614
+double panic in ,halt.o,0x9ff3fcfd,0x9ff1bb3c,0x9ff1ba52
+dqs-half-cycle-clks,nandid.o,0x9ff40247,0x9ff1e324,0x9ff1dfa0
+dram-vendor,dt.o,0x9ff3f5c7,0x9ff18e64,0x9ff186dc
+ecc-correctable,nandid.o,0x9ff40168,0x9ff1e2ec,0x9ff1dfa0
+ecc-threshold,nandid.o,0x9ff4015a,0x9ff1e2e8,0x9ff1dfa0
+effective-production-status-ap,dt.o,0x9ff3f58d,0x9ff18e5c,0x9ff186dc
+effective-security-mode-ap,dt.o,0x9ff3f5ac,0x9ff18e60,0x9ff186dc
+enable-diff-dqs,nandid.o,0x9ff4021c,0x9ff1e318,0x9ff1dfa0
+enable-diff-re,nandid.o,0x9ff4022c,0x9ff1e31c,0x9ff1dfa0
+enable-vref,nandid.o,0x9ff4023b,0x9ff1e320,0x9ff1dfa0
+ethernet,dt.o,0x9ff3f4ae,0x9ff189e4,0x9ff186dc
+ethernet,dt.o,0x9ff3f4ae,0x9ff1926c,0x9ff186dc
+external,power.o,0x9ff4057f,0x9ff45bc4,0x9ff45af2
+failed to execute upgrade command from iBoot,upgrade.o,0x9ff3ab32,0x9ff014cc,0x9ff01418
+failed to load upgrade iBEC,upgrade.o,0x9ff3ab16,0x9ff014c8,0x9ff01418
+failed to mount upgrade partition,upgrade.o,0x9ff3aad6,0x9ff014bc,0x9ff01418
+filesize,debug.o,0x9ff3a734,0x9ff1fb2c,0x9ff1faa8
+filesize,debug.o,0x9ff3a734,0x9ff1fc08,0x9ff1fb38
+filesize,debug.o,0x9ff3a734,0x9ff1fc44,0x9ff1fc10
+fillDbgChipIds,nandid.o,0x9ff40399,0x9ff1e2b8,0x9ff1dfa0
+findNandInfo,H2fmi.o,0x9ff3ffe0,0x9ff1dea8,0x9ff1dc58
+firewire,power.o,0x9ff40557,0x9ff45bb4,0x9ff45af2
+firmware-m-perf-states,pmgr.o,0x9ff3fce6,0x9ff1b630,0x9ff1b400
+firmware-p-perf-state,pmgr.o,0x9ff3fcd0,0x9ff1b62c,0x9ff1b400
+firmware-v-perf-states,pmgr.o,0x9ff3fcb9,0x9ff1b628,0x9ff1b400
+firmware-version,dt.o,0x9ff3f63f,0x9ff18e90,0x9ff186dc
+fixed-frequency,init.o,0x9ff3fbe4,0x9ff1a6dc,0x9ff1a500
+fixed-lcm-boost,main.o,0x9ff3c9c1,0x9ff0d5a0,0x9ff0d310
+fmiss_ppn_read_multi,H2fmi_ppn_fil.o,0x9ff3c8ef,0x9ff0b278,0x9ff0a478
+fmiss_ppn_write_multi,H2fmi_ppn_fil.o,0x9ff3c96c,0x9ff0c0f8,0x9ff0b2b0
+force-usb-power=1,kernelcache.o,0x9ff3fb2f,0x9ff19bc0,0x9ff196c0
+framebuffer,kernelcache.o,0x9ff3abff,0x9ff02c50,0x9ff02a14
+freq-group-2g-calibration,dt.o,0x9ff3f8bc,0x9ff192a4,0x9ff186dc
+fs_mount_err,boot.o,0x9ff3a78c,0x9ff00b94,0x9ff00b30
+fuse-revision,dt.o,0x9ff3f42f,0x9ff189bc,0x9ff186dc
+gas gauge read timed out,hdqgauge.o,0x9ff3f282,0x9ff14c3c,0x9ff14bb4
+gg flags %#x,hdqgauge.o,0x9ff3f1da,0x9ff14698,0x9ff144f4
+gid-aes-key,dt.o,0x9ff3f531,0x9ff18e48,0x9ff186dc
+gyro-interrupt-calibration,init.o,0x9ff3fea8,0x9ff1cff0,0x9ff1cb94
+gyro-sensitivity-calibration,init.o,0x9ff3fe7b,0x9ff1cfe8,0x9ff1cb94
+gyro-temp-table,init.o,0x9ff3fe98,0x9ff1cfec,0x9ff1cb94
+h2fmiEraseSingleBlock,H2FIL.o,0x9ff3b11f,0x9ff04f30,0x9ff04e98
+h2fmiGetDeviceParameters,H2fmi.o,0x9ff3b431,0x9ff04428,0x9ff04058
+h2fmiGetStruct,H2FIL.o,0x9ff3af68,0x9ff04418,0x9ff04058
+h2fmiInit,H2FIL.o,0x9ff3ac46,0x9ff034cc,0x9ff03114
+h2fmiInit,H2FIL.o,0x9ff3ac46,0x9ff03a7c,0x9ff03114
+h2fmiInitVirtToPhysMap,H2fmi.o,0x9ff3aef2,0x9ff03c50,0x9ff03b64
+h2fmiPpnGetControllerInfo,H2fmi.o,0x9ff3c828,0x9ff0a3e0,0x9ff0a35c
+h2fmiPpnPerformCommandList,H2FIL.o,0x9ff3c446,0x9ff09bc4,0x9ff095a0
+h2fmiPpnReadBootpage,H2FIL.o,0x9ff3c596,0x9ff09f60,0x9ff09e64
+h2fmiPpnReadSinglePage,H2FIL.o,0x9ff3c515,0x9ff09e54,0x9ff09cbc
+h2fmiPpnValidateFirmwareVersions,H2fmi.o,0x9ff3c6db,0x9ff0a21c,0x9ff0a180
+h2fmiPpnValidateManufacturerIds,H2fmi.o,0x9ff3c7c6,0x9ff0a354,0x9ff0a25c
+h2fmiPpnWriteBootpage,H2FIL.o,0x9ff3c634,0x9ff0a058,0x9ff09f74
+h2fmiPrintConfig,H2FIL.o,0x9ff3ae55,0x9ff03d1c,0x9ff03c54
+h2fmiReadBootpage,H2FIL.o,0x9ff3b072,0x9ff04ce0,0x9ff04be8
+h2fmiReadScatteredPages,H2FIL.o,0x9ff3b035,0x9ff04bd8,0x9ff04ac8
+h2fmiReadSequentialPages,H2FIL.o,0x9ff3afce,0x9ff048b8,0x9ff0474c
+h2fmiReadSinglePage,H2FIL.o,0x9ff3b0b3,0x9ff04ab8,0x9ff048c4
+h2fmiWriteBootpage,H2FIL.o,0x9ff3b0eb,0x9ff04e8c,0x9ff04ddc
+h2fmi_complete_read_page_start,H2fmi_read.o,0x9ff3b622,0x9ff06410,0x9ff063ac
+h2fmi_dma_execute_async,H2fmi_read.o,0x9ff3b6bd,0x9ff06e50,0x9ff06dec
+h2fmi_dma_wait,H2fmi_read.o,0x9ff3b707,0x9ff06eec,0x9ff06e54
+h2fmi_erase_blocks,H2fmi.o,0x9ff3b4e9,0x9ff059e8,0x9ff05774
+h2fmi_init_minimal,H2fmi.o,0x9ff3b470,0x9ff03b5c,0x9ff03abc
+h2fmi_nand_read_id,H2fmi_misc.o,0x9ff3b4c0,0x9ff0567c,0x9ff05588
+h2fmi_nand_read_id_all,H2fmi_misc.o,0x9ff3b5a0,0x9ff05e00,0x9ff05e00
+h2fmi_nand_reset,H2fmi_misc.o,0x9ff3b4af,0x9ff05580,0x9ff05528
+h2fmi_nand_reset_all,debug.o,0x9ff3b5d4,0x9ff05eb4,0x9ff05eb4
+h2fmi_pio_read_sector,H2fmi_read.o,0x9ff3b4d3,0x9ff0571c,0x9ff05688
+h2fmi_ppn15_enable_optional_signals,H2fmi_ppn.o,0x9ff3bd72,0x9ff09164,0x9ff09058
+h2fmi_ppn_configure_debug_data,debug.o,0x9ff3bead,0x9ff09050,0x9ff08f8c
+h2fmi_ppn_force_geb_address,debug.o,0x9ff3bf64,0x9ff0945c,0x9ff093e0
+h2fmi_ppn_get_device_params,H2fmi.o,0x9ff3bc8c,0x9ff08d80,0x9ff089a4
+h2fmi_ppn_get_feature,debug.o,0x9ff3bb86,0x9ff07a94,0x9ff07954
+h2fmi_ppn_get_fw_version,H2fmi.o,0x9ff3bc40,0x9ff087e8,0x9ff08778
+h2fmi_ppn_process_error_list,fmiss_ppn.o,0x9ff3b995,0x9ff0810c,0x9ff08054
+h2fmi_ppn_read_bootpage,H2fmi_ppn_fil.o,0x9ff3b793,0x9ff07ec0,0x9ff07d14
+h2fmi_ppn_set_channel_power_state,H2fmi.o,0x9ff3bd27,0x9ff09238,0x9ff0917c
+h2fmi_ppn_set_debug_data,H2fmi_ppn_fil.o,0x9ff3bc0c,0x9ff08740,0x9ff0865c
+h2fmi_ppn_set_features,debug.o,0x9ff3baef,0x9ff07c40,0x9ff07a98
+h2fmi_ppn_write_bootpage,H2fmi_ppn_fil.o,0x9ff3ba3a,0x9ff082cc,0x9ff08114
+h2fmi_read_bootpage_pio,H2fmi_read.o,0x9ff3b5e9,0x9ff06364,0x9ff06364
+h2fmi_read_raw_page,H2fmi_read.o,0x9ff3b601,0x9ff066b8,0x9ff064f0
+h2fmi_reset_and_read_chipids,H2fmi_misc.o,0x9ff3b5b7,0x9ff05e44,0x9ff05e44
+h2fmi_rx_raw,H2fmi_read.o,0x9ff3b615,0x9ff066c0,0x9ff064f0
+h2fmi_tx_bootpage_pio,H2fmi_write.o,0x9ff3b641,0x9ff06cb4,0x9ff06b9c
+h2fmi_tx_wait_page_done,H2fmi_write.o,0x9ff3b657,0x9ff06de4,0x9ff06d88
+h2fmi_wait_dma_task_pending,H2fmi_boot.o,0x9ff3b493,0x9ff054e4,0x9ff05458
+h2fmi_wait_done,H2fmi_read.o,0x9ff3b483,0x9ff05450,0x9ff05398
+h2fmi_wait_status,H2fmi_read.o,0x9ff3b4fc,0x9ff05c58,0x9ff05bd4
+hdq read mismatch[%d],hdqgauge.o,0x9ff3f26b,0x9ff14bb0,0x9ff14aa4
+hdqgauge temperature bogus: %ddK,hdqgauge.o,0x9ff3f22b,0x9ff14a14,0x9ff149d4
+hdqgauge voltage bogus: %dmV,hdqgauge.o,0x9ff3f24d,0x9ff14a4c,0x9ff14a18
+high-temp-offset,init.o,0x9ff3fe6a,0x9ff1cfe4,0x9ff1cb94
+host-mac-address,dt.o,0x9ff3f83c,0x9ff19288,0x9ff186dc
+idle task,task.o,0x9ff3fd1f,0x9ff1c09c,0x9ff1c040
+idle-off,default_env.o,0x9ff3a860,0x9ff0112c,0x9ff00d4c
+idle-off,default_env.o,0x9ff3a860,0x9ff0140c,0x9ff01330
+idle-off,default_env.o,0x9ff3a860,0x9ff43d80,-
+image %p: bdev %p type %c%c%c%c offset 0x%llx,image3_wrapper.o,0x9ff3f375,0x9ff183c8,0x9ff18364
+image-version,image.o,0x9ff404b1,0x9ff1fec4,0x9ff1fe14
+image3_fail,image3_wrapper.o,0x9ff3f369,0x9ff180e4,0x9ff17d28
+image3_fail,image3_wrapper.o,0x9ff3f369,0x9ff18354,0x9ff17d28
+image_load_pre_fail,image.o,0x9ff404bf,0x9ff1ffc8,0x9ff1fec8
+is-tethered,target_dep.o,0x9ff3a869,0x9ff21ac8,0x9ff21a78
+is-tethered,target_dep.o,0x9ff3a869,0x9ff43d84,-
+isFormatted,effaceable_storage_core.o,0x9ff3cbcf,0x9ff0e738,0x9ff0e348
+isFormatted,effaceable_storage_core.o,0x9ff3cbcf,0x9ff0e964,0x9ff0e348
+isFormatted,effaceable_storage_core.o,0x9ff3cbcf,0x9ff0f3b8,0x9ff0f2e8
+isNewborn,nand_part_core.o,0x9ff3e63f,0x9ff0fe2c,0x9ff0f65c
+isReborn,nand_part_core.o,0x9ff3e649,0x9ff0fe30,0x9ff0f65c
+jumping into image at %p,debugcmds.o,0x9ff3aa34,0x9ff0132c,0x9ff01280
+lcd-panel-id,pinot.o,0x9ff3c9d1,0x9ff0d718,0x9ff0d614
+left unprogrammed,nand_part_core.o,0x9ff3e950,0x9ff0ed8c,0x9ff0e9c0
+load-kernel-start,dt.o,0x9ff3fa66,0x9ff196b4,0x9ff186dc
+loadaddr,debug.o,0x9ff3aab5,0x9ff013f0,0x9ff01330
+local-mac-address,dt.o,0x9ff3f7cb,0x9ff19268,0x9ff186dc
+local-mac-address,dt.o,0x9ff3f7cb,0x9ff19648,0x9ff186dc
+logical-page-size,nandid.o,0x9ff401fc,0x9ff1e30c,0x9ff1dfa0
+low-battery precharge,power.o,0x9ff40588,0x9ff213ec,0x9ff21034
+low-temp-accel-offset,init.o,0x9ff3fedd,0x9ff1cff8,0x9ff1cb94
+low-temp-offset,init.o,0x9ff3fe5a,0x9ff1cfe0,0x9ff1cb94
+mac-address-bluetooth0,dt.o,0x9ff3f7ad,0x9ff19258,0x9ff186dc
+mac-address-ethernet0,dt.o,0x9ff3f774,0x9ff18edc,0x9ff186dc
+mac-address-wifi0,dt.o,0x9ff3f792,0x9ff19250,0x9ff186dc
+macaddr/,LIBDEVICETREE.a,0x9ff438cb,0x9ff32324,0x9ff31fec
+match-oddeven-caus,nandid.o,0x9ff403e0,0x9ff1e364,0x9ff1dfa0
+max-transaction-size,nandid.o,0x9ff40411,0x9ff1e374,0x9ff1dfa0
+maxSpares,nand_part_core.o,0x9ff3cbdb,0x9ff0e71c,0x9ff0e348
+maxSpares,nand_part_core.o,0x9ff3cbdb,0x9ff0e954,0x9ff0e348
+memory-frequency,init.o,0x9ff3fbb0,0x9ff1a6d0,0x9ff1a500
+meta-per-logical-page,nandid.o,0x9ff401ca,0x9ff1e304,0x9ff1dfa0
+mlb-serial-number,dt.o,0x9ff3f3ec,0x9ff18998,0x9ff186dc
+mlc-pages,nandid.o,0x9ff403d6,0x9ff1e360,0x9ff1dfa0
+model-number,dt.o,0x9ff3f3ad,0x9ff18978,0x9ff186dc
+mount-failed,upgrade.o,0x9ff3abb2,0x9ff01540,0x9ff014d4
+mount_bootfs,boot.o,0x9ff3a75d,0x9ff00b98,0x9ff00b30
+mount_upgrade_partition,upgrade.o,0x9ff3ab8d,0x9ff01538,0x9ff014d4
+multi-touch-calibration,dt.o,0x9ff3f9ae,0x9ff19674,0x9ff186dc
+nand_boot,nand_boot.o,0x9ff3f193,0x9ff12a80,0x9ff1291c
+nand_boot,nand_boot.o,0x9ff3f193,0x9ff12cd0,0x9ff12c24
+nand_firmware,boot.o,0x9ff3a7b8,0x9ff00890,0x9ff00860
+nand_firmware,boot.o,0x9ff3a7b8,0x9ff12da8,0x9ff12ce4
+nand_firmware,boot.o,0x9ff3a7b8,0x9ff12f74,0x9ff12dbc
+nand_llb,nand_firmware.o,0x9ff3f1cb,0x9ff12db0,0x9ff12ce4
+nand_llb,nand_firmware.o,0x9ff3f1cb,0x9ff12f7c,0x9ff12dbc
+nand_part_core,nand_part_core.o,0x9ff3ca91,0x9ff0dcf8,0x9ff0db20
+nand_part_core,nand_part_core.o,0x9ff3ca91,0x9ff0decc,0x9ff0dd3c
+nand_part_core,nand_part_core.o,0x9ff3ca91,0x9ff0e2e8,0x9ff0df20
+nand_syscfg,boot.o,0x9ff3a7c6,0x9ff00894,0x9ff00860
+nand_syscfg,boot.o,0x9ff3a7c6,0x9ff14310,0x9ff1428c
+ncoref-frequency,init.o,0x9ff3fc4b,0x9ff1a6f8,0x9ff1a500
+"need battery charge, no power source; shutting down",power.o,0x9ff404fb,0x9ff21030,0x9ff20ef0
+network-type,dt.o,0x9ff3f4a1,0x9ff189e0,0x9ff186dc
+not a directory: '%s' flags %x,LIBHFS.a,0x9ff4393f,0x9ff33f6c,0x9ff33d34
+nvram-proxy-data,dt.o,0x9ff3f4f1,0x9ff18a20,0x9ff186dc
+ota-breadcrumbs,upgrade.o,0x9ff3ab7d,0x9ff01590,0x9ff01544
+ota-failure-reason,upgrade.o,0x9ff3ab6a,0x9ff0158c,0x9ff01544
+ota-result,upgrade.o,0x9ff3ab5f,0x9ff01588,0x9ff01544
+page-bits,nandid.o,0x9ff403fc,0x9ff1e36c,0x9ff1dfa0
+panorama,dt.o,0x9ff3fa26,0x9ff19698,0x9ff186dc
+peripheral-frequency,init.o,0x9ff3fbcf,0x9ff1a6d8,0x9ff1a500
+phy-tuning-val,usbphy.o,0x9ff3f356,0x9ff164dc,0x9ff1649c
+pinot-panel-id,main.o,0x9ff3ca36,0x9ff0d59c,0x9ff0d310
+pintoaddr,dt.o,0x9ff3f948,0x9ff19654,0x9ff186dc
+platform-name,dt.o,0x9ff3f75d,0x9ff18ed0,0x9ff186dc
+populate-registry-time,dt.o,0x9ff3fa78,0x9ff196bc,0x9ff186dc
+power button press detected: button wait cancelled,power.o,0x9ff405f9,0x9ff213fc,0x9ff21034
+power supply type %s,power.o,0x9ff40530,0x9ff20cd8,0x9ff20b30
+power-off simulation,power.o,0x9ff4059e,0x9ff213e4,0x9ff21034
+poweroff,main.o,0x9ff3a883,0x9ff01114,0x9ff00d4c
+ppn->bytes_per_full_address,H2fmi_ppn.o,0x9ff3c35c,0x9ff08e90,0x9ff089a4
+ppn->bytes_per_row_address,H2fmi_ppn.o,0x9ff3c341,0x9ff08e8c,0x9ff089a4
+ppn->device_params.address_bits_bits_per_cell,H2fmi_ppn.o,0x9ff3c0d6,0x9ff08e38,0x9ff089a4
+ppn->device_params.block_bits,H2fmi_ppn.o,0x9ff3c049,0x9ff08e28,0x9ff089a4
+ppn->device_params.blocks_per_cau,H2fmi_ppn.o,0x9ff3c027,0x9ff08e24,0x9ff089a4
+ppn->device_params.cau_bits,H2fmi_ppn.o,0x9ff3c00b,0x9ff08e20,0x9ff089a4
+ppn->device_params.caus_per_channel,H2fmi_ppn.o,0x9ff3bfe7,0x9ff08e1c,0x9ff089a4
+ppn->device_params.default_bits_per_cell,H2fmi_ppn.o,0x9ff3c104,0x9ff08e3c,0x9ff089a4
+ppn->device_params.erase_queue_size,H2fmi_ppn.o,0x9ff3c280,0x9ff08e74,0x9ff089a4
+ppn->device_params.page_address_bits,H2fmi_ppn.o,0x9ff3c0b1,0x9ff08e34,0x9ff089a4
+ppn->device_params.page_size,H2fmi_ppn.o,0x9ff3c12d,0x9ff08e40,0x9ff089a4
+ppn->device_params.pages_per_block,H2fmi_ppn.o,0x9ff3c067,0x9ff08e2c,0x9ff089a4
+ppn->device_params.pages_per_block_slc,H2fmi_ppn.o,0x9ff3c08a,0x9ff08e30,0x9ff089a4
+ppn->device_params.prep_function_buffer_size,H2fmi_ppn.o,0x9ff3c2a4,0x9ff08e78,0x9ff089a4
+ppn->device_params.program_queue_size,H2fmi_ppn.o,0x9ff3c25a,0x9ff08e70,0x9ff089a4
+ppn->device_params.read_queue_size,H2fmi_ppn.o,0x9ff3c237,0x9ff08e6c,0x9ff089a4
+ppn->device_params.tCERDY_us,H2fmi_ppn.o,0x9ff3c324,0x9ff08e88,0x9ff089a4
+ppn->device_params.tPURST_ms,H2fmi_ppn.o,0x9ff3c2ec,0x9ff08e80,0x9ff089a4
+ppn->device_params.tRC,H2fmi_ppn.o,0x9ff3c14a,0x9ff08e44,0x9ff089a4
+ppn->device_params.tREA,H2fmi_ppn.o,0x9ff3c161,0x9ff08e48,0x9ff089a4
+ppn->device_params.tREH,H2fmi_ppn.o,0x9ff3c179,0x9ff08e4c,0x9ff089a4
+ppn->device_params.tRHOH,H2fmi_ppn.o,0x9ff3c191,0x9ff08e50,0x9ff089a4
+ppn->device_params.tRHZ,H2fmi_ppn.o,0x9ff3c1aa,0x9ff08e54,0x9ff089a4
+ppn->device_params.tRLOH,H2fmi_ppn.o,0x9ff3c1c2,0x9ff08e58,0x9ff089a4
+ppn->device_params.tRP,H2fmi_ppn.o,0x9ff3c1db,0x9ff08e5c,0x9ff089a4
+ppn->device_params.tRST_ms,H2fmi_ppn.o,0x9ff3c2d1,0x9ff08e7c,0x9ff089a4
+ppn->device_params.tSCE_ms,H2fmi_ppn.o,0x9ff3c309,0x9ff08e84,0x9ff089a4
+ppn->device_params.tWC,H2fmi_ppn.o,0x9ff3c1f2,0x9ff08e60,0x9ff089a4
+ppn->device_params.tWH,H2fmi_ppn.o,0x9ff3c209,0x9ff08e64,0x9ff089a4
+ppn->device_params.tWP,H2fmi_ppn.o,0x9ff3c220,0x9ff08e68,0x9ff089a4
+ppn-device,nandid.o,0x9ff402d2,0x9ff1e34c,0x9ff1dfa0
+ppn-features,nandid.o,0x9ff40426,0x9ff1e378,0x9ff1dfa0
+ppn-spec-version,nandid.o,0x9ff403a8,0x9ff1e350,0x9ff1dfa0
+primary-calibration-matrix,dt.o,0x9ff3f464,0x9ff189d0,0x9ff186dc
+product-id,dt.o,0x9ff3f445,0x9ff189c4,0x9ff186dc
+product/camera,dt.o,0x9ff3f9dd,0x9ff19680,0x9ff186dc
+production-cert,dt.o,0x9ff3f521,0x9ff18a7c,0x9ff186dc
+prox-bottom-calibration,init.o,0x9ff3fd94,0x9ff1cfb8,0x9ff1cb94
+prox-calibration-blob,init.o,0x9ff3fdd1,0x9ff1cfc4,0x9ff1cb94
+prox-centerpoint-base,init.o,0x9ff3fdbb,0x9ff1cfc0,0x9ff1cb94
+prox-temp-base,init.o,0x9ff3fdac,0x9ff1cfbc,0x9ff1cb94
+ptab->cemetery,nand_part_core.o,0x9ff3e652,0x9ff0fe34,0x9ff0f65c
+ptab->spare,nand_part_core.o,0x9ff3e661,0x9ff0fe38,0x9ff0f65c
+ptab->subst,nand_part_core.o,0x9ff3e66d,0x9ff0fe3c,0x9ff0f65c
+pwr-path,main.o,0x9ff3a7fd,0x9ff43d5c,-
+pwr-path,main.o,0x9ff3a7fd,0x9ff43d8c,-
+ramdisk-size,default_env.o,0x9ff3aabe,0x9ff013f4,0x9ff01330
+random-seed,dt.o,0x9ff3f633,0x9ff18e8c,0x9ff186dc
+raw-panel-id,pinot.o,0x9ff3c9de,0x9ff0d71c,0x9ff0d614
+read-dccycle-clks,nandid.o,0x9ff40197,0x9ff1e2f8,0x9ff1dfa0
+read-hold-clks,nandid.o,0x9ff40188,0x9ff1e2f4,0x9ff1dfa0
+read-post-clks,nandid.o,0x9ff40296,0x9ff1e33c,0x9ff1dfa0
+read-pre-clks,nandid.o,0x9ff40288,0x9ff1e338,0x9ff1dfa0
+read-setup-clks,nandid.o,0x9ff40178,0x9ff1e2f0,0x9ff1dfa0
+rear-auto-hdr,dt.o,0x9ff3fa2f,0x9ff1969c,0x9ff186dc
+rear-burst,dt.o,0x9ff3f9f2,0x9ff19688,0x9ff186dc
+rear-hdr,dt.o,0x9ff3fa1d,0x9ff19694,0x9ff186dc
+rear-max-video-zoom,dt.o,0x9ff3fa09,0x9ff19690,0x9ff186dc
+rear-slowmo,dt.o,0x9ff3f9fd,0x9ff1968c,0x9ff186dc
+reg-dqs-delay,nandid.o,0x9ff402c4,0x9ff1e348,0x9ff1dfa0
+region-info,dt.o,0x9ff3f3d2,0x9ff18988,0x9ff186dc
+region-sku,dt.o,0x9ff3f966,0x9ff19660,0x9ff186dc
+regulatory-model-number,dt.o,0x9ff3f3ba,0x9ff18980,0x9ff186dc
+replacements,nand_part_core.o,0x9ff3e0ae,0x9ff12604,0x9ff12524
+reset charge timer failed (%d),power.o,0x9ff40637,0x9ff21620,0x9ff215a4
+retire-on-invalid-refresh,nandid.o,0x9ff402dd,0x9ff1e37c,0x9ff1dfa0
+root-matching,dt.o,0x9ff3f6bc,0x9ff18ec4,0x9ff186dc
+root-ticket-hash,dt.o,0x9ff3f660,0x9ff18e98,0x9ff186dc
+rx-calibration-2.4,dt.o,0x9ff3f882,0x9ff19298,0x9ff186dc
+rx-calibration-5.0,dt.o,0x9ff3f895,0x9ff1929c,0x9ff186dc
+rx-calibration-temp,dt.o,0x9ff3f8a8,0x9ff192a0,0x9ff186dc
+s5l8940x,dt.o,0x9ff3f76b,0x9ff18ed4,0x9ff186dc
+secure-boot,dt.o,0x9ff3f549,0x9ff18e50,0x9ff186dc
+secure-boot,dt.o,0x9ff3f549,0x9ff1a204,0x9ff1a1c4
+security-domain,dt.o,0x9ff3f69d,0x9ff18eb8,0x9ff186dc
+serial-number,dt.o,0x9ff3f3de,0x9ff18990,0x9ff186dc
+slc-pages,nandid.o,0x9ff403cc,0x9ff1e35c,0x9ff1dfa0
+slow-ramp-delay,init.o,0x9ff3ff53,0x9ff1d014,0x9ff1cb94
+software-behavior,dt.o,0x9ff3f5d3,0x9ff18e68,0x9ff186dc
+software-bundle-version,dt.o,0x9ff3f5e5,0x9ff18e70,0x9ff186dc
+start-time,dt.o,0x9ff3fa4a,0x9ff196a4,0x9ff186dc
+succeeded,effaceable_storage_core.o,0x9ff3f189,0x9ff12ac8,0x9ff1291c
+succeeded,effaceable_storage_core.o,0x9ff3f189,0x9ff227a0,0x9ff226e4
+system-trusted,dt.o,0x9ff3f5fd,0x9ff18e78,0x9ff186dc
+timebase-frequency,init.o,0x9ff3fbf4,0x9ff1a6e0,0x9ff1a500
+toggle-device,nandid.o,0x9ff4020e,0x9ff1e310,0x9ff1dfa0
+tx-calibration,dt.o,0x9ff3f84d,0x9ff1928c,0x9ff186dc
+tx-calibration-2.4,dt.o,0x9ff3f85c,0x9ff19290,0x9ff186dc
+tx-calibration-5.0,dt.o,0x9ff3f86f,0x9ff19294,0x9ff186dc
+uart reader,uart.o,0x9ff3f29c,0x9ff15cc4,0x9ff15b80
+"uart_set_baud_rate: port %d, baud %d, sample %d, divider %d, actual baud %d",uart.o,0x9ff3f309,0x9ff15f78,0x9ff15ec4
+uart_set_flow_control,uart.o,0x9ff3f2d2,0x9ff15cbc,0x9ff15b80
+"uart_set_mode: port %d, mode %d",uart.o,0x9ff3f2e8,0x9ff15dd0,0x9ff15d68
+uid-aes-key,dt.o,0x9ff3f53d,0x9ff18e4c,0x9ff186dc
+unique-chip-id,dt.o,0x9ff3f61d,0x9ff18e84,0x9ff186dc
+unknown-fs,boot.o,0x9ff3a77b,0x9ff00ba0,0x9ff00b30
+usb brick,power.o,0x9ff40569,0x9ff45bbc,0x9ff45af2
+usb charger,power.o,0x9ff40573,0x9ff45bc0,0x9ff45af2
+usb host,power.o,0x9ff40560,0x9ff45bb8,0x9ff45af2
+usb-high-current,usb_core.o,0x9ff4045f,0x9ff1eb08,0x9ff1eafc
+usb-input-limit-max,init.o,0x9ff3ff24,0x9ff1d00c,0x9ff1cb94
+usb-no-current,usb_core.o,0x9ff40470,0x9ff1eb10,0x9ff1eafc
+usb_serial,usb_serial.o,0x9ff404a6,0x9ff1f810,0x9ff1f794
+usbphy-frequency,init.o,0x9ff3fc19,0x9ff1a6ec,0x9ff1a500
+valid-meta-per-logical-page,nandid.o,0x9ff401e0,0x9ff1e308,0x9ff1dfa0
+vendor-type,nandid.o,0x9ff4014e,0x9ff1e2e4,0x9ff1dfa0
+voltage-states1,pmgr.o,0x9ff3fc9c,0x9ff1b614,0x9ff1b400
+voltages-buck0,init.o,0x9ff3fd3a,0x9ff1cf60,0x9ff1cb94
+voltages-buck2,init.o,0x9ff3fd49,0x9ff1cfa4,0x9ff1cb94
+waiting for power button or unplug (screen %s),power.o,0x9ff405c2,0x9ff213f4,0x9ff21034
+whr-clks,nandid.o,0x9ff4027f,0x9ff1e334,0x9ff1dfa0
+wifi-calibration-msf,dt.o,0x9ff3f8ea,0x9ff192ac,0x9ff186dc
+wifiaddr,dt.o,0x9ff3f7a4,0x9ff19254,0x9ff186dc
+wireless-board-snum,dt.o,0x9ff3f8d6,0x9ff192a8,0x9ff186dc
+write-hold-clks,nandid.o,0x9ff401ba,0x9ff1e300,0x9ff1dfa0
+write-post-clks,nandid.o,0x9ff402b4,0x9ff1e344,0x9ff1dfa0
+write-pre-clks,nandid.o,0x9ff402a5,0x9ff1e340,0x9ff1dfa0
+write-setup-clks,nandid.o,0x9ff401a9,0x9ff1e2fc,0x9ff1dfa0
+written with random data in full page format,nand_part_core.o,0x9ff3e923,0x9ff0ed90,0x9ff0e9c0

@@ -1,0 +1,14 @@
+# 在这里填你的赞助信息后，GitHub 仓库页会出现 Sponsor ♥ 按钮
+#
+# 1) GitHub Sponsors（需受支持地区的银行账户）
+# github: [your-github-username]
+#
+# 2) 国内平台放 custom（爱发电 / Ko-fi / 赞赏码页面等）
+# custom: ["https://afdian.com/a/your-id"]
+
+# 示例（把下面注释打开并改成你的）：
+# github: [your-github-username]
+# custom: ["https://afdian.com/a/your-id", "https://ko-fi.com/your-id"]
+
+# 目前留空：不显示 Sponsor 按钮
+custom: []

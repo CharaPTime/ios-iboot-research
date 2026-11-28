@@ -1,0 +1,8 @@
+#!/bin/bash
+IMG=/mnt/e/iOS/ipad2-4.3/out/iBoot.bin
+echo "== 0x9ff18960 函数 =="
+arm-none-eabi-objdump -D -b binary -m arm -M force-thumb \
+  --start-address=$((0x18960)) --stop-address=$((0x189f0)) "$IMG" | tail -40
+echo
+echo "== 谁调用 0x9ff18960 =="
+grep -nE 'bl\s+0x18960' /tmp/iboot43.dis 2>/dev/null | head -6 || true

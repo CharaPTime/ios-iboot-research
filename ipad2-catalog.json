@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "note": "iPad2,1 (k93ap) iOS 9.0 的固件清单，格式参照 Un1box 的 Portable/firmware/firmware-catalog.json。iv/key 来自 The iPhone Wiki 的 Monarch 13A344 (iPad2,1) 页面（Wayback 快照 20260612105506）。",
+  "device": {
+    "product_type": "iPad2,1",
+    "board": "k93ap",
+    "soc": "s5l8940x",
+    "display": "iPad 2 (9.7in, 1024x768)"
+  },
+  "firmwares": [
+    {
+      "id": "ipad21-9.0-13A344",
+      "ios": "9.0",
+      "build": "13A344",
+      "codename": "Monarch",
+      "source": {
+        "kind": "ipsw",
+        "url": "https://secure-appldnld.apple.com/ios9/058-15433-20150916-2CFDDE78-5678-11E5-B33D-EDF76CA99CB1/iPad2,1_9.0_13A344_Restore.ipsw",
+        "sha1": "e6f860e0c4be6f81671d5d8876de7d227c25a2c3",
+        "bytes": 1399167775
+      },
+      "images": {
+        "LLB":        {"file": "Firmware/all_flash/all_flash.k93ap.production/LLB.k93.RELEASE.img3",        "iv": "2e98fad2c9c1a50c6fc0b48344c354ec", "key": "684b8ed4e32ca4c8cfbaa09e3a630582a13bd774daa634444c71c3c376b2e365", "type": "illb", "loaded_at": "0x34000000"},
+        "iBoot":      {"file": "Firmware/all_flash/all_flash.k93ap.production/iBoot.k93.RELEASE.img3",      "iv": "686f5ce901b9815e839751e0058be643", "key": "17379d4bca825afad99bbb08658ca07124738307420e16047a56087444e59c1f", "type": "ibot", "loaded_at": "0x9FF00000"},
+        "iBSS":       {"file": "Firmware/dfu/iBSS.k93.RELEASE.dfu",                                          "iv": "3b662bf0d750e6e189c5f6e337ec6926", "key": "8d95c572093d423cd1858e4ad2a115864c1117046d011de62d1164a87e0c6320", "type": "ibss", "loaded_at": "0x34000000"},
+        "iBEC":       {"file": "Firmware/dfu/iBEC.k93.RELEASE.dfu",                                          "iv": "9ef0734f087d4c8ddb2445e905d9b93e", "key": "70a354c782f75cdfcc765bea25ea7b6885775af123cbf98ea466a3a5a1537910", "type": "ibec", "loaded_at": "0x9FF00000"},
+        "DeviceTree": {"file": "Firmware/all_flash/all_flash.k93ap.production/DeviceTree.k93ap.img3",         "iv": "b4083728bbc7ddbac0dea61e528e6d8d", "key": "1a5ab979bb3300487cb8af43cf0e0fdacb1d943e42acab21c5e0f37d0717e504", "type": "dtre"},
+        "Kernelcache":{"file": "kernelcache.release.k93",                                                     "iv": "7303b3eb5947c408c44321490e4d19b5", "key": "51a019960eb82a9149c6525576ae07a3926a2b04438df9efaa075f9672e0206d", "type": "krnl"},
+        "AppleLogo":  {"file": "Firmware/all_flash/all_flash.k93ap.production/applelogo.s5l8940x.img3",       "iv": "9bd9381bab1be44fb5e99e6b14121aa5", "key": "4b7b0d34972feb0e52a3c4449f0ac4ea46778663e98304e4c290d3b405bda1f5", "type": "logo"},
+        "BatteryCharging0": {"file": "Firmware/all_flash/all_flash.k93ap.production/batterycharging0.s5l8940x.img3", "iv": "b6f77d68f78621c136df136ce0f4bf21", "key": "5e4ba3e329a508b3f2425649ed187ecae09e3e4cef61e73fc2246a9bdd60add5"},
+        "BatteryCharging1": {"file": "Firmware/all_flash/all_flash.k93ap.production/batterycharging1.s5l8940x.img3", "iv": "7ed4ba655975094ec135fbe464ee79f1", "key": "267c404a4cf3f13d309bcb10ee0814e4b5032b1b7e28e3584b093575cbb29a21"},
+        "BatteryFull":      {"file": "Firmware/all_flash/all_flash.k93ap.production/batteryfull~ipad.s5l8940x.img3", "iv": "da14ae34dcbe19c6915f17c21b4763e2", "key": "6b976292eac9f225afb8a137340cdc0d562cac6be1c9bb0ee56ce9164ef79e31"},
+        "BatteryLow0":      {"file": "Firmware/all_flash/all_flash.k93ap.production/batterylow0~ipad.s5l8940x.img3", "iv": "094e050ae85b37d8a05ff7cddb7846d5", "key": "127dc79cec687da13804eabd0f9b3cdc6774f92dd4bbd013431adf21230c29b5"},
+        "BatteryLow1":      {"file": "Firmware/all_flash/all_flash.k93ap.production/batterylow1~ipad.s5l8940x.img3", "iv": "3fec27f8be950176c96fc690854a2eca", "key": "6d4b844cd4230a019f60529fb38777c52421af3de079fdf6fe1561e905efcd9d"},
+        "GlyphPlugin":      {"file": "Firmware/all_flash/all_flash.k93ap.production/glyphplugin~ipad-30pin.s5l8940x.img3", "iv": "9ac79bc0a98c681977b4bb0763e7b55f", "key": "cf8bab949fbb0c31233ea22fef1c1b8def3877a1be1e622aa6d895c7e08b6f65"}
+      }
+    }
+  ]
+}
